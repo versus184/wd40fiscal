@@ -1,0 +1,91 @@
+{
+  "accession": "0000105132-20-000028",
+  "files": [
+    {
+      "filename": "wdfc-20200615x8k.htm",
+      "size": 5377,
+      "sha256": "58dfc38f390975b6a727bf3d0840d49c578d817d729f6bacd8031475d595e5b7"
+    },
+    {
+      "filename": "index.json",
+      "size": 2495,
+      "sha256": "2cf58329d9fef0307a3df9eed8c669cc0bd2b16ffb9a199143fbe02c2971e543"
+    },
+    {
+      "filename": "wdfc-20200615_lab.xml",
+      "size": 833,
+      "sha256": "1239b3819d851b664c4402f3c9cfcbdeaf89ac2a6d5aca9a2682a406f6543f72"
+    },
+    {
+      "filename": "Financial_Report.xlsx",
+      "size": 5557,
+      "sha256": "6ce116c18834d707abe6b246c5584b309684e93d9ee878f972f60df0845af99e"
+    },
+    {
+      "filename": "R1.htm",
+      "size": 8943,
+      "sha256": "8f0d0a05fc4834299b1a6ac4569d30355664151b13c92e437f1ee65f9e0431fa"
+    },
+    {
+      "filename": "wdfc-20200615.xsd",
+      "size": 113,
+      "sha256": "78053a88e9c5802ce4dec34ecd9b28c0299a16aa7be0479c562f87a6f375cca8"
+    },
+    {
+      "filename": "0000105132-20-000028.txt",
+      "size": 210536,
+      "sha256": "2a4f024f9fe612aa05aa778cf653dc397192a671a00b1571825e2c9881e1028f"
+    },
+    {
+      "filename": "Show.js",
+      "size": 1085,
+      "sha256": "14391479ff67e0da04a14c90e755b55869780db37fac09266f630b427528c7e3"
+    },
+    {
+      "filename": "MetaLinks.json",
+      "size": 20379,
+      "sha256": "ff87ddc9ab85179f7d272c62ad16470bfdc17bb1630fcc3752a5d8f49cb7249e"
+    },
+    {
+      "filename": "FilingSummary.xml",
+      "size": 383,
+      "sha256": "b26c54c5accb3a14bf3b1772568c06babad8e7a4a3dd391c36071f1aaa387676"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 2495,
+      "sha256": "2cf58329d9fef0307a3df9eed8c669cc0bd2b16ffb9a199143fbe02c2971e543"
+    },
+    {
+      "filename": "wdfc-20200615x8k.htm",
+      "size": 5377,
+      "sha256": "58dfc38f390975b6a727bf3d0840d49c578d817d729f6bacd8031475d595e5b7"
+    },
+    {
+      "filename": "0000105132-20-000028-xbrl.zip",
+      "size": 9560,
+      "sha256": "05d2bdf79bd1786d928217bffcfb76e36ed23414e96c3a483ed39fce2b595fe9"
+    },
+    {
+      "filename": "report.css",
+      "size": 2766,
+      "sha256": "6c9588cf08d77e25cc5012f9209753019a80831ee408a18c98d8677d01fa9d8e"
+    },
+    {
+      "filename": "0000105132-20-000028-index.html",
+      "size": 1415,
+      "sha256": "d73b6bbeffca3105e4c645403f866a86b3fe0e9f05c4977583b151d1ad794d30"
+    },
+    {
+      "filename": "wdfc-20200615x8k_htm.xml",
+      "size": 242,
+      "sha256": "8c2039dd02f76a8b0465a829a843b42e0575f7a57b3172db514ed851fff3448e"
+    },
+    {
+      "filename": "0000105132-20-000028-index-headers.html",
+      "size": 2984,
+      "sha256": "fe3d0f5b33e3f8b72b5fe36d567f26c1b0beeb66216240a313e0852400f8c8b6"
+    }
+  ],
+  "combined_size": 281052
+}

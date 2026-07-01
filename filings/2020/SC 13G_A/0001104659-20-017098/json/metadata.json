@@ -1,0 +1,41 @@
+{
+  "accession": "0001104659-20-017098",
+  "files": [
+    {
+      "filename": "tv0598-wd40co.htm",
+      "size": 4966,
+      "sha256": "7c14850c64d1744b3341605e638e2e7b1100d138e71bc9fa7ef0d5039137e3e4"
+    },
+    {
+      "filename": "index.json",
+      "size": 798,
+      "sha256": "09f85447b9eaf1580d562460f59e044259387506fcf2b4685476dcc2ae214e58"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 798,
+      "sha256": "09f85447b9eaf1580d562460f59e044259387506fcf2b4685476dcc2ae214e58"
+    },
+    {
+      "filename": "0001104659-20-017098.txt",
+      "size": 12569,
+      "sha256": "34cc746a377fec07bbe946d2dcc586bcfe22025f4f0e3f85d01cca0ed5a6c77c"
+    },
+    {
+      "filename": "tv0598-wd40co.htm",
+      "size": 4966,
+      "sha256": "7c14850c64d1744b3341605e638e2e7b1100d138e71bc9fa7ef0d5039137e3e4"
+    },
+    {
+      "filename": "0001104659-20-017098-index-headers.html",
+      "size": 1491,
+      "sha256": "b0434ce0957f3f08c75ea3da7987854d6d9ad8d6510fdb86db5eb4177b6c0fdd"
+    },
+    {
+      "filename": "0001104659-20-017098-index.html",
+      "size": 1288,
+      "sha256": "665d8b901739ca3897f748bbe7af5ef1291abacca46afd29644993113a4e7db5"
+    }
+  ],
+  "combined_size": 27106
+}

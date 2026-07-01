@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:dei="http://xbrl.sec.gov/dei/2019-01-31"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="wdfc-20200316.xsd" xlink:type="simple"/>
+    <context id="Duration_3_16_2020_To_3_16_2020">
+        <entity>
+            <identifier scheme="http://www.sec.gov/CIK">0000105132</identifier>
+        </entity>
+        <period>
+            <startDate>2020-03-16</startDate>
+            <endDate>2020-03-16</endDate>
+        </period>
+    </context>
+    <dei:AmendmentFlag
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-bf61a1c1-1fce-4e57-bbb8-dd0caefaa4fa">false</dei:AmendmentFlag>
+    <dei:EntityCentralIndexKey
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-706c8a00-87de-4fd1-85c7-af859d5b9595">0000105132</dei:EntityCentralIndexKey>
+    <dei:DocumentType
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-f5613c54-219c-4532-afe3-6d4c9ac79edd">8-K</dei:DocumentType>
+    <dei:DocumentPeriodEndDate
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-8dbd9974-1e7b-4cb6-93e0-42f65b5637f1">2020-03-16</dei:DocumentPeriodEndDate>
+    <dei:EntityRegistrantName
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-fa67cbd0-e309-47a3-9a01-d74bd9fcfb4d">WD-40 COMPANY</dei:EntityRegistrantName>
+    <dei:EntityIncorporationStateCountryCode
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-b6e3d94e-502e-4700-9d32-96b6615b6bdf">DE</dei:EntityIncorporationStateCountryCode>
+    <dei:EntityFileNumber
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-238eb8b2-9371-43ad-9724-965af3407045">000-06936</dei:EntityFileNumber>
+    <dei:EntityTaxIdentificationNumber
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-e71b4caa-506f-4490-bf56-f5b521d7858c">95-1797918</dei:EntityTaxIdentificationNumber>
+    <dei:EntityAddressAddressLine1
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-876ef83e-f85d-42d4-be2f-a3113ba07c9b">9715 Businesspark Avenue</dei:EntityAddressAddressLine1>
+    <dei:EntityAddressCityOrTown
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-a9f2aa1c-e258-4b67-b702-de2a4c917c45">San Diego</dei:EntityAddressCityOrTown>
+    <dei:EntityAddressStateOrProvince
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-f3da3303-188f-4b74-a7b4-95e9d6345df6">CA</dei:EntityAddressStateOrProvince>
+    <dei:EntityAddressPostalZipCode
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-bd4594e9-497e-4a3a-b31e-891f4d06ea49">92131</dei:EntityAddressPostalZipCode>
+    <dei:CityAreaCode
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-bcfcf056-8c33-4508-b553-9d6c22df9bb8">619</dei:CityAreaCode>
+    <dei:LocalPhoneNumber
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-03cff10f-0621-46e0-b3d7-347e8d048b25">275-1400</dei:LocalPhoneNumber>
+    <dei:WrittenCommunications
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-6df5635e-2bd6-4cd0-b152-b348d9721944">false</dei:WrittenCommunications>
+    <dei:SolicitingMaterial
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-86c290a0-336f-4dd5-ae30-5bad75e61395">false</dei:SolicitingMaterial>
+    <dei:PreCommencementTenderOffer
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-77670fc9-8abd-493f-afe3-4a2dba0bfc6e">false</dei:PreCommencementTenderOffer>
+    <dei:PreCommencementIssuerTenderOffer
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-e00cfaa9-9d9a-41e5-ba0e-f9ae781ad740">false</dei:PreCommencementIssuerTenderOffer>
+    <dei:Security12bTitle
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-6edadcbd-39cf-4062-b59f-2aa1f4d58692">Common stock, par value $0.001 per share</dei:Security12bTitle>
+    <dei:TradingSymbol
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-2484d087-ee96-420a-b64a-d459009307f7">WDFC</dei:TradingSymbol>
+    <dei:SecurityExchangeName
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-f0143455-05f4-42e6-a20d-9456c5f232d6">NASDAQ</dei:SecurityExchangeName>
+    <dei:EntityEmergingGrowthCompany
+      contextRef="Duration_3_16_2020_To_3_16_2020"
+      id="ct-nonNumeric-801caddc-68b7-42ce-ab12-5451256c3afa">false</dei:EntityEmergingGrowthCompany>
+</xbrl>

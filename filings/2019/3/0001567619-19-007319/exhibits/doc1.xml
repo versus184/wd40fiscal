@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0206</schemaVersion>
+
+    <documentType>3</documentType>
+
+    <periodOfReport>2019-03-18</periodOfReport>
+
+    <noSecuritiesOwned>0</noSecuritiesOwned>
+
+    <issuer>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD 40 CO</issuerName>
+        <issuerTradingSymbol>WDFC</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001363888</rptOwnerCik>
+            <rptOwnerName>Saunders Anne</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>9715 BUSINESSPARK AVENUE</rptOwnerStreet1>
+            <rptOwnerStreet2></rptOwnerStreet2>
+            <rptOwnerCity>SAN DIEGO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <nonDerivativeTable>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>405</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">The reporting person was elected to the Issuer's board of directors on March 18, 2019. In accordance with the Issuer's Directors' Compensation Policy and Election Plan, 405 Restricted Stock Units (Common Stock Equivalents) were granted to the reporting person pursuant to the WD-40 Company 2007 Stock Incentive Plan for a non-elective portion of annual director compensation. The Restricted Stock Units will be settled solely with Issuer Common Stock upon termination of the reporting person's service as a director.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Richard T. Clampitt, as attorney-in-fact for Anne G. Saunders</signatureName>
+        <signatureDate>2019-03-19</signatureDate>
+    </ownerSignature>
+</ownershipDocument>

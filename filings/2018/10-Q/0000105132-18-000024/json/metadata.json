@@ -1,0 +1,366 @@
+{
+  "accession": "0000105132-18-000024",
+  "files": [
+    {
+      "filename": "wdfc-20180531x10q.htm",
+      "size": 161261,
+      "sha256": "b5183840de9e759c61dd72acc3216fa2a371a740da6a1864d0075887b75dbcdc"
+    },
+    {
+      "filename": "index.json",
+      "size": 10781,
+      "sha256": "9706c75c1534e33730aac966039c2e867256af738938f9af22dfcc8bd9658f4b"
+    },
+    {
+      "filename": "wdfc-20180531.xsd",
+      "size": 7179,
+      "sha256": "91d4af546d0a0bcd4d04059a1e7d403e6bcb79abfeb2c0143e1a0fe21f480abb"
+    },
+    {
+      "filename": "R7.htm",
+      "size": 990,
+      "sha256": "38210e6343ba336ab051120bcee66fda79d13d36ce75264532cb788d47ae3180"
+    },
+    {
+      "filename": "R6.htm",
+      "size": 14130,
+      "sha256": "6bec22e2765a925470122d1d9ca0f482618111d66687fadf25642dbdc27cb402"
+    },
+    {
+      "filename": "0000105132-18-000024-xbrl.zip",
+      "size": 124099,
+      "sha256": "4450054c8a8f486638f470c4be957aeb1168e65188c59e1662c1e411150b3023"
+    },
+    {
+      "filename": "R49.htm",
+      "size": 2278,
+      "sha256": "e851ede28e5d4ac615f9fbdf744a8c07adab2a3f0c8fdbdf5e1dffd402f64e95"
+    },
+    {
+      "filename": "R4.htm",
+      "size": 18640,
+      "sha256": "72ebde6fb8458fa50edc381b50e545feab4479efb66705736980c379dad3f2c5"
+    },
+    {
+      "filename": "R5.htm",
+      "size": 4202,
+      "sha256": "355c81902a39018a161ac952847222244418a0484f102175e0452669a4a012e8"
+    },
+    {
+      "filename": "R48.htm",
+      "size": 3272,
+      "sha256": "0f92a33fe9e5eec99db3406e77845211893c45d43de00d57ae80a6baeadd28ad"
+    },
+    {
+      "filename": "Financial_Report.xlsx",
+      "size": 68917,
+      "sha256": "e4e2506d41d937ae397335c92252370175e93a0c2e2cc965359ca504d261969a"
+    },
+    {
+      "filename": "R1.htm",
+      "size": 5496,
+      "sha256": "0b0b3ae572a566d3a92f6cd7fee77ecc676f2b87843163a06900e432e8fd317e"
+    },
+    {
+      "filename": "R2.htm",
+      "size": 33025,
+      "sha256": "dc04bb8a308e5a3767b8164d662eb5e09169d4216f3674918b0681d22d4779a9"
+    },
+    {
+      "filename": "R3.htm",
+      "size": 5123,
+      "sha256": "5bb7e82e113180529814196aca1c7395f74cccd8ef5270d76f68952f4e37dd26"
+    },
+    {
+      "filename": "R15.htm",
+      "size": 11136,
+      "sha256": "f7b0bef31d31bc1e410535f5e55975384dc8992bb4ea4b187f928878fbfa00f8"
+    },
+    {
+      "filename": "R29.htm",
+      "size": 2883,
+      "sha256": "691fae646950b13a7e9f642008c2754e3310a5b7cc35ac5c1ecdf35beb1bbff3"
+    },
+    {
+      "filename": "R28.htm",
+      "size": 1249,
+      "sha256": "cbb9e45e1519a31de8a2f0c2b1e606e2dafcdd32a25751266766f9d5b0d385eb"
+    },
+    {
+      "filename": "R14.htm",
+      "size": 1540,
+      "sha256": "f5ac489baa767178eca5d600f8f45dc1e1f9db25667f8d11856ba424ec7e434f"
+    },
+    {
+      "filename": "Show.js",
+      "size": 1410,
+      "sha256": "6ac16cf26d5da135672de8fe907364e8d283f3ad371486a3e74a0df713e5d2b5"
+    },
+    {
+      "filename": "R16.htm",
+      "size": 1748,
+      "sha256": "2739192b73264ee9ec1a767a4408d30d9ce04aa6f4d8f5841ee9c8ad08c22b4b"
+    },
+    {
+      "filename": "R17.htm",
+      "size": 1799,
+      "sha256": "f0761c17cc562687dabff047c799e3e8403182cdc952f6cac0548131e63486e0"
+    },
+    {
+      "filename": "R13.htm",
+      "size": 7247,
+      "sha256": "949b78ec4183194a02ef99151cff682dca8dbc522dc5c230dc5b52de5379c5bd"
+    },
+    {
+      "filename": "FilingSummary.xml",
+      "size": 14589,
+      "sha256": "1aba6ef165cfe6a80a55f2badf64a45727c5d007527dd09b486a889b6c15a797"
+    },
+    {
+      "filename": "R12.htm",
+      "size": 2896,
+      "sha256": "de5cd3ea6efce867c51078c4bf2b2924865bf0a4188686ef3c1c58fb02ddf539"
+    },
+    {
+      "filename": "R38.htm",
+      "size": 4402,
+      "sha256": "c95e188d7f601da124a549c5053a9bafd51ae99f20a8d8edfb53ddc5cbd89258"
+    },
+    {
+      "filename": "R10.htm",
+      "size": 22675,
+      "sha256": "599608d4ef2c4af1bf0f759d3d5edc3aefc3982c422e504852913c37b42954e7"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 10781,
+      "sha256": "9706c75c1534e33730aac966039c2e867256af738938f9af22dfcc8bd9658f4b"
+    },
+    {
+      "filename": "wdfc-20180531x10q.htm",
+      "size": 161261,
+      "sha256": "b5183840de9e759c61dd72acc3216fa2a371a740da6a1864d0075887b75dbcdc"
+    },
+    {
+      "filename": "R11.htm",
+      "size": 1528,
+      "sha256": "2228f86f84b04b1929aa797c23cec4dd3ea13e6b8bea7aad4ff1a6db5d71f07f"
+    },
+    {
+      "filename": "R39.htm",
+      "size": 6692,
+      "sha256": "0b3de84fb71b68d7070b6fb922fbed3941b8ca56b8b45beb777686732cb306aa"
+    },
+    {
+      "filename": "R20.htm",
+      "size": 9927,
+      "sha256": "bfc029c0bfa9ea5405846fdfaee92fac20723326815a77c93a41e838279b17aa"
+    },
+    {
+      "filename": "R34.htm",
+      "size": 5878,
+      "sha256": "4ba6ffd6d20a5723a04733a0e91f2376f2e494125d5af548903f58a28695d3f0"
+    },
+    {
+      "filename": "R35.htm",
+      "size": 2980,
+      "sha256": "84c4aa266306ec3f9ba45813799e7523c6bf2f959ce72aa4688d4034c7a09a42"
+    },
+    {
+      "filename": "R21.htm",
+      "size": 4671,
+      "sha256": "3f4a7a8ea5d93a4967766e00d7d4c36620f57bdc15639bf7c02a25e01b2e71e1"
+    },
+    {
+      "filename": "R37.htm",
+      "size": 2282,
+      "sha256": "0a2ecfe0745f07fca26930ffb2335b9d243284b30f7eb3ce5cbff5a50c30f933"
+    },
+    {
+      "filename": "R23.htm",
+      "size": 27496,
+      "sha256": "bf67dad02740a35f3e8a22a4c4f305e30ea0318f6d802ed070e02a82357f3cae"
+    },
+    {
+      "filename": "0000105132-18-000024.txt",
+      "size": 6967270,
+      "sha256": "a4f42c5a262f57c1e9d7bdc368bb40e42c32afd010099a00fdf461173ff0aa2b"
+    },
+    {
+      "filename": "R22.htm",
+      "size": 2666,
+      "sha256": "e9ee112e895d00adc58dd535c4e4cb168783bd7c19574d295247a3396ef8fa86"
+    },
+    {
+      "filename": "R36.htm",
+      "size": 3204,
+      "sha256": "fc1963fe6e6a5bf30fe175d92e8eb7ef113fe1b6f2e96ebc24389d77f7360dc6"
+    },
+    {
+      "filename": "0000105132-18-000024-index.html",
+      "size": 1564,
+      "sha256": "235d65f4159d0e07691ea4d5fa2ea7936905e9974e69bf40dafb082d98b6453c"
+    },
+    {
+      "filename": "R32.htm",
+      "size": 5274,
+      "sha256": "fee95ade1cf3b0d7e696dddddba0f7d46c021655ca87b1d156fca758317c51b0"
+    },
+    {
+      "filename": "R26.htm",
+      "size": 4608,
+      "sha256": "782dc8a6f51626f9e9e20f3195aae6335778cd54f87cd9803e033522ccc561f3"
+    },
+    {
+      "filename": "wdfc-20180531xex32_a.htm",
+      "size": 886,
+      "sha256": "34cbbe71c7553801d92126a0c900cf08592a8a9b92046310de0c1eb0e667f6f4"
+    },
+    {
+      "filename": "report.css",
+      "size": 2767,
+      "sha256": "4dc9cd4290abf7a40b5d21f0a5ab36e520ec1cb4ca344e5ecf3286ed7dd3cd86"
+    },
+    {
+      "filename": "R27.htm",
+      "size": 1476,
+      "sha256": "ea118403ebb4d772909ca4d8efeb8483b39921a00e2b5a06db3ed6110437b6fe"
+    },
+    {
+      "filename": "R33.htm",
+      "size": 1161,
+      "sha256": "e1c464bfbb1a41053a410a242acbf64ddd0fc63405219fa83bfaf0ef3e80c843"
+    },
+    {
+      "filename": "R19.htm",
+      "size": 5724,
+      "sha256": "7f4ea4681f1d713a0492b7cdfb1b0c289e466fd18146acb00d103571a52d1cab"
+    },
+    {
+      "filename": "R25.htm",
+      "size": 1748,
+      "sha256": "1e5dcf8bf78f4e249dfbdf62e301f808a7274ac74a019a0833de969286c4b247"
+    },
+    {
+      "filename": "R31.htm",
+      "size": 11944,
+      "sha256": "52b011fa3819cc66e6c65f32ad73768364ea2eba9d221415f26f79a7fbfc842a"
+    },
+    {
+      "filename": "wdfc-20180531.xml",
+      "size": 1200369,
+      "sha256": "5d55d03a2a368bec5bdc814b74e2bad67bad5d4c5f22f1b1fc7f355d5531d86c"
+    },
+    {
+      "filename": "wdfc-20180531xex32_b.htm",
+      "size": 913,
+      "sha256": "64c480feb7459dfaf21fcf517d45805a66eb8350859825b944655f7fb063ca17"
+    },
+    {
+      "filename": "0000105132-18-000024-index-headers.html",
+      "size": 10409,
+      "sha256": "af37e26f4916c6ac277989b90d1a4496f16d886aeee51611d14f5377e5e914ff"
+    },
+    {
+      "filename": "R30.htm",
+      "size": 4900,
+      "sha256": "07ae1a3b89daf260df0825348ad9fa021b57db5b350d114f6e5b10fed36d0f5e"
+    },
+    {
+      "filename": "R24.htm",
+      "size": 1986,
+      "sha256": "1e504a35e6be0b1d1458c29808fa7d8b8d6c0cfa4b528c02f8971de8c1f32911"
+    },
+    {
+      "filename": "R18.htm",
+      "size": 1706,
+      "sha256": "5cd2672b81310c5b8d22a413794f42b3386276bbe932573f94e4d6f00c8ac597"
+    },
+    {
+      "filename": "R43.htm",
+      "size": 5413,
+      "sha256": "cca7973d0d6bf829abad2ee22f5e737de196105d9f173b3e3cae003d769f4f2f"
+    },
+    {
+      "filename": "R42.htm",
+      "size": 19706,
+      "sha256": "79cfc627aae5184c5b203f7b1516dc5821757b3419b6e90b7afa6e70daf7a618"
+    },
+    {
+      "filename": "R40.htm",
+      "size": 5091,
+      "sha256": "d6f11bc37beb03e779ed740224e98361fdee0ea31965c7dae2e14c8d86b048d4"
+    },
+    {
+      "filename": "wdfc-20180531_lab.xml",
+      "size": 30920,
+      "sha256": "81db564547a886717a619c82bd04c4e31dd695b4c388956ee8192ec7d2f9da48"
+    },
+    {
+      "filename": "R41.htm",
+      "size": 6821,
+      "sha256": "5e4ed516d76fea0c44fc06abbbb360f1124c700e762d77f60d827d2749429172"
+    },
+    {
+      "filename": "R51.htm",
+      "size": 6411,
+      "sha256": "0318c00ce2e08a193db02eec84d366b95c7aa94aec1a646bb10f598453b4a8bb"
+    },
+    {
+      "filename": "R45.htm",
+      "size": 1285,
+      "sha256": "9ed6562da272413d871930116627d205973b7ac2646a84651e6ebd6d0296edbc"
+    },
+    {
+      "filename": "R8.htm",
+      "size": 27693,
+      "sha256": "6fe7a4a725910a8d2068ed4ead317320908a5f353d736d675cdfc0aa696696e6"
+    },
+    {
+      "filename": "R9.htm",
+      "size": 2467,
+      "sha256": "fdcc60dfb05725b568a20056d301e3bf5bdbe7f1c8cc768660c22cc06cc7373e"
+    },
+    {
+      "filename": "R44.htm",
+      "size": 4005,
+      "sha256": "0b2fbdbcdf452301885e07106ade36fe76da871db46adac3769c8ff199d2173f"
+    },
+    {
+      "filename": "R50.htm",
+      "size": 8279,
+      "sha256": "ca566d559050e91fb314daa1dd4aba725bb8b1c503c7e769132b8f3b7624e124"
+    },
+    {
+      "filename": "wdfc-20180531xex31_a.htm",
+      "size": 3407,
+      "sha256": "72338bae0846b0be308485dd7a354a3f0b6461f05bb4550c5dd29bdaeaf743ee"
+    },
+    {
+      "filename": "R46.htm",
+      "size": 3494,
+      "sha256": "7c9824432a98980401d8712919bd414354704099fd4cf2e17085f5381777068c"
+    },
+    {
+      "filename": "R52.htm",
+      "size": 1911,
+      "sha256": "584c1c7e29a04dd5a9e5fe230000eca10502a52db242d9adc4b008b2190c436f"
+    },
+    {
+      "filename": "R53.htm",
+      "size": 4905,
+      "sha256": "ad6ee99b53b077f1f4f30f76c0f5039eceb0083f008f0e91692295746b03e522"
+    },
+    {
+      "filename": "R47.htm",
+      "size": 3099,
+      "sha256": "1fb48bc342a9faf640363ac0aa18c4adc517abf371c0ffe0ab01ca168e8fa613"
+    },
+    {
+      "filename": "wdfc-20180531xex31_b.htm",
+      "size": 3434,
+      "sha256": "227dc547ca21ac6b0f0655c7aadca12b802f4cb691e230624f6ac79d1bfc8722"
+    }
+  ],
+  "combined_size": 9136929
+}

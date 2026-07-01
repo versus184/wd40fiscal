@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0306</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2022-10-10</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD 40 CO</issuerName>
+        <issuerTradingSymbol>WDFC</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001213639</rptOwnerCik>
+            <rptOwnerName>REMBOLT JAY</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>C/O:  WD-40 COMPANY</rptOwnerStreet1>
+            <rptOwnerStreet2>9715 BUSINESSPARK AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>SAN DIEGO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>0</isDirector>
+            <isOfficer>1</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle>VP, Finance, Treasurer &amp; CFO</officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2022-10-10</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>2597</value>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>44394</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a grant of restricted stock units (RSUs) under the WD-40 Company 2016 Stock Incentive Plan.  Except as otherwise provided in the RSU award agreement, the RSUs vest annually over 3 years.</footnote>
+        <footnote id="F2">Total includes:  (i) 6,712 shares held in the WD-40 Company Profit Sharing Plan / 401(k) Plan and Trust (Company Stock Fund account), (ii) 524 shares of restricted Common Stock received upon settlement of performance share units or PSUs, (iii) 4,116 unvested RSUs (which include the grant of RSUs reported in this Form 4), and (iv) 310 vested deferred performance units or DPUs, which are Common Stock equivalents.  Immaterial increases in shares held in the Common Stock Fund account are due to stock dividends received periodically.</footnote>
+    </footnotes>
+
+    <remarks>See attached Power of Attorney dated March 2, 2022.</remarks>
+
+    <ownerSignature>
+        <signatureName>Phenix Q. Kiamilev, attorney-in-fact for Jay Rembolt</signatureName>
+        <signatureDate>2022-10-12</signatureDate>
+    </ownerSignature>
+</ownershipDocument>

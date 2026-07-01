@@ -1,0 +1,154 @@
+<SEC-DOCUMENT>0001567619-22-021645.txt : 20221215
+<SEC-HEADER>0001567619-22-021645.hdr.sgml : 20221215
+<ACCEPTANCE-DATETIME>20221215160658
+ACCESSION NUMBER:		0001567619-22-021645
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20221213
+FILED AS OF DATE:		20221215
+DATE AS OF CHANGE:		20221215
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			MIHALIK TREVOR I
+		CENTRAL INDEX KEY:			0001554221
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-06936
+		FILM NUMBER:		221464866
+
+	MAIL ADDRESS:	
+		STREET 1:		101 ASH STREET
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92101
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WD 40 CO
+		CENTRAL INDEX KEY:			0000105132
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISCELLANEOUS CHEMICAL PRODUCTS [2890]
+		IRS NUMBER:				951797918
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0831
+
+	BUSINESS ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+		BUSINESS PHONE:		6192751400
+
+	MAIL ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>doc1.xml
+<DESCRIPTION>FORM 4
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0306</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2022-12-13</periodOfReport>
+
+    <notSubjectToSection16>0</notSubjectToSection16>
+
+    <issuer>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD 40 CO</issuerName>
+        <issuerTradingSymbol>WDFC</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001554221</rptOwnerCik>
+            <rptOwnerName>MIHALIK TREVOR I</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>C/O:  WD-40 COMPANY</rptOwnerStreet1>
+            <rptOwnerStreet2>9715 BUSINESSPARK AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>SAN DIEGO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2022-12-13</value>
+            </transactionDate>
+            <deemedExecutionDate></deemedExecutionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>840</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2834</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents an elective and a non-elective restricted stock unit (&quot;RSU&quot;) award covering shares of Issuer's common stock granted in accordance with the Issuer's Directors' Compensation Policy and Election Plan adopted on October 12, 2021.  This RSU award, which was effective December 13, 2022, had an aggregate fair market value of approximately $140,000 on such date, and vests immediately.  The award was composed of 360 elective RSUs (representing approximately $60,000 of annual base compensation for directors) and 480 non-elective RSUs (representing approximately $80,000 of annual director compensation).</footnote>
+        <footnote id="F2">Total includes 2,532 fully vested RSUs treated as common stock equivalents.  Following termination of the Reporting Person's service as a director, the RSUs will be settled with Issuer's common stock.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Ann T. Nguyen, as attorney-in-fact for Trevor I. Mihalik</signatureName>
+        <signatureDate>2022-12-15</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

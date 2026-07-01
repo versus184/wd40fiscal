@@ -1,0 +1,41 @@
+{
+  "accession": "0000105132-20-000016",
+  "files": [
+    {
+      "filename": "filename1.htm",
+      "size": 3359,
+      "sha256": "b4c709fa908d36e180ac32407fac46c6b03832998dc32461786bda224283da49"
+    },
+    {
+      "filename": "index.json",
+      "size": 794,
+      "sha256": "f5335047e4fa774d4d4502a55745011123c0d49af71a937f38d227a23115526e"
+    },
+    {
+      "filename": "0000105132-20-000016.txt",
+      "size": 24139,
+      "sha256": "a8573848438b6276b7e176611f14b662f7e3d0af7eb7ee06ee7d69eb0abb52e8"
+    },
+    {
+      "filename": "0000105132-20-000016-index.html",
+      "size": 881,
+      "sha256": "f954ce0de24c7eef14a2532d082742110c3ea1bec9d70f7c2677735e4c0724b8"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 794,
+      "sha256": "f5335047e4fa774d4d4502a55745011123c0d49af71a937f38d227a23115526e"
+    },
+    {
+      "filename": "filename1.htm",
+      "size": 3359,
+      "sha256": "b4c709fa908d36e180ac32407fac46c6b03832998dc32461786bda224283da49"
+    },
+    {
+      "filename": "0000105132-20-000016-index-headers.html",
+      "size": 943,
+      "sha256": "7e64fd664c0f35543bfac358aab29823cfc60dd3e4e202248c94a0cfd91a2a31"
+    }
+  ],
+  "combined_size": 34491
+}

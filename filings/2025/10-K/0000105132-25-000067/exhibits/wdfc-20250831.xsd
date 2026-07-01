@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2025 Workiva-->
+<!--r:d7941b3b-fe5f-4ec9-a520-0bc2098060d4,g:507920cd-a7e7-476d-8930-d071e1145024-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:wdfc="http://wd40.com/20250831" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2024-01-31" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://wd40.com/20250831">
+  <xs:import namespace="http://fasb.org/srt/2025" schemaLocation="https://xbrl.fasb.org/srt/2025/elts/srt-2025.xsd"/>
+  <xs:import namespace="http://fasb.org/us-gaap/2025" schemaLocation="https://xbrl.fasb.org/us-gaap/2025/elts/us-gaap-2025.xsd"/>
+  <xs:import namespace="http://www.xbrl.org/2003/instance" schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd"/>
+  <xs:import namespace="http://www.xbrl.org/2003/linkbase" schemaLocation="http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd"/>
+  <xs:import namespace="http://www.xbrl.org/dtr/type/2024-01-31" schemaLocation="https://www.xbrl.org/dtr/type/2024-01-31/types.xsd"/>
+  <xs:import namespace="http://xbrl.org/2005/xbrldt" schemaLocation="http://www.xbrl.org/2005/xbrldt-2005.xsd"/>
+  <xs:import namespace="http://xbrl.sec.gov/country/2025" schemaLocation="https://xbrl.sec.gov/country/2025/country-2025.xsd"/>
+  <xs:import namespace="http://xbrl.sec.gov/cyd-af-sub/2025" schemaLocation="https://xbrl.sec.gov/cyd/2025/cyd-af-sub-2025.xsd"/>
+  <xs:import namespace="http://xbrl.sec.gov/dei/2025" schemaLocation="https://xbrl.sec.gov/dei/2025/dei-2025.xsd"/>
+  <xs:import namespace="http://xbrl.sec.gov/ecd/2025" schemaLocation="https://xbrl.sec.gov/ecd/2025/ecd-2025.xsd"/>
+  <xs:annotation>
+    <xs:appinfo>
+      <link:linkbaseRef xmlns:xlink="http://www.w3.org/1999/xlink" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="wdfc-20250831_pre.xml" xlink:role="http://www.xbrl.org/2003/role/presentationLinkbaseRef" xlink:type="simple"/>
+      <link:linkbaseRef xmlns:xlink="http://www.w3.org/1999/xlink" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="wdfc-20250831_def.xml" xlink:role="http://www.xbrl.org/2003/role/definitionLinkbaseRef" xlink:type="simple"/>
+      <link:linkbaseRef xmlns:xlink="http://www.w3.org/1999/xlink" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="wdfc-20250831_lab.xml" xlink:role="http://www.xbrl.org/2003/role/labelLinkbaseRef" xlink:type="simple"/>
+      <link:linkbaseRef xmlns:xlink="http://www.w3.org/1999/xlink" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="wdfc-20250831_cal.xml" xlink:role="http://www.xbrl.org/2003/role/calculationLinkbaseRef" xlink:type="simple"/>
+      <link:roleType id="Cover" roleURI="http://wd40.com/role/Cover">
+        <link:definition>0000001 - Document - Cover</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AuditInformation" roleURI="http://wd40.com/role/AuditInformation">
+        <link:definition>0000002 - Document - Audit Information</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDBALANCESHEETS" roleURI="http://wd40.com/role/CONSOLIDATEDBALANCESHEETS">
+        <link:definition>9952151 - Statement - CONSOLIDATED BALANCE SHEETS</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDBALANCESHEETSParenthetical" roleURI="http://wd40.com/role/CONSOLIDATEDBALANCESHEETSParenthetical">
+        <link:definition>9952152 - Statement - CONSOLIDATED BALANCE SHEETS (Parenthetical)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDSTATEMENTSOFOPERATIONS" roleURI="http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFOPERATIONS">
+        <link:definition>9952153 - Statement - CONSOLIDATED STATEMENTS OF OPERATIONS</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDSTATEMENTSOFCOMPREHENSIVEINCOME" roleURI="http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFCOMPREHENSIVEINCOME">
+        <link:definition>9952154 - Statement - CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDSTATEMENTSOFSTOCKHOLDERSEQUITY" roleURI="http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFSTOCKHOLDERSEQUITY">
+        <link:definition>9952155 - Statement - CONSOLIDATED STATEMENTS OF STOCKHOLDERS&#8217; EQUITY</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDSTATEMENTSOFSTOCKHOLDERSEQUITYParenthetical" roleURI="http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFSTOCKHOLDERSEQUITYParenthetical">
+        <link:definition>9952156 - Statement - CONSOLIDATED STATEMENTS OF STOCKHOLDERS&#8217; EQUITY (Parenthetical)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CONSOLIDATEDSTATEMENTSOFCASHFLOWS" roleURI="http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFCASHFLOWS">
+        <link:definition>9952157 - Statement - CONSOLIDATED STATEMENTS OF CASH FLOWS</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="TheCompany" roleURI="http://wd40.com/role/TheCompany">
+        <link:definition>9952158 - Disclosure - The Company</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BasisofPresentationandSummaryofSignificantAccountingPolicies" roleURI="http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPolicies">
+        <link:definition>9952159 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AssetsHeldforSale" roleURI="http://wd40.com/role/AssetsHeldforSale">
+        <link:definition>9952160 - Disclosure - Assets Held for Sale</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="Acquisitions" roleURI="http://wd40.com/role/Acquisitions">
+        <link:definition>9952161 - Disclosure - Acquisitions</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="Inventories" roleURI="http://wd40.com/role/Inventories">
+        <link:definition>9952162 - Disclosure - Inventories</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="PropertyandEquipmentandCapitalizedCloudComputingImplementationCosts" roleURI="http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudComputingImplementationCosts">
+        <link:definition>9952163 - Disclosure - Property and Equipment and Capitalized Cloud Computing Implementation Costs</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="GoodwillandOtherIntangibleAssets" roleURI="http://wd40.com/role/GoodwillandOtherIntangibleAssets">
+        <link:definition>9952164 - Disclosure - Goodwill and Other Intangible Assets</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="Leases" roleURI="http://wd40.com/role/Leases">
+        <link:definition>9952165 - Disclosure - Leases</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AccruedandOtherLiabilities" roleURI="http://wd40.com/role/AccruedandOtherLiabilities">
+        <link:definition>9952166 - Disclosure - Accrued and Other Liabilities</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="Debt" roleURI="http://wd40.com/role/Debt">
+        <link:definition>9952167 - Disclosure - Debt</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="ShareRepurchasePlan" roleURI="http://wd40.com/role/ShareRepurchasePlan">
+        <link:definition>9952168 - Disclosure - Share Repurchase Plan</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="EarningsperCommonShare" roleURI="http://wd40.com/role/EarningsperCommonShare">
+        <link:definition>9952169 - Disclosure - Earnings per Common Share</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="Revenue" roleURI="http://wd40.com/role/Revenue">
+        <link:definition>9952170 - Disclosure - Revenue</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CommitmentsandContingencies" roleURI="http://wd40.com/role/CommitmentsandContingencies">
+        <link:definition>9952171 - Disclosure - Commitments and Contingencies</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxes" roleURI="http://wd40.com/role/IncomeTaxes">
+        <link:definition>9952172 - Disclosure - Income Taxes</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensation" roleURI="http://wd40.com/role/StockbasedCompensation">
+        <link:definition>9952173 - Disclosure - Stock-based Compensation</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="OtherBenefitPlans" roleURI="http://wd40.com/role/OtherBenefitPlans">
+        <link:definition>9952174 - Disclosure - Other Benefit Plans</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BusinessSegmentsandForeignOperations" roleURI="http://wd40.com/role/BusinessSegmentsandForeignOperations">
+        <link:definition>9952175 - Disclosure - Business Segments and Foreign Operations</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="SubsequentEvents" roleURI="http://wd40.com/role/SubsequentEvents">
+        <link:definition>9952176 - Disclosure - Subsequent Events</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BasisofPresentationandSummaryofSignificantAccountingPoliciesPolicies" roleURI="http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesPolicies">
+        <link:definition>9955511 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies (Policies)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BasisofPresentationandSummaryofSignificantAccountingPoliciesTables" roleURI="http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesTables">
+        <link:definition>9955512 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AssetsHeldforSaleTables" roleURI="http://wd40.com/role/AssetsHeldforSaleTables">
+        <link:definition>9955513 - Disclosure - Assets Held for Sale (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AcquisitionsTables" roleURI="http://wd40.com/role/AcquisitionsTables">
+        <link:definition>9955514 - Disclosure - Acquisitions (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="InventoriesTables" roleURI="http://wd40.com/role/InventoriesTables">
+        <link:definition>9955515 - Disclosure - Inventories (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="PropertyandEquipmentandCapitalizedCloudComputingImplementationCostsTables" roleURI="http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudComputingImplementationCostsTables">
+        <link:definition>9955516 - Disclosure - Property and Equipment and Capitalized Cloud Computing Implementation Costs (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="GoodwillandOtherIntangibleAssetsTables" roleURI="http://wd40.com/role/GoodwillandOtherIntangibleAssetsTables">
+        <link:definition>9955517 - Disclosure - Goodwill and Other Intangible Assets (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="LeasesTables" roleURI="http://wd40.com/role/LeasesTables">
+        <link:definition>9955518 - Disclosure - Leases (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AccruedandOtherLiabilitiesTables" roleURI="http://wd40.com/role/AccruedandOtherLiabilitiesTables">
+        <link:definition>9955519 - Disclosure - Accrued and Other Liabilities (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="DebtTables" roleURI="http://wd40.com/role/DebtTables">
+        <link:definition>9955520 - Disclosure - Debt (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="EarningsperCommonShareTables" roleURI="http://wd40.com/role/EarningsperCommonShareTables">
+        <link:definition>9955521 - Disclosure - Earnings per Common Share (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="RevenueTables" roleURI="http://wd40.com/role/RevenueTables">
+        <link:definition>9955522 - Disclosure - Revenue (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CommitmentsandContingenciesTables" roleURI="http://wd40.com/role/CommitmentsandContingenciesTables">
+        <link:definition>9955523 - Disclosure - Commitments and Contingencies (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesTables" roleURI="http://wd40.com/role/IncomeTaxesTables">
+        <link:definition>9955524 - Disclosure - Income Taxes (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationTables" roleURI="http://wd40.com/role/StockbasedCompensationTables">
+        <link:definition>9955525 - Disclosure - Stock-based Compensation (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BusinessSegmentsandForeignOperationsTables" roleURI="http://wd40.com/role/BusinessSegmentsandForeignOperationsTables">
+        <link:definition>9955526 - Disclosure - Business Segments and Foreign Operations (Tables)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BasisofPresentationandSummaryofSignificantAccountingPoliciesNarrativeDetails" roleURI="http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesNarrativeDetails">
+        <link:definition>9955527 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BasisofPresentationandSummaryofSignificantAccountingPoliciesScheduleofPropertyandEquipmentNetDetails" roleURI="http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesScheduleofPropertyandEquipmentNetDetails">
+        <link:definition>9955528 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies - Schedule of Property and Equipment, Net (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AssetsHeldforSaleScheduleofAssetsHeldforSaleDetails" roleURI="http://wd40.com/role/AssetsHeldforSaleScheduleofAssetsHeldforSaleDetails">
+        <link:definition>9955529 - Disclosure - Assets Held for Sale - Schedule of Assets Held for Sale (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AssetsHeldforSaleNarrativeDetails" roleURI="http://wd40.com/role/AssetsHeldforSaleNarrativeDetails">
+        <link:definition>9955530 - Disclosure - Assets Held for Sale - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AcquisitionsNarrativeDetails" roleURI="http://wd40.com/role/AcquisitionsNarrativeDetails">
+        <link:definition>9955531 - Disclosure - Acquisitions - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AcquisitionsSummaryofAssetsAcquiredandLiabilitiesAssumedDetails" roleURI="http://wd40.com/role/AcquisitionsSummaryofAssetsAcquiredandLiabilitiesAssumedDetails">
+        <link:definition>9955532 - Disclosure - Acquisitions - Summary of Assets Acquired and Liabilities Assumed (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="InventoriesDetails" roleURI="http://wd40.com/role/InventoriesDetails">
+        <link:definition>9955533 - Disclosure - Inventories (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="PropertyandEquipmentandCapitalizedCloudComputingImplementationCostsScheduleofPropertyandEquipmentNetDetails" roleURI="http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudComputingImplementationCostsScheduleofPropertyandEquipmentNetDetails">
+        <link:definition>9955534 - Disclosure - Property and Equipment and Capitalized Cloud Computing Implementation Costs - Schedule of Property and Equipment, Net (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="PropertyandEquipmentandCapitalizedCloudComputingImplementationCostsNarrativeDetails" roleURI="http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudComputingImplementationCostsNarrativeDetails">
+        <link:definition>9955535 - Disclosure - Property and Equipment and Capitalized Cloud Computing Implementation Costs - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="GoodwillandOtherIntangibleAssetsSummaryofChangesinCarryingAmountsofGoodwillDetails" roleURI="http://wd40.com/role/GoodwillandOtherIntangibleAssetsSummaryofChangesinCarryingAmountsofGoodwillDetails">
+        <link:definition>9955536 - Disclosure - Goodwill and Other Intangible Assets - Summary of Changes in Carrying Amounts of Goodwill (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="GoodwillandOtherIntangibleAssetsNarrativeDetails" roleURI="http://wd40.com/role/GoodwillandOtherIntangibleAssetsNarrativeDetails">
+        <link:definition>9955537 - Disclosure - Goodwill and Other Intangible Assets - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="GoodwillandOtherIntangibleAssetsSummaryofDefiniteLivedIntangibleAssetsDetails" roleURI="http://wd40.com/role/GoodwillandOtherIntangibleAssetsSummaryofDefiniteLivedIntangibleAssetsDetails">
+        <link:definition>9955538 - Disclosure - Goodwill and Other Intangible Assets - Summary of Definite-Lived Intangible Assets (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="GoodwillandOtherIntangibleAssetsSummaryofChangesinCarryingAmountsofDefiniteLivedIntangibleAssetsbySegmentDetails" roleURI="http://wd40.com/role/GoodwillandOtherIntangibleAssetsSummaryofChangesinCarryingAmountsofDefiniteLivedIntangibleAssetsbySegmentDetails">
+        <link:definition>9955539 - Disclosure - Goodwill and Other Intangible Assets - Summary of Changes in Carrying Amounts of Definite-Lived Intangible Assets by Segment (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="LeasesRightofUseAssetsandLeaseLiabilitiesDetails" roleURI="http://wd40.com/role/LeasesRightofUseAssetsandLeaseLiabilitiesDetails">
+        <link:definition>9955540 - Disclosure - Leases - Right-of-Use Assets and Lease Liabilities (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="LeasesScheduleofMaturitiesofOperatingLeaseLiabilitiesDetails" roleURI="http://wd40.com/role/LeasesScheduleofMaturitiesofOperatingLeaseLiabilitiesDetails">
+        <link:definition>9955541 - Disclosure - Leases - Schedule of Maturities of Operating Lease Liabilities (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="LeasesScheduleofMaturitiesofOperatingLeaseLiabilitiesDetails_1" roleURI="http://wd40.com/role/LeasesScheduleofMaturitiesofOperatingLeaseLiabilitiesDetails_1">
+        <link:definition>9955541 - Disclosure - Leases - Schedule of Maturities of Operating Lease Liabilities (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="LeasesNarrativeDetails" roleURI="http://wd40.com/role/LeasesNarrativeDetails">
+        <link:definition>9955542 - Disclosure - Leases - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AccruedandOtherLiabilitiesScheduleofAccruedLiabilitiesDetails" roleURI="http://wd40.com/role/AccruedandOtherLiabilitiesScheduleofAccruedLiabilitiesDetails">
+        <link:definition>9955543 - Disclosure - Accrued and Other Liabilities - Schedule of Accrued Liabilities (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="AccruedandOtherLiabilitiesScheduleofAccruedPayrollandRelatedExpensesDetails" roleURI="http://wd40.com/role/AccruedandOtherLiabilitiesScheduleofAccruedPayrollandRelatedExpensesDetails">
+        <link:definition>9955544 - Disclosure - Accrued and Other Liabilities - Schedule of Accrued Payroll and Related Expenses (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="DebtNarrativeDetails" roleURI="http://wd40.com/role/DebtNarrativeDetails">
+        <link:definition>9955545 - Disclosure - Debt - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="DebtScheduleofShorttermandLongtermBorrowingsDetails" roleURI="http://wd40.com/role/DebtScheduleofShorttermandLongtermBorrowingsDetails">
+        <link:definition>9955546 - Disclosure - Debt - Schedule of Short-term and Long-term Borrowings (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="ShareRepurchasePlanDetails" roleURI="http://wd40.com/role/ShareRepurchasePlanDetails">
+        <link:definition>9955547 - Disclosure - Share Repurchase Plan (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="EarningsperCommonShareScheduleofReconciliationofNetIncometoNetIncomeAvailabletoCommonShareholdersDetails" roleURI="http://wd40.com/role/EarningsperCommonShareScheduleofReconciliationofNetIncometoNetIncomeAvailabletoCommonShareholdersDetails">
+        <link:definition>9955548 - Disclosure - Earnings per Common Share - Schedule of Reconciliation of Net Income to Net Income Available to Common Shareholders (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="EarningsperCommonShareScheduleofWeightedAverageNumberofSharesDetails" roleURI="http://wd40.com/role/EarningsperCommonShareScheduleofWeightedAverageNumberofSharesDetails">
+        <link:definition>9955549 - Disclosure - Earnings per Common Share - Schedule of Weighted Average Number of Shares (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="EarningsperCommonShareNarrativeDetails" roleURI="http://wd40.com/role/EarningsperCommonShareNarrativeDetails">
+        <link:definition>9955550 - Disclosure - Earnings per Common Share- Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="RevenueScheduleofRevenuesbySegmentandMajorSourceDetails" roleURI="http://wd40.com/role/RevenueScheduleofRevenuesbySegmentandMajorSourceDetails">
+        <link:definition>9955551 - Disclosure - Revenue - Schedule of Revenues by Segment and Major Source (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="RevenueNarrativeDetails" roleURI="http://wd40.com/role/RevenueNarrativeDetails">
+        <link:definition>9955552 - Disclosure - Revenue - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CommitmentsandContingenciesScheduleofMinimumPurchaseObligationsDetails" roleURI="http://wd40.com/role/CommitmentsandContingenciesScheduleofMinimumPurchaseObligationsDetails">
+        <link:definition>9955553 - Disclosure - Commitments and Contingencies - Schedule of Minimum Purchase Obligations (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="CommitmentsandContingenciesNarrativeDetails" roleURI="http://wd40.com/role/CommitmentsandContingenciesNarrativeDetails">
+        <link:definition>9955554 - Disclosure - Commitments and Contingencies - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesScheduleofIncomeBeforeIncomeTaxDomesticandForeignDetails" roleURI="http://wd40.com/role/IncomeTaxesScheduleofIncomeBeforeIncomeTaxDomesticandForeignDetails">
+        <link:definition>9955555 - Disclosure - Income Taxes - Schedule of Income Before Income Tax, Domestic and Foreign (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesScheduleofComponentsofIncomeTaxExpenseBenefitDetails" roleURI="http://wd40.com/role/IncomeTaxesScheduleofComponentsofIncomeTaxExpenseBenefitDetails">
+        <link:definition>9955556 - Disclosure - Income Taxes - Schedule of Components of Income Tax Expense (Benefit) (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesScheduleofDeferredTaxAssetsandLiabilitiesDetails" roleURI="http://wd40.com/role/IncomeTaxesScheduleofDeferredTaxAssetsandLiabilitiesDetails">
+        <link:definition>9955557 - Disclosure - Income Taxes - Schedule of Deferred Tax Assets and Liabilities (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesNarrativeDetails" roleURI="http://wd40.com/role/IncomeTaxesNarrativeDetails">
+        <link:definition>9955558 - Disclosure - Income Taxes - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesScheduleofStatutoryFederalEffectiveIncomeTaxRateReconciliationDetails" roleURI="http://wd40.com/role/IncomeTaxesScheduleofStatutoryFederalEffectiveIncomeTaxRateReconciliationDetails">
+        <link:definition>9955559 - Disclosure - Income Taxes - Schedule of Statutory Federal Effective Income Tax Rate Reconciliation (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="IncomeTaxesScheduleofUnrecognizedTaxBenefitsRollForwardDetails" roleURI="http://wd40.com/role/IncomeTaxesScheduleofUnrecognizedTaxBenefitsRollForwardDetails">
+        <link:definition>9955560 - Disclosure - Income Taxes - Schedule of Unrecognized Tax Benefits Roll Forward (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationNarrativeDetails" roleURI="http://wd40.com/role/StockbasedCompensationNarrativeDetails">
+        <link:definition>9955561 - Disclosure - Stock-based Compensation - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationScheduleofStockbasedCompensationExpenseDetails" roleURI="http://wd40.com/role/StockbasedCompensationScheduleofStockbasedCompensationExpenseDetails">
+        <link:definition>9955562 - Disclosure - Stock-based Compensation - Schedule of Stock-based Compensation Expense (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationScheduleofRestrictedStockUnitsActivityDetails" roleURI="http://wd40.com/role/StockbasedCompensationScheduleofRestrictedStockUnitsActivityDetails">
+        <link:definition>9955563 - Disclosure - Stock-based Compensation - Schedule of Restricted Stock Units Activity (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationScheduleofValuationAssumptionsDetails" roleURI="http://wd40.com/role/StockbasedCompensationScheduleofValuationAssumptionsDetails">
+        <link:definition>9955564 - Disclosure - Stock-based Compensation - Schedule of Valuation Assumptions (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationScheduleofMarketShareUnitsActivityDetails" roleURI="http://wd40.com/role/StockbasedCompensationScheduleofMarketShareUnitsActivityDetails">
+        <link:definition>9955565 - Disclosure - Stock-based Compensation - Schedule of Market Share Units Activity (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="StockbasedCompensationScheduleofPerformanceShareUnitsDetails" roleURI="http://wd40.com/role/StockbasedCompensationScheduleofPerformanceShareUnitsDetails">
+        <link:definition>9955566 - Disclosure - Stock-based Compensation - Schedule of Performance Share Units (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="OtherBenefitPlansDetails" roleURI="http://wd40.com/role/OtherBenefitPlansDetails">
+        <link:definition>9955567 - Disclosure - Other Benefit Plans (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BusinessSegmentsandForeignOperationsNarrativeDetails" roleURI="http://wd40.com/role/BusinessSegmentsandForeignOperationsNarrativeDetails">
+        <link:definition>9955568 - Disclosure - Business Segments and Foreign Operations - Narrative (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BusinessSegmentsandForeignOperationsSummaryInformationbyReportableSegmentsDetails" roleURI="http://wd40.com/role/BusinessSegmentsandForeignOperationsSummaryInformationbyReportableSegmentsDetails">
+        <link:definition>9955569 - Disclosure - Business Segments and Foreign Operations - Summary Information by Reportable Segments (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BusinessSegmentsandForeignOperationsScheduleofNetSalesbyProductGroupDetails" roleURI="http://wd40.com/role/BusinessSegmentsandForeignOperationsScheduleofNetSalesbyProductGroupDetails">
+        <link:definition>9955570 - Disclosure - Business Segments and Foreign Operations - Schedule of Net Sales by Product Group (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="BusinessSegmentsandForeignOperationsNetSalesandLongLivedAssetsbyGeographicalAreaDetails" roleURI="http://wd40.com/role/BusinessSegmentsandForeignOperationsNetSalesandLongLivedAssetsbyGeographicalAreaDetails">
+        <link:definition>9955571 - Disclosure - Business Segments and Foreign Operations - Net Sales and Long-Lived Assets by Geographical Area (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+      <link:roleType id="SubsequentEventsDetails" roleURI="http://wd40.com/role/SubsequentEventsDetails">
+        <link:definition>9955572 - Disclosure - Subsequent Events (Details)</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element id="wdfc_AuditInformationAbstract" abstract="true" name="AuditInformationAbstract" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:stringItemType"/>
+  <xs:element id="wdfc_LeaseRightOfUseAsset" abstract="false" name="LeaseRightOfUseAsset" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_TaxBenefitFromReleaseOfUncertainTaxPosition" abstract="false" name="TaxBenefitFromReleaseOfUncertainTaxPosition" nillable="true" xbrli:periodType="duration" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_IncreaseDecreaseInOperatingLeaseAssetsAndLiabilitiesNet" abstract="false" name="IncreaseDecreaseInOperatingLeaseAssetsAndLiabilitiesNet" nillable="true" xbrli:periodType="duration" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_IncreaseDecreaseInOtherNoncurrentLiabilitiesAndIncomeTaxesPayable" abstract="false" name="IncreaseDecreaseInOtherNoncurrentLiabilitiesAndIncomeTaxesPayable" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_FinanceLeaseRightOfUseAssetSettledWithPrepaidDeposit" abstract="false" name="FinanceLeaseRightOfUseAssetSettledWithPrepaidDeposit" nillable="true" xbrli:periodType="duration" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_SupplementalCashFlowInformationCashPaidDuringPeriodAbstract" abstract="true" name="SupplementalCashFlowInformationCashPaidDuringPeriodAbstract" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:stringItemType"/>
+  <xs:element id="wdfc_MajorSuppliersPolicyPolicyTextBlock" abstract="false" name="MajorSuppliersPolicyPolicyTextBlock" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:textBlockItemType"/>
+  <xs:element id="wdfc_InsuranceCoveragePolicyTextBlock" abstract="false" name="InsuranceCoveragePolicyTextBlock" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:textBlockItemType"/>
+  <xs:element id="wdfc_RevenueFromContractWithCustomerShippingAndHandlingCostsPolicyTextBlock" abstract="false" name="RevenueFromContractWithCustomerShippingAndHandlingCostsPolicyTextBlock" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:textBlockItemType"/>
+  <xs:element id="wdfc_RightOfUseAssetsAndLeaseLiabilitiesTableTextBlock" abstract="false" name="RightOfUseAssetsAndLeaseLiabilitiesTableTextBlock" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:textBlockItemType"/>
+  <xs:element id="wdfc_ScheduleOfAccruedPayrollAndRelatedExpensesTableTableTextBlock" abstract="false" name="ScheduleOfAccruedPayrollAndRelatedExpensesTableTableTextBlock" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:textBlockItemType"/>
+  <xs:element id="wdfc_ScheduleOfShareBasedPaymentAwardValuationAssumptionsTableTextBlock" abstract="false" name="ScheduleOfShareBasedPaymentAwardValuationAssumptionsTableTextBlock" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:textBlockItemType"/>
+  <xs:element id="wdfc_InternalUseSoftwareAndCloudComputingArrangementsMember" abstract="false" name="InternalUseSoftwareAndCloudComputingArrangementsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_OutBoundShippingAndHandlingCosts" abstract="false" name="OutBoundShippingAndHandlingCosts" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_MachineryEquipmentAndVehiclesMember" abstract="false" name="MachineryEquipmentAndVehiclesMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_ComputerAndOfficeEquipmentMember" abstract="false" name="ComputerAndOfficeEquipmentMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_HomecareAndCleaningProductBusinessesMember" abstract="true" name="HomecareAndCleaningProductBusinessesMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_AmericasSegmentMember" abstract="false" name="AmericasSegmentMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_EuropeIndiaMiddleEastAndAfricaSegmentMember" abstract="false" name="EuropeIndiaMiddleEastAndAfricaSegmentMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_DisposalGroupIncludingDiscontinuedOperationConsiderationDeferredPaymentAmount" abstract="false" name="DisposalGroupIncludingDiscontinuedOperationConsiderationDeferredPaymentAmount" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_DisposalGroupIncludingDiscontinuedOperationConsiderationDeferredPaymentPeriodDue" abstract="false" name="DisposalGroupIncludingDiscontinuedOperationConsiderationDeferredPaymentPeriodDue" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:durationItemType"/>
+  <xs:element id="wdfc_DisposalGroupIncludingDiscontinuedOperationConsiderationInventoryAmount" abstract="false" name="DisposalGroupIncludingDiscontinuedOperationConsiderationInventoryAmount" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_DisposalGroupIncludingDiscontinuedOperationConsiderationInventoryPeriodDue" abstract="false" name="DisposalGroupIncludingDiscontinuedOperationConsiderationInventoryPeriodDue" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:durationItemType"/>
+  <xs:element id="wdfc_DisposalGroupIncludingDiscontinuedOperationContingentConsiderationEarnOutPeriod" abstract="false" name="DisposalGroupIncludingDiscontinuedOperationContingentConsiderationEarnOutPeriod" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:durationItemType"/>
+  <xs:element id="wdfc_DisposalGroupIncludingDiscontinuedOperationContingentConsiderationAmount" abstract="false" name="DisposalGroupIncludingDiscontinuedOperationContingentConsiderationAmount" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_TheronMarketingLtdaMember" abstract="true" name="TheronMarketingLtdaMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_InventoryProductHeldAtContractManufacturersNetOfReserves" abstract="false" name="InventoryProductHeldAtContractManufacturersNetOfReserves" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_InventoryHeldForSale" abstract="false" name="InventoryHeldForSale" nillable="true" xbrli:periodType="instant" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_AsiaPacificSegmentMember" abstract="false" name="AsiaPacificSegmentMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_SpotShotMember" abstract="true" name="SpotShotMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_FiniteLivedIntangibleAssetsHeldForSale" abstract="false" name="FiniteLivedIntangibleAssetsHeldForSale" nillable="true" xbrli:periodType="instant" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_FiniteLivedIntangibleAssetsHeldForSaleAdjustments" abstract="false" name="FiniteLivedIntangibleAssetsHeldForSaleAdjustments" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_FiniteLivedIntangibleAssetsSoldAdjustments" abstract="false" name="FiniteLivedIntangibleAssetsSoldAdjustments" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_AccrualForSalesExciseAndOtherTaxesCurrent" abstract="false" name="AccrualForSalesExciseAndOtherTaxesCurrent" nillable="true" xbrli:periodType="instant" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_EuropeIndiaMiddleEastAndAfricaSubsidiaryMember" abstract="false" name="EuropeIndiaMiddleEastAndAfricaSubsidiaryMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_OtherUnsecuredDebtMember" abstract="false" name="OtherUnsecuredDebtMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_NoteAgreementAndCreditAgreementMember" abstract="false" name="NoteAgreementAndCreditAgreementMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_NumberOfDebtAgreements" abstract="false" name="NumberOfDebtAgreements" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:integerItemType"/>
+  <xs:element id="wdfc_EarningsBeforeInterestTaxesDepreciationAndAmortizationLeverageRatio" abstract="false" name="EarningsBeforeInterestTaxesDepreciationAndAmortizationLeverageRatio" nillable="true" xbrli:periodType="instant" substitutionGroup="xbrli:item" type="xbrli:pureItemType"/>
+  <xs:element id="wdfc_EarningsBeforeInterestTaxesDepreciationAndAmortizationInterestCoverageRatio" abstract="false" name="EarningsBeforeInterestTaxesDepreciationAndAmortizationInterestCoverageRatio" nillable="true" xbrli:periodType="instant" substitutionGroup="xbrli:item" type="xbrli:pureItemType"/>
+  <xs:element id="wdfc_SeriesANotesMember" abstract="false" name="SeriesANotesMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_SeriesBNotesMember" abstract="false" name="SeriesBNotesMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_SeriesCNotesMember" abstract="false" name="SeriesCNotesMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_DebtInstrumentPeriodicPaymentRemainingPrincipal" abstract="false" name="DebtInstrumentPeriodicPaymentRemainingPrincipal" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_NetIncomeAllocatedToParticipatingSecurities" abstract="false" name="NetIncomeAllocatedToParticipatingSecurities" nillable="true" xbrli:periodType="duration" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_MaintenanceProductsMember" abstract="true" name="MaintenanceProductsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_WD40MultiUseProductMember" abstract="true" name="WD40MultiUseProductMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_WD40SpecialistMember" abstract="true" name="WD40SpecialistMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_OtherMaintenanceProductsMember" abstract="true" name="OtherMaintenanceProductsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_HomecareAndCleaningProductsMember" abstract="true" name="HomecareAndCleaningProductsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_RebateOtherDiscountsMember" abstract="false" name="RebateOtherDiscountsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_CashDiscountsMember" abstract="false" name="CashDiscountsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_CashDiscount" abstract="false" name="CashDiscount" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_SeniorOfficersAndDirectorsMember" abstract="false" name="SeniorOfficersAndDirectorsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_IndemnificationGuaranteeTwoMember" abstract="true" name="IndemnificationGuaranteeTwoMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_ShortTermPurchaseCommitmentPeriod" abstract="false" name="ShortTermPurchaseCommitmentPeriod" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:durationItemType"/>
+  <xs:element id="wdfc_IncomeTaxTable" abstract="true" name="IncomeTaxTable" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrldt:hypercubeItem" type="xbrli:stringItemType"/>
+  <xs:element id="wdfc_IncomeTaxLineItems" abstract="true" name="IncomeTaxLineItems" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:stringItemType"/>
+  <xs:element id="wdfc_DeferredTaxAssetUncertainTaxPositionsAndRelatedInterest" abstract="false" name="DeferredTaxAssetUncertainTaxPositionsAndRelatedInterest" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_DeferredTaxAssetsUniformCapitalization" abstract="false" name="DeferredTaxAssetsUniformCapitalization" nillable="true" xbrli:periodType="instant" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_EffectiveIncomeTaxRateReconciliationReleaseOfUncertainTaxPositions" abstract="false" name="EffectiveIncomeTaxRateReconciliationReleaseOfUncertainTaxPositions" nillable="true" xbrli:periodType="duration" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_UnrecognizedTaxBenefitsIncludingIncomeTaxPenaltiesAndInterestAccrued" abstract="false" name="UnrecognizedTaxBenefitsIncludingIncomeTaxPenaltiesAndInterestAccrued" nillable="true" xbrli:periodType="instant" xbrli:balance="credit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_EffectiveIncomeTaxRateReconciliationNetBenefitFromGlobalIntangibleLowTaxedIncomeAndForeignDerivedIntangibleIncomeAmount" abstract="false" name="EffectiveIncomeTaxRateReconciliationNetBenefitFromGlobalIntangibleLowTaxedIncomeAndForeignDerivedIntangibleIncomeAmount" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_EffectiveIncomeTaxRateReconciliationUncertainTaxPositions" abstract="false" name="EffectiveIncomeTaxRateReconciliationUncertainTaxPositions" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_EffectiveIncomeTaxRateReconciliationUncertainTaxPositionsInterestAndOtherTrueUps" abstract="false" name="EffectiveIncomeTaxRateReconciliationUncertainTaxPositionsInterestAndOtherTrueUps" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_ShareBasedPaymentArrangementHighLevelEmployeesMember" abstract="false" name="ShareBasedPaymentArrangementHighLevelEmployeesMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_MarketShareUnitsMember" abstract="false" name="MarketShareUnitsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_DeferredPerformanceUnitsMember" abstract="false" name="DeferredPerformanceUnitsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardPeriodOfSeparationFromService" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardPeriodOfSeparationFromService" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:durationItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationVestingPercent" abstract="false" name="ShareBasedCompensationVestingPercent" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:percentItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVested" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVested" nillable="true" xbrli:periodType="instant" substitutionGroup="xbrli:item" type="xbrli:sharesItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedWeightedAverageGrantDateFairValue" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedWeightedAverageGrantDateFairValue" nillable="true" xbrli:periodType="instant" substitutionGroup="xbrli:item" type="dtr-types:perShareItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsPerformanceFactorAdjustments" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsPerformanceFactorAdjustments" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:sharesItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsConvertedInPeriod" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsConvertedInPeriod" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="xbrli:sharesItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsPerformanceFactorAdjustmentsWeightedAverageGrantDateFairValue" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsPerformanceFactorAdjustmentsWeightedAverageGrantDateFairValue" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:perShareItemType"/>
+  <xs:element id="wdfc_ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsConvertedInPeriodWeightedAverageGrantDateFairValue" abstract="false" name="ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsConvertedInPeriodWeightedAverageGrantDateFairValue" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:perShareItemType"/>
+  <xs:element id="wdfc_InternationalPensionPlansDefinedBenefitMember" abstract="false" name="InternationalPensionPlansDefinedBenefitMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+  <xs:element id="wdfc_DefinedContributionPlanEmployerMatchingContributionPercentOfEmployeesGrossPay" abstract="false" name="DefinedContributionPlanEmployerMatchingContributionPercentOfEmployeesGrossPay" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:percentItemType"/>
+  <xs:element id="wdfc_DiscretionaryNonElectiveContributionPercentage" abstract="false" name="DiscretionaryNonElectiveContributionPercentage" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:percentItemType"/>
+  <xs:element id="wdfc_DepartmentExpense" abstract="false" name="DepartmentExpense" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_FreightExpense" abstract="false" name="FreightExpense" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_DepreciationDepletionAndAmortizationExcludingAmortizationOfImplementationCost" abstract="false" name="DepreciationDepletionAndAmortizationExcludingAmortizationOfImplementationCost" nillable="true" xbrli:periodType="duration" xbrli:balance="debit" substitutionGroup="xbrli:item" type="xbrli:monetaryItemType"/>
+  <xs:element id="wdfc_MultiPurposeMaintenanceProductsMember" abstract="true" name="MultiPurposeMaintenanceProductsMember" nillable="true" xbrli:periodType="duration" substitutionGroup="xbrli:item" type="dtr-types:domainItemType"/>
+</xs:schema>

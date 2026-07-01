@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:dei="http://xbrl.sec.gov/dei/2021"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="wdfc-20220620.xsd" xlink:type="simple"/>
+    <context id="Duration_6_20_2022_To_6_20_2022">
+        <entity>
+            <identifier scheme="http://www.sec.gov/CIK">0000105132</identifier>
+        </entity>
+        <period>
+            <startDate>2022-06-20</startDate>
+            <endDate>2022-06-20</endDate>
+        </period>
+    </context>
+    <dei:AmendmentFlag
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-e5412da9-f29a-4493-978d-8d57f381c9d4">false</dei:AmendmentFlag>
+    <dei:EntityCentralIndexKey
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-1679a515-3d79-4ebe-8f1e-54d0394d8188">0000105132</dei:EntityCentralIndexKey>
+    <dei:DocumentType
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-98f73ed1-6759-4a8e-8eea-c04c23606df2">8-K</dei:DocumentType>
+    <dei:DocumentPeriodEndDate
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-ba12d080-cf95-4dc2-b192-2f0fec9fe363">2022-06-20</dei:DocumentPeriodEndDate>
+    <dei:EntityRegistrantName
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-b6fa9b7e-c571-4393-ae6d-3f8e262df328">WD-40 COMPANY</dei:EntityRegistrantName>
+    <dei:EntityIncorporationStateCountryCode
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-4f15d28a-c57a-482c-8f82-29dbaacf5a23">DE</dei:EntityIncorporationStateCountryCode>
+    <dei:EntityFileNumber
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-87255fd4-c107-4001-89dd-937c026bb0a0">000-06936</dei:EntityFileNumber>
+    <dei:EntityTaxIdentificationNumber
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-0a077c3f-d6d9-4cf6-ba81-7622518a3d31">95-1797918</dei:EntityTaxIdentificationNumber>
+    <dei:EntityAddressAddressLine1
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-d416d69f-fa30-4bfc-9b47-dba93aeb0e0c">9715 Businesspark Avenue</dei:EntityAddressAddressLine1>
+    <dei:EntityAddressCityOrTown
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-a624c380-ff23-4e7b-b5e3-70bdd337849b">San Diego</dei:EntityAddressCityOrTown>
+    <dei:EntityAddressStateOrProvince
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-33bd9229-e097-42d7-9c99-bc6585a7f665">CA</dei:EntityAddressStateOrProvince>
+    <dei:EntityAddressPostalZipCode
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-4df4b5f6-f301-4006-bb15-abc59b01b166">92131</dei:EntityAddressPostalZipCode>
+    <dei:CityAreaCode
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-e1fb69d1-516d-48f1-9a69-073b4373cb82">619</dei:CityAreaCode>
+    <dei:LocalPhoneNumber
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-601e6e6f-1576-4927-9204-db130817a14e">275-1400</dei:LocalPhoneNumber>
+    <dei:WrittenCommunications
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-33b4b31a-1fec-4445-a75f-527664fb1a99">false</dei:WrittenCommunications>
+    <dei:SolicitingMaterial
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-e3a2d68f-0bc3-4e6e-a8f3-dd26ac2487c4">false</dei:SolicitingMaterial>
+    <dei:PreCommencementTenderOffer
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-eb108078-0a96-4b12-b25f-7c335f0a7fa8">false</dei:PreCommencementTenderOffer>
+    <dei:PreCommencementIssuerTenderOffer
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-2ea26482-81c1-4111-939b-2c94d31dc282">false</dei:PreCommencementIssuerTenderOffer>
+    <dei:Security12bTitle
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-ef8fe1be-f08a-489f-8166-28eea416df6e">Common stock, par value $0.001 per share</dei:Security12bTitle>
+    <dei:TradingSymbol
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-ef78b1c6-4ea7-4dda-8d81-9be495e77ea6">WDFC</dei:TradingSymbol>
+    <dei:SecurityExchangeName
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-a7e1946e-e642-4193-ba52-8843b83c02a1">NASDAQ</dei:SecurityExchangeName>
+    <dei:EntityEmergingGrowthCompany
+      contextRef="Duration_6_20_2022_To_6_20_2022"
+      id="ct-nonNumeric-106a6d7b-5f75-415f-aec1-a7afa902c13e">false</dei:EntityEmergingGrowthCompany>
+</xbrl>

@@ -1,0 +1,46 @@
+{
+  "accession": "0001567619-20-012327",
+  "files": [
+    {
+      "filename": "xslF345X02_doc1.xml",
+      "size": 5642,
+      "sha256": "1ac1f755766ff5659490eaecc56894b9fcbcb052a3e78663b8154c4c0e770a51"
+    },
+    {
+      "filename": "index.json",
+      "size": 942,
+      "sha256": "32518e0f69eb129582bc17ef10057ed984824326b23aae1d170cce51cde01ae8"
+    },
+    {
+      "filename": "0001567619-20-012327.txt",
+      "size": 11413,
+      "sha256": "21f6d159641aa406aa6ce3fc8495049cce572153d3b7d7ff907069bbed3a6f48"
+    },
+    {
+      "filename": "poa_monteagudo.htm",
+      "size": 3429,
+      "sha256": "9c43c57d3a3f0a8ebb3b9d7f23b60524773d39301689253591d89fc11b941e9c"
+    },
+    {
+      "filename": "0001567619-20-012327-index.html",
+      "size": 1194,
+      "sha256": "ecfb0435f8615b0fa798c3c8a264b22e29eae870bf84c96dcddf04ec67511e1c"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 942,
+      "sha256": "32518e0f69eb129582bc17ef10057ed984824326b23aae1d170cce51cde01ae8"
+    },
+    {
+      "filename": "doc1.xml",
+      "size": 742,
+      "sha256": "92a6661198622eb20d423d8e776e81d78ca5f0753f5a113acce6706502bf79e2"
+    },
+    {
+      "filename": "0001567619-20-012327-index-headers.html",
+      "size": 1388,
+      "sha256": "1a2c9fe67b0047d4d955b99f6b15dc4e001e85e69c95122d24dcb0e1d449b11d"
+    }
+  ],
+  "combined_size": 25944
+}

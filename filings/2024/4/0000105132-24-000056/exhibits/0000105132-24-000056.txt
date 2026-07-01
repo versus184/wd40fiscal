@@ -1,0 +1,220 @@
+<SEC-DOCUMENT>0000105132-24-000056.txt : 20241007
+<SEC-HEADER>0000105132-24-000056.hdr.sgml : 20241007
+<ACCEPTANCE-DATETIME>20241007162133
+ACCESSION NUMBER:		0000105132-24-000056
+CONFORMED SUBMISSION TYPE:	4
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20241003
+FILED AS OF DATE:		20241007
+DATE AS OF CHANGE:		20241007
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			KIAMILEV PHENIX Q.
+		CENTRAL INDEX KEY:			0001896675
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		4
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-06936
+		FILM NUMBER:		241358109
+
+	MAIL ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WD 40 CO
+		CENTRAL INDEX KEY:			0000105132
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISCELLANEOUS CHEMICAL PRODUCTS [2890]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		IRS NUMBER:				951797918
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0831
+
+	BUSINESS ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+		BUSINESS PHONE:		6192751400
+
+	MAIL ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>4
+<SEQUENCE>1
+<FILENAME>form4.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0508</schemaVersion>
+
+    <documentType>4</documentType>
+
+    <periodOfReport>2024-10-03</periodOfReport>
+
+    <issuer>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD 40 CO</issuerName>
+        <issuerTradingSymbol>WDFC</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001896675</rptOwnerCik>
+            <rptOwnerName>KIAMILEV PHENIX Q.</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>C/O:  WD-40 COMPANY</rptOwnerStreet1>
+            <rptOwnerStreet2>9715 BUSINESSPARK AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>SAN DIEGO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>true</isOfficer>
+            <officerTitle>VP, General Counsel &amp; Corp Sec</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <aff10b5One>false</aff10b5One>
+
+    <nonDerivativeTable>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2024-10-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>637</value>
+                    <footnoteId id="F1"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F1"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>2788</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2024-10-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>665</value>
+                    <footnoteId id="F2"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F2"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3453</value>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+        <nonDerivativeTransaction>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <transactionDate>
+                <value>2024-10-03</value>
+            </transactionDate>
+            <transactionCoding>
+                <transactionFormType>4</transactionFormType>
+                <transactionCode>A</transactionCode>
+                <equitySwapInvolved>0</equitySwapInvolved>
+            </transactionCoding>
+            <transactionAmounts>
+                <transactionShares>
+                    <value>106</value>
+                    <footnoteId id="F3"/>
+                </transactionShares>
+                <transactionPricePerShare>
+                    <footnoteId id="F3"/>
+                </transactionPricePerShare>
+                <transactionAcquiredDisposedCode>
+                    <value>A</value>
+                </transactionAcquiredDisposedCode>
+            </transactionAmounts>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>3544</value>
+                    <footnoteId id="F4"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeTransaction>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Represents a grant of restricted stock units (RSUs) under the WD-40 Company 2016 Stock Incentive Plan, as amended and restated effective December 12, 2023.  Except as otherwise provided in the RSU award agreement, the RSUs vest annually over 3 years.</footnote>
+        <footnote id="F2">Represents the vesting of market share units (MSUs) upon certification of market performance achieved.  The 3-year performance cliff vesting MSUs were granted on October 12, 2021 under the WD-40 Company 2016 Stock Incentive Plan and will be settled with Issuer's Common Stock on the date provided for in the MSU award agreement.</footnote>
+        <footnote id="F3">Represents the vesting of performance stock units (PSUs) upon certification of fiscal year 2024 performance achieved.  The PSUs were granted on October 5, 2023 under the WD-40 Company 2016 Stock Incentive Plan and will be settled with Issuer's restricted Common Stock on the date provided for in the PSU award agreement.  Reporting Person may not sell such restricted stock before termination of employment.</footnote>
+        <footnote id="F4">Total includes:  (i) 2,144 unvested RSUs (which include the grant of RSUs reported in this Form 4), (ii) 665 shares of Common Stock to be received upon settlement of MSUs, (iii) 106 shares of restricted Common Stock to be received upon settlement of PSUs, and (iv) 209 shares held in Reporting Person's WD-40 Company Profit Sharing / 401(k) Plan account.  The current balance in the 401(k) account reflects a net reduction of 15 shares from the previously reported balance (224 shares) for the following stock activity:  (a) on May 1, 2023 and May 28, 2024, the 401(k) plan administrator unilaterally liquidated WDFC shares with a total value of approximately $4,000 to return excess 401(k) contributions for tax years 2022 and 2023 to Reporting Person, and (b) from July 2023 through July 2024, Reporting Person received quarterly stock dividends.</footnote>
+    </footnotes>
+
+    <ownerSignature>
+        <signatureName>Ann T. Nguyen, attorney-in-fact for Phenix Q. Kiamilev</signatureName>
+        <signatureDate>2024-10-07</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

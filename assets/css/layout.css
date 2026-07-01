@@ -1,0 +1,245 @@
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+section{position:relative;padding:140px 0}
+@media(max-width:700px){section{padding:90px 0}}
+
+/* ─── Liquid Glass Sidebar ─── */
+body{display:flex;min-height:100vh}
+
+.sidebar{
+  position:fixed;top:8px;bottom:8px;left:8px;
+  width:var(--sidebar-width);z-index:100;
+  display:flex;flex-direction:column;
+  border-radius:18px;
+  background:var(--sidebar-bg);
+  backdrop-filter:blur(var(--sidebar-blur));-webkit-backdrop-filter:blur(var(--sidebar-blur));
+  border:1px solid var(--border);
+  box-shadow:0 8px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.06);
+  transition:transform .35s var(--ease-spring), box-shadow .35s ease;
+  overflow:hidden;
+}
+
+/* Liquid Glass specular highlight — simulates light refracting across glass */
+.sidebar::before{
+  content:'';position:absolute;inset:0;
+  border-radius:inherit;
+  background:linear-gradient(180deg,
+    rgba(255,255,255,0.05) 0%,
+    rgba(255,255,255,0.02) 15%,
+    transparent 40%,
+    transparent 65%,
+    rgba(255,255,255,0.015) 85%,
+    rgba(255,255,255,0.03) 100%
+  );
+  pointer-events:none;z-index:1;
+}
+
+/* Second highlight layer — subtle refraction edge glow */
+.sidebar::after{
+  content:'';position:absolute;inset:0;
+  border-radius:inherit;
+  background:linear-gradient(90deg, rgba(255,255,255,0.03) 0%, transparent 30%);
+  pointer-events:none;z-index:1;
+}
+
+.sidebar > *{position:relative;z-index:2}
+
+.sidebar-header{
+  display:flex;align-items:center;gap:8px;
+  padding:14px 14px 10px;flex-shrink:0;
+}
+.sidebar-icon{width:20px;height:20px;border-radius:5px;flex-shrink:0}
+.sidebar-titles{flex:1;min-width:0}
+.sidebar-title{display:block;font-size:12.5px;font-weight:600;color:var(--text);line-height:1.3;letter-spacing:-.01em}
+.sidebar-subtitle{display:block;font-size:10px;font-weight:400;color:var(--text-dim2);letter-spacing:.02em}
+.sidebar-tag{
+  display:inline-flex;align-items:center;gap:3px;
+  padding:2px 6px;border-radius:4px;background:var(--card);
+  font-size:8.5px;font-weight:600;color:var(--text-dim2);letter-spacing:.03em;text-transform:uppercase;
+  flex-shrink:0;
+}
+
+/* scroll area */
+.sidebar-scroll{
+  flex:1;overflow-y:auto;overflow-x:hidden;padding:4px 6px 4px 8px;
+  -webkit-overflow-scrolling:touch;
+}
+.sidebar-scroll::-webkit-scrollbar{width:3px}
+.sidebar-scroll::-webkit-scrollbar-track{background:transparent}
+.sidebar-scroll::-webkit-scrollbar-thumb{background:var(--text-dim2);border-radius:2px}
+
+/* ─── Chapter ─── */
+.sidebar-chapter{
+  margin-bottom:3px;
+  border-radius:12px;
+  overflow:hidden;
+  transition:background .25s;
+}
+
+.sidebar-chapter-header{
+  display:flex;align-items:center;gap:5px;width:100%;
+  padding:7px 10px 7px 10px;font-size:10.5px;font-weight:600;
+  color:var(--text-dim2);text-transform:uppercase;letter-spacing:.3px;cursor:pointer;
+  transition:color .2s,background .2s;
+  border-radius:10px;
+  position:relative;
+}
+.sidebar-chapter-header:hover{color:var(--text);background:rgba(255,255,255,0.04)}
+.chapter-number{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:17px;height:17px;border-radius:4.5px;
+  background:var(--card);font-size:8.5px;font-weight:700;color:var(--text-dim2);
+  transition:background .2s,color .2s;
+  font-variant-numeric:tabular-nums;flex-shrink:0;
+}
+.sidebar-chapter-header:hover .chapter-number{background:var(--card-hi);color:var(--text)}
+.chapter-name{flex:1;text-align:left;font-weight:500;letter-spacing:.15px}
+.chapter-pages{font-size:9.5px;font-weight:400;color:var(--text-dim2);opacity:.5}
+.chapter-chevron{
+  transition:transform .4s var(--ease-spring);color:var(--text-dim2);
+  width:13px;height:13px;flex-shrink:0;
+}
+.chapter-collapsed .chapter-chevron{transform:rotate(-90deg)}
+
+/* Liquid Glass chapter expand — iOS 26 grouped list morph */
+.sidebar-chapter-pages{
+  max-height:0;opacity:0;overflow:hidden;
+  transition:max-height .5s var(--ease-spring), opacity .35s ease, margin .4s var(--ease-spring);
+  margin-top:0;margin-bottom:0;
+}
+.sidebar-chapter:not(.chapter-collapsed) .sidebar-chapter-pages{
+  max-height:2000px;opacity:1;
+}
+
+/* iOS-style grouped list separator line */
+.sidebar-chapter-pages-inner{
+  position:relative;
+  margin:0 2px;
+  border-radius:10px;
+  background:rgba(255,255,255,0.02);
+  overflow:hidden;
+}
+
+/* ─── Page Links — iOS 26 pill style ─── */
+.sidebar-page-link{
+  display:flex;align-items:center;gap:6px;
+  padding:5px 10px 5px 10px;font-size:12px;
+  color:var(--text-dim);border-radius:7px;
+  transition:background .2s,color .2s,transform .15s;
+  position:relative;text-decoration:none;
+  margin:1px 4px;
+}
+.sidebar-page-link:hover{background:rgba(255,255,255,0.05);color:var(--text)}
+.sidebar-page-link.active{
+  background:rgba(28,95,201,0.15);
+  color:var(--blue-bright);
+  font-weight:500;
+}
+.page-dot{
+  width:5px;height:5px;border-radius:50%;
+  background:transparent;transition:background .3s,box-shadow .3s,transform .3s;
+  flex-shrink:0;
+}
+.sidebar-page-link.active .page-dot{
+  background:var(--blue-bright);
+  box-shadow:0 0 6px rgba(41,151,255,0.5);
+}
+.page-num{
+  font-variant-numeric:tabular-nums;min-width:15px;
+  font-size:10px;color:var(--text-dim2);font-weight:500;
+  text-align:right;
+}
+.sidebar-page-link.active .page-num{color:var(--blue-bright);font-weight:600}
+.page-title{line-height:1.35;font-size:12px}
+
+/* separator between page items */
+.sidebar-page-link + .sidebar-page-link{border-top:1px solid rgba(255,255,255,0.04)}
+
+/* ─── Footer ─── */
+.sidebar-footer{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:8px 12px;flex-shrink:0;gap:4px;
+  border-top:1px solid var(--border);
+  margin:0 4px;
+}
+.sidebar-footer-group{display:flex;align-items:center;gap:3px}
+.sidebar-theme-btn{
+  display:flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:7px;
+  color:var(--text-dim2);transition:background .2s,color .2s;
+}
+.sidebar-theme-btn:hover{background:var(--card-hi);color:var(--text)}
+.sidebar-theme-btn .theme-icon-sun,.sidebar-theme-btn .theme-icon-moon{position:absolute;transition:opacity .35s,transform .35s}
+[data-theme="dark"] .theme-icon-sun{opacity:1;transform:rotate(0)}
+[data-theme="dark"] .theme-icon-moon{opacity:0;transform:rotate(90deg)}
+.theme-icon-sun{opacity:0;transform:rotate(-90deg)}
+.theme-icon-moon{opacity:1;transform:rotate(0)}
+.sidebar-version{font-size:9px;color:var(--text-dim2);letter-spacing:.02em}
+
+/* ─── Main Content ─── */
+.main-content{
+  flex:1;margin-left:calc(var(--sidebar-width) + 16px);
+  min-height:100vh;display:flex;flex-direction:column;
+}
+.top-bar{
+  position:sticky;top:8px;z-index:50;
+  display:flex;align-items:center;justify-content:center;
+  height:var(--topbar-height);margin:0 28px 0 20px;
+  border-radius:14px;
+  background:rgba(0,0,0,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--border);
+  box-shadow:0 4px 24px rgba(0,0,0,0.3);
+  transition:height .3s,top .3s,margin .3s;
+}
+.top-bar--shrunk{height:36px}
+.top-bar-left{position:absolute;left:18px}
+.page-counter{font-size:11.5px;font-weight:500;color:var(--text-dim2);font-variant-numeric:tabular-nums}
+.top-bar-center{text-align:center}
+.chapter-label{font-size:11.5px;font-weight:500;color:var(--text-dim2)}
+.top-bar--shrunk .chapter-label{font-size:10px}
+.top-bar--shrunk .page-counter{font-size:10px}
+.page{flex:1;max-width:var(--content-max-width);width:100%;margin:0 auto;padding:56px 32px 80px}
+
+/* ─── Page Nav ─── */
+.page-nav{
+  display:flex;align-items:center;gap:16px;
+  padding:16px 20px;margin:0 20px 8px 20px;
+  border-radius:14px;
+  background:rgba(0,0,0,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--border);
+  box-shadow:0 2px 16px rgba(0,0,0,0.2);
+}
+.nav-btn{
+  display:flex;align-items:center;gap:8px;
+  padding:12px 18px;border-radius:14px;
+  background:var(--card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--border);color:var(--text);
+  transition:border-color .3s,transform .3s,background .3s;
+  flex:1;max-width:300px;text-decoration:none;
+}
+.nav-btn:first-child{margin-right:auto}
+.nav-btn:last-child{margin-left:auto;justify-content:flex-end}
+.nav-btn:hover{border-color:var(--border-hi);background:var(--card-hi)}
+.nav-label{font-size:11.5px;font-weight:600;color:var(--text-dim2);text-transform:uppercase;letter-spacing:.3px}
+.nav-title{font-size:12.5px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:160px}
+.nav-icon{width:16px;height:16px;flex-shrink:0;color:var(--text-dim)}
+
+/* page-header (for content pages) */
+.page-header{margin-bottom:36px}
+.page-header-meta{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12px;font-weight:500;color:var(--blue);text-transform:uppercase;letter-spacing:.5px}
+.page-header-title{font-size:32px;font-weight:700;color:var(--text);line-height:1.12;margin-bottom:8px}
+.page-header-subtitle{font-size:15px;color:var(--text-dim);line-height:1.4;max-width:620px}
+.page-body{margin-bottom:36px}
+.page-paragraph{font-size:16.5px;line-height:1.7;color:var(--text);margin-bottom:22px}
+.page-paragraph:last-child{margin-bottom:0}
+
+/* ─── Mobile ─── */
+@media(max-width:768px){
+  .sidebar{top:0;bottom:0;left:0;border-radius:0;transform:translateX(-100%);box-shadow:none}
+  .sidebar.open{transform:translateX(0)}
+  .main-content{margin-left:0}
+  .top-bar{margin:0 8px;top:4px;border-radius:12px}
+  .page{padding:32px 12px 48px}
+  .page-nav{margin:0 8px 8px;flex-direction:column;gap:8px}
+  .nav-btn{max-width:100%;width:100%}
+  .nav-title{max-width:100%}
+}

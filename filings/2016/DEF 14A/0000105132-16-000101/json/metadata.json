@@ -1,0 +1,66 @@
+{
+  "accession": "0000105132-16-000101",
+  "files": [
+    {
+      "filename": "wdfc-20161103xdef14a.htm",
+      "size": 270483,
+      "sha256": "031f95b9836834821e62afb4a2a9554ea4e5b0cdf788f82e80d2f090bbbfb1ab"
+    },
+    {
+      "filename": "index.json",
+      "size": 1643,
+      "sha256": "28c80ef6dbdc01c01f12c4dfc4f3faf33cfedd5b887b7a7ac628e15b96f3f29f"
+    },
+    {
+      "filename": "wdfc-20161103xdef14a.htm",
+      "size": 270483,
+      "sha256": "031f95b9836834821e62afb4a2a9554ea4e5b0cdf788f82e80d2f090bbbfb1ab"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 1643,
+      "sha256": "28c80ef6dbdc01c01f12c4dfc4f3faf33cfedd5b887b7a7ac628e15b96f3f29f"
+    },
+    {
+      "filename": "0000105132-16-000101-index-headers.html",
+      "size": 1931,
+      "sha256": "e32cca881112bec4ae0d9569fa7ea31fce49996d97e946ccce1e24681b51a742"
+    },
+    {
+      "filename": "wdfc-20161103xdef14ag005.jpg",
+      "size": 90467,
+      "sha256": "95f7f91fa39447a4cb5c7541846953f43448f256e9ed1f48a442668b1dffb0e7"
+    },
+    {
+      "filename": "wdfc-20161103xdef14ag004.jpg",
+      "size": 82734,
+      "sha256": "40ec7ddf867de512b0df66e1f7d2f315a36be89473651e7aee209e62803024b0"
+    },
+    {
+      "filename": "wdfc-20161103xdef14ag001.jpg",
+      "size": 34340,
+      "sha256": "9788416087228dc57c2c1c5cc329362df7852e618bf2f3067558a6f4c0938c7c"
+    },
+    {
+      "filename": "wdfc-20161103xdef14ag003.jpg",
+      "size": 32302,
+      "sha256": "44414f43c8114bc34fa3d4fec2901951dd52588db46634077ea7932534087813"
+    },
+    {
+      "filename": "wdfc-20161103xdef14ag002.jpg",
+      "size": 101200,
+      "sha256": "ef1211dde116ddfad689ac82a2570dda6dfe0a3e7d973d014bdad66c32ce3262"
+    },
+    {
+      "filename": "0000105132-16-000101.txt",
+      "size": 2514406,
+      "sha256": "f297fb51a8d006b85635ee6cd0fb09fbb319dd49367b825125799c4f49eb4808"
+    },
+    {
+      "filename": "0000105132-16-000101-index.html",
+      "size": 1284,
+      "sha256": "53c5ffa60e8b41756387d0a4d609a68cfb065f3605e8e66a6bcfbe7c422b7d49"
+    }
+  ],
+  "combined_size": 3403355
+}

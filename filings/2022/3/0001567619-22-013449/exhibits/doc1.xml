@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0206</schemaVersion>
+
+    <documentType>3</documentType>
+
+    <periodOfReport>2022-06-21</periodOfReport>
+
+    <noSecuritiesOwned>0</noSecuritiesOwned>
+
+    <issuer>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD 40 CO</issuerName>
+        <issuerTradingSymbol>WDFC</issuerTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0001935690</rptOwnerCik>
+            <rptOwnerName>Magee Edward O Jr</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerStreet1>C/O:  WD-40 COMPANY</rptOwnerStreet1>
+            <rptOwnerStreet2>9715 BUSINESSPARK AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>SAN DIEGO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isDirector>1</isDirector>
+            <isOfficer>0</isOfficer>
+            <isTenPercentOwner>0</isTenPercentOwner>
+            <isOther>0</isOther>
+            <officerTitle></officerTitle>
+            <otherText></otherText>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <nonDerivativeTable>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>56</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>Common Stock</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>493</value>
+                    <footnoteId id="F2"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <derivativeTable></derivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Shares were acquired before Reporting Person's appointment on June 20, 2022 to Issuer's Board of Directors (&quot;Board&quot;).</footnote>
+        <footnote id="F2">Amount of Securities Beneficially Owned is comprised of:  (i) 56 shares acquired before Reporting Owner's appointment to Issuer's Board, and (ii) a restricted stock unit (&quot;RSU&quot;) award covering 437 shares of Issuer's common stock granted in accordance with the Issuer's Directors' Compensation Policy and Election Plan adopted on October 12, 2021.  This RSU award, which was granted effective June 21, 2022 and had an aggregate fair market value of approximately $80,000 on such date, is the non-elective portion of annual director compensation.  The RSUs, which are common stock equivalents and fully vested, will be settled solely with Issuer's common stock following termination of the Reporting Person's service as a director.</footnote>
+    </footnotes>
+
+    <remarks>See attached Power of Attorney dated June 20, 2022.</remarks>
+
+    <ownerSignature>
+        <signatureName>Phenix Q. Kiamilev, attorney-in-fact for Edward O. Magee, Jr.</signatureName>
+        <signatureDate>2022-06-28</signatureDate>
+    </ownerSignature>
+</ownershipDocument>

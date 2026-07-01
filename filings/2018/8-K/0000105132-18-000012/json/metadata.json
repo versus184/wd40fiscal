@@ -1,0 +1,76 @@
+{
+  "accession": "0000105132-18-000012",
+  "files": [
+    {
+      "filename": "wdfc-20180227x8k.htm",
+      "size": 8241,
+      "sha256": "c5edd0bf72644bb301ce161cd028c216fbaee1da678ca48cf32f80a62d95f10d"
+    },
+    {
+      "filename": "index.json",
+      "size": 1950,
+      "sha256": "4d41dbfc775c6d856c7b02fa0d2ef4ced83ccb8707e17a7441de29664fdf3c21"
+    },
+    {
+      "filename": "0000105132-18-000012-index.html",
+      "size": 1486,
+      "sha256": "c8c816973c78bffff790b020a6b58bcf13e94876029e9ed4a45014faca1f0644"
+    },
+    {
+      "filename": "0000105132-18-000012.txt",
+      "size": 459325,
+      "sha256": "5996a3f1f75c7ec5df0ff5b3dc6967081352dc9dbceb5950684945e415c1a605"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 1950,
+      "sha256": "4d41dbfc775c6d856c7b02fa0d2ef4ced83ccb8707e17a7441de29664fdf3c21"
+    },
+    {
+      "filename": "wdfc-20180227x8k.htm",
+      "size": 8241,
+      "sha256": "c5edd0bf72644bb301ce161cd028c216fbaee1da678ca48cf32f80a62d95f10d"
+    },
+    {
+      "filename": "wdfc-20180227xex10_ag004.jpg",
+      "size": 3591,
+      "sha256": "029d8a411d8016656dbc1f4f7061e7fa1cc878f9c26173345d49ca6371d53a89"
+    },
+    {
+      "filename": "wdfc-20180227xex10_ag001.jpg",
+      "size": 11007,
+      "sha256": "558af48c7872bd415e63bc7eac63d4594592063a4c594712be9705c4e4a24316"
+    },
+    {
+      "filename": "wdfc-20180227xex10_ag003.jpg",
+      "size": 9425,
+      "sha256": "8236ed1eb85b2d164fa7628ab2ef046446ebbe7d9c6cd417dd43fa9d3b360c03"
+    },
+    {
+      "filename": "wdfc-20180227xex10_ag002.jpg",
+      "size": 3922,
+      "sha256": "15d4a8a0bd879a12fc561359a131d53bca86f02eaf3d591c0b20fdc4aece8a8c"
+    },
+    {
+      "filename": "0000105132-18-000012-index-headers.html",
+      "size": 2380,
+      "sha256": "91cf88778fd36ee918f40f644b0cacd5dac49188bf23ba4b1621eed1fcd33235"
+    },
+    {
+      "filename": "wdfc-20180227xex10_a.htm",
+      "size": 23380,
+      "sha256": "a6a3e563951d4930500972ad132c9f8b221fe7ad9e1d1bca21014b46bfd0505c"
+    },
+    {
+      "filename": "wdfc-20180227xex10_c.htm",
+      "size": 5821,
+      "sha256": "e77aea5ba8bdf30c2202bc5f2d88b23335debdae9e75e4b0241405a9011ad6d6"
+    },
+    {
+      "filename": "wdfc-20180227xex10_b.htm",
+      "size": 7008,
+      "sha256": "d4b6d52ebb038fd64b01649bbabef7b98f8fc31e6db7bbdce6594a25963f829d"
+    }
+  ],
+  "combined_size": 548224
+}

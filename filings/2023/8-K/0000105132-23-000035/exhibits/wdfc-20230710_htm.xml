@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl
+  xml:lang="en-US"
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:dei="http://xbrl.sec.gov/dei/2022"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="wdfc-20230710.xsd" xlink:type="simple"/>
+    <context id="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710">
+        <entity>
+            <identifier scheme="http://www.sec.gov/CIK">0000105132</identifier>
+        </entity>
+        <period>
+            <startDate>2023-07-10</startDate>
+            <endDate>2023-07-10</endDate>
+        </period>
+    </context>
+    <dei:AmendmentFlag
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-21">false</dei:AmendmentFlag>
+    <dei:EntityCentralIndexKey
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-22">0000105132</dei:EntityCentralIndexKey>
+    <dei:DocumentType
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-1">8-K</dei:DocumentType>
+    <dei:DocumentPeriodEndDate
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-2">2023-07-10</dei:DocumentPeriodEndDate>
+    <dei:EntityRegistrantName
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-3">WD-40 COMPANY</dei:EntityRegistrantName>
+    <dei:EntityIncorporationStateCountryCode
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-4">DE</dei:EntityIncorporationStateCountryCode>
+    <dei:EntityFileNumber
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-5">000-06936</dei:EntityFileNumber>
+    <dei:EntityTaxIdentificationNumber
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-6">95-1797918</dei:EntityTaxIdentificationNumber>
+    <dei:EntityAddressAddressLine1
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-7">9715 Businesspark Avenue</dei:EntityAddressAddressLine1>
+    <dei:EntityAddressCityOrTown
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-8">San Diego</dei:EntityAddressCityOrTown>
+    <dei:EntityAddressStateOrProvince
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-9">CA</dei:EntityAddressStateOrProvince>
+    <dei:EntityAddressPostalZipCode
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-10">92131</dei:EntityAddressPostalZipCode>
+    <dei:CityAreaCode
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-11">(619)</dei:CityAreaCode>
+    <dei:LocalPhoneNumber
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-12">275-1400</dei:LocalPhoneNumber>
+    <dei:WrittenCommunications
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-13">false</dei:WrittenCommunications>
+    <dei:SolicitingMaterial
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-14">false</dei:SolicitingMaterial>
+    <dei:PreCommencementTenderOffer
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-15">false</dei:PreCommencementTenderOffer>
+    <dei:PreCommencementIssuerTenderOffer
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-16">false</dei:PreCommencementIssuerTenderOffer>
+    <dei:Security12bTitle
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-17">Common stock, par value $0.001 per share</dei:Security12bTitle>
+    <dei:TradingSymbol
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-18">WDFC</dei:TradingSymbol>
+    <dei:SecurityExchangeName
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-19">NASDAQ</dei:SecurityExchangeName>
+    <dei:EntityEmergingGrowthCompany
+      contextRef="icd92dc8ef0b546f8a6cdeace5d66ed42_D20230710-20230710"
+      id="f-20">false</dei:EntityEmergingGrowthCompany>
+</xbrl>

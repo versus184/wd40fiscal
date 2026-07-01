@@ -1,0 +1,5 @@
+# doc1.xml
+
+```
+X0306 4 2018-02-13 0 0000105132 WD 40 CO WDFC 0001191593 FREEMAN MICHAEL L 9715 CUDAHY PLACE SAN DIEGO CA 92131 0 1 0 0 Chief Strategy Officer Common Stock 2018-02-13 4 S 0 4861 119.58 D 24192.636 D Transaction pursuant to trading plan adopted pursuant to Rule 10b5-1 under Securities Exchange Act of 1934. Average price for multiple sales at prices ranging from $118.85 to $120.03 per share. Total includes 2,401.636 shares held in WD-40 Company Profit Sharing Plan (Company Stock Fund) account. Also includes 5,539 Restricted Stock Units, of which 1,568 are subject to future vesting, 909 (target number) Market Share Units (MSUs) awarded to the reporting person in 2015, all of which are subject to future vesting, and 334 vested Deferred Performance Units (Common Stock equivalents). MSUs (which are performance-based equity awards) that were granted to the reporting person on October 11, 2016 and October 9, 2017 are not reported herein as beneficially owned Common Stock equivalents. Richard T. Clampitt, attorney-in-fact for Michael L Freeman 2018-02-14
+```

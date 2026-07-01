@@ -1,0 +1,46 @@
+{
+  "accession": "0001567619-20-020914",
+  "files": [
+    {
+      "filename": "xslF345X02_doc1.xml",
+      "size": 5625,
+      "sha256": "bcd99136037b1b69e769161303e7510767ab1e2c37d433cc924516489469c21a"
+    },
+    {
+      "filename": "index.json",
+      "size": 936,
+      "sha256": "15913bd57dac31346d7fde4397010d91a51a876a6d980fb84892ca8a3d1d42b1"
+    },
+    {
+      "filename": "0001567619-20-020914-index.html",
+      "size": 1204,
+      "sha256": "cf240ef2f6e7bee040c026d88db9137bee3133436aa4e4645c9666813417d94e"
+    },
+    {
+      "filename": "0001567619-20-020914.txt",
+      "size": 13140,
+      "sha256": "78ee9f319f69e73fdd3c63f1474128f382b04509c388cc651feae88f1355e17a"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 936,
+      "sha256": "15913bd57dac31346d7fde4397010d91a51a876a6d980fb84892ca8a3d1d42b1"
+    },
+    {
+      "filename": "doc1.xml",
+      "size": 725,
+      "sha256": "a08eb9125f1ce75c3c3b066edf51c21885f5712a0ed4f11970641a6e33e1a4a6"
+    },
+    {
+      "filename": "poa_lee.htm",
+      "size": 3399,
+      "sha256": "06191e5902bc1f9b8938b716a220e71da874d3d730f2d8917965ff5b40a87c72"
+    },
+    {
+      "filename": "0001567619-20-020914-index-headers.html",
+      "size": 1400,
+      "sha256": "2fd6622473a35525cf6a6a48d962b02da050eac84bdce6fcf5c4fdc5f0b63536"
+    }
+  ],
+  "combined_size": 27610
+}

@@ -1,0 +1,46 @@
+{
+  "accession": "0000105132-16-000081",
+  "files": [
+    {
+      "filename": "wdfc-20160718x8k.htm",
+      "size": 5973,
+      "sha256": "6f76d9f40ace0c7e32f0ead03eae8927a2ad79a03f3aec0815e2acb01696015c"
+    },
+    {
+      "filename": "index.json",
+      "size": 962,
+      "sha256": "0682ecf31de0dee644c0a612cd1d7491e95827592e16b2a94bd1bf6dd1584b08"
+    },
+    {
+      "filename": "0000105132-16-000081.txt",
+      "size": 255728,
+      "sha256": "48f42199b42dbf044d571be5b4a02bf9a176095d61671d6adc6f7bca2687f709"
+    },
+    {
+      "filename": "wdfc-20160718x8k.htm",
+      "size": 5973,
+      "sha256": "6f76d9f40ace0c7e32f0ead03eae8927a2ad79a03f3aec0815e2acb01696015c"
+    },
+    {
+      "filename": "0000105132-16-000081-index.html",
+      "size": 1132,
+      "sha256": "e13d8d6f7d2c110b591cf2012a62af1988a8cbcf24266d506d067e660c3e5b6a"
+    },
+    {
+      "filename": "0000105132-16-000081-index-headers.html",
+      "size": 1357,
+      "sha256": "7c317170ee22aa1c45a886c3ea29231fae65a01e91c8be98e4c6229f5f6c3303"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 962,
+      "sha256": "0682ecf31de0dee644c0a612cd1d7491e95827592e16b2a94bd1bf6dd1584b08"
+    },
+    {
+      "filename": "wdfc-20160718xex3_a.htm",
+      "size": 115514,
+      "sha256": "0543c0e74086993fd72d543e101c9b56e03af196dff22c5ab2f5b00d74a2dc49"
+    }
+  ],
+  "combined_size": 387871
+}

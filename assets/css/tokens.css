@@ -1,0 +1,49 @@
+:root {
+  --bg:#000000;
+  --bg-soft:#050507;
+  --card:rgba(255,255,255,0.045);
+  --card-hi:rgba(255,255,255,0.075);
+  --border:rgba(255,255,255,0.09);
+  --border-hi:rgba(255,255,255,0.18);
+  --text:#f5f5f7;
+  --text-dim:#98989d;
+  --text-dim2:#6e6e73;
+  --blue:#1c5fc9;
+  --blue-bright:#2997ff;
+  --purple:#a855f7;
+  --pink:#ff375f;
+  --green:#30d158;
+  --red:#ff453a;
+  --amber:#ff9f0a;
+  --yellow:#ffc72c;
+  --ink:#101820;
+  --wdfc-blue:#1c5fc9;
+  --wdfc-yellow:#ffc72c;
+  --wdfc-ink:#101820;
+  --wdfc-cream:#f3efe4;
+  --font:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:'SF Mono',SFMono-Regular,Menlo,monospace;
+  --sidebar-width:248px;
+  --topbar-height:50px;
+  --content-max-width:820px;
+  --sidebar-bg:rgba(16,16,18,0.82);
+  --sidebar-blur:36px;
+  --radius-sm:6px;
+  --radius-md:10px;
+  --radius-lg:16px;
+  --radius-xl:20px;
+  --ease-spring:cubic-bezier(.22,1,.36,1);
+  --ease-glass:cubic-bezier(.34,1.56,.64,1);
+}
+[data-theme="light"] {
+  --bg:#f5f5f7;
+  --bg-soft:#ffffff;
+  --card:rgba(0,0,0,0.04);
+  --card-hi:rgba(0,0,0,0.07);
+  --border:rgba(0,0,0,0.09);
+  --border-hi:rgba(0,0,0,0.18);
+  --text:#1d1d1f;
+  --text-dim:#6e6e73;
+  --text-dim2:#86868b;
+  --sidebar-bg:rgba(255,255,255,0.78);
+}

@@ -1,0 +1,220 @@
+00100 - Statement - CONDENSED CONSOLIDATED BALANCE SHEETS
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00200 - Statement - CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00300 - Statement - CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00500 - Statement - CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40301 - Disclosure - Inventories (Schedule Of Inventories) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40402 - Disclosure - Property And Equipment (Schedule Of Property And Equipment, Net) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40503 - Disclosure - Goodwill And Other Intangible Assets (Summary Of Definite-Lived Intangible Assets) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40505 - Disclosure - Goodwill And Other Intangible Assets (Schedule Of Future Estimated Amortization Expense) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40601 - Disclosure - Accrued And Other Liabilities (Schedule Of Accrued Liabilities) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40603 - Disclosure - Accrued And Other Liabilities (Schedule Of Accrued Payroll And Related Expenses) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40702 - Disclosure - Debt (Schedule Of Short-term And Long-term Borrowings) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40902 - Disclosure - Earnings Per Common Share (Schedule Of Reconciliation Of Net Income To Net Income Available To Common Shareholders) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40903 - Disclosure - Earnings Per Common Share (Schedule Of Weighted Average Number Of Shares) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00090 - Document - Document and Entity Information
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00105 - Statement - CONDENSED CONSOLIDATED BALANCE SHEETS (Parenthetical)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00400 - Statement - CONDENSED CONSOLIDATED STATEMENT OF SHAREHOLDERS' EQUITY
+link:presentationLink
+link:calculationLink
+link:definitionLink
+00405 - Statement - CONDENSED CONSOLIDATED STATEMENTS OF SHAREHOLDERS' EQUITY (Parenthetical)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10101 - Disclosure - The Company
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10201 - Disclosure - Basis Of Presentation And Summary Of Significant Accounting Policies
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10301 - Disclosure - Inventories
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10401 - Disclosure - Property And Equipment
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10501 - Disclosure - Goodwill And Other Intangible Assets
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10601 - Disclosure - Accrued And Other Liabilities
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10701 - Disclosure - Debt
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10801 - Disclosure - Share Repurchase Plans
+link:presentationLink
+link:calculationLink
+link:definitionLink
+10901 - Disclosure - Earnings Per Common Share
+link:presentationLink
+link:calculationLink
+link:definitionLink
+11001 - Disclosure - Related Parties
+link:presentationLink
+link:calculationLink
+link:definitionLink
+11101 - Disclosure - Commitments And Contingencies
+link:presentationLink
+link:calculationLink
+link:definitionLink
+11201 - Disclosure - Income Taxes
+link:presentationLink
+link:calculationLink
+link:definitionLink
+11501 - Disclosure - Business Segments And Foreign Operations
+link:presentationLink
+link:calculationLink
+link:definitionLink
+11601 - Disclosure - Subsequent Events
+link:presentationLink
+link:calculationLink
+link:definitionLink
+20202 - Disclosure - Basis Of Presentation And Summary Of Significant Accounting Policies (Policy)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+30303 - Disclosure - Inventories (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+30403 - Disclosure - Property And Equipment (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+30503 - Disclosure - Goodwill And Other Intangible Assets (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+30603 - Disclosure - Accrued And Other Liabilities (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+30703 - Disclosure - Debt (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+30903 - Disclosure - Earnings Per Common Share (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+31103 - Disclosure - Commitments And Contingencies (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+31203 - Disclosure - Income Taxes (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+31503 - Disclosure - Business Segments And Foreign Operations (Tables)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40201 - Disclosure - Basis Of Presentation And Summary Of Significant Accounting Policies (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40501 - Disclosure - Goodwill And Other Intangible Assets (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40502 - Disclosure - Goodwill And Other Intangible Assets (Summary Of Changes In Carrying Amounts Of Goodwill) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40504 - Disclosure - Goodwill And Other Intangible Assets (Summary Of Changes In Carrying Amounts Of Definite-Lived Intangible Assets By Segment) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40701 - Disclosure - Debt (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40801 - Disclosure - Share Repurchase Plans (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+40901 - Disclosure - Earnings Per Common Share (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41001 - Disclosure - Related Parties (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41101 - Disclosure - Commitments And Contingencies (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41201 - Disclosure - Income Taxes (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41306 - Disclosure - Stock-based Compensation (Schedule Of Deferred Performance Share Units) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41501 - Disclosure - Business Segments and Foreign Operations (Summarized Information By Reportable Segments) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41502 - Disclosure - Business Segments And Foreign Operations (Schedule Of Net Sales By Product Group) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink
+41601 - Disclosure - Subsequent Events (Narrative) (Details)
+link:presentationLink
+link:calculationLink
+link:definitionLink

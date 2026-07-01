@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FilingSummary>
+  <Version>3.25.3</Version>
+  <ProcessingTime/>
+  <ReportFormat>html</ReportFormat>
+  <ContextCount>28</ContextCount>
+  <ElementCount>33</ElementCount>
+  <EntityCount>1</EntityCount>
+  <FootnotesReported>false</FootnotesReported>
+  <SegmentCount>10</SegmentCount>
+  <ScenarioCount>0</ScenarioCount>
+  <TuplesReported>false</TuplesReported>
+  <UnitCount>1</UnitCount>
+  <MyReports>
+    <Report instance="wdfc-20251031.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R1.htm</HtmlFileName>
+      <LongName>995100 - Document - Cover</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/dei/role/document/Cover</Role>
+      <ShortName>Cover</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>1</Position>
+    </Report>
+    <Report instance="wdfc-20251031.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R2.htm</HtmlFileName>
+      <LongName>995410 - Disclosure - Pay vs Performance Disclosure</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/PvpDisclosure</Role>
+      <ShortName>Pay vs Performance Disclosure</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>2</Position>
+    </Report>
+    <Report instance="wdfc-20251031.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R3.htm</HtmlFileName>
+      <LongName>995443 - Disclosure - Award Timing Disclosure</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure</Role>
+      <ShortName>Award Timing Disclosure</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>3</Position>
+    </Report>
+    <Report instance="wdfc-20251031.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R4.htm</HtmlFileName>
+      <LongName>995447 - Disclosure - Insider Trading Policies and Procedures</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/InsiderTradingPoliciesProc</Role>
+      <ShortName>Insider Trading Policies and Procedures</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>4</Position>
+    </Report>
+    <Report>
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <LongName>All Reports</LongName>
+      <ReportType>Book</ReportType>
+      <ShortName>All Reports</ShortName>
+    </Report>
+  </MyReports>
+  <InputFiles>
+    <File doctype="DEF 14A" isProxy="true" isUsgaap="true" original="wdfc-20251031.htm">wdfc-20251031.htm</File>
+    <File>wdfc-20251031.xsd</File>
+  </InputFiles>
+  <SupplementalFiles>
+    <File>wdfc-20251031_g1.jpg</File>
+    <File>wdfc-20251031_g10.jpg</File>
+    <File>wdfc-20251031_g11.jpg</File>
+    <File>wdfc-20251031_g12.jpg</File>
+    <File>wdfc-20251031_g13.jpg</File>
+    <File>wdfc-20251031_g14.jpg</File>
+    <File>wdfc-20251031_g15.jpg</File>
+    <File>wdfc-20251031_g16.jpg</File>
+    <File>wdfc-20251031_g17.jpg</File>
+    <File>wdfc-20251031_g18.jpg</File>
+    <File>wdfc-20251031_g19.jpg</File>
+    <File>wdfc-20251031_g2.jpg</File>
+    <File>wdfc-20251031_g3.jpg</File>
+    <File>wdfc-20251031_g4.jpg</File>
+    <File>wdfc-20251031_g5.jpg</File>
+    <File>wdfc-20251031_g6.jpg</File>
+    <File>wdfc-20251031_g7.jpg</File>
+    <File>wdfc-20251031_g8.jpg</File>
+    <File>wdfc-20251031_g9.jpg</File>
+  </SupplementalFiles>
+  <BaseTaxonomies>
+    <BaseTaxonomy items="5">http://fasb.org/us-gaap/2025</BaseTaxonomy>
+    <BaseTaxonomy items="4">http://xbrl.sec.gov/dei/2025</BaseTaxonomy>
+    <BaseTaxonomy items="82">http://xbrl.sec.gov/ecd/2025</BaseTaxonomy>
+  </BaseTaxonomies>
+  <HasPresentationLinkbase>false</HasPresentationLinkbase>
+  <HasCalculationLinkbase>false</HasCalculationLinkbase>
+</FilingSummary>

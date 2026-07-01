@@ -1,0 +1,41 @@
+{
+  "accession": "0001140361-18-032989",
+  "files": [
+    {
+      "filename": "xslF345X03_doc1.xml",
+      "size": 6459,
+      "sha256": "6b8fdafa3d334cbe397b9639dc6e07d89c5b246f667f6bb3d4ec8f6e0c6be6e1"
+    },
+    {
+      "filename": "index.json",
+      "size": 788,
+      "sha256": "6cfc99dbebf113129205c6282801f82f92512722cbb39817bdae6d98a4f2ed2d"
+    },
+    {
+      "filename": "0001140361-18-032989.txt",
+      "size": 4001,
+      "sha256": "68e0d04135801ba9ab066c4b8db660122f1f808f4197d88f3a08b03f3cc97ef7"
+    },
+    {
+      "filename": "0001140361-18-032989-index.html",
+      "size": 1166,
+      "sha256": "2aee24e150425a2c0317d80547fb7f4ac4a25e6cd595549a191d9d59b0ffeabb"
+    },
+    {
+      "filename": "0001140361-18-032989-index-headers.html",
+      "size": 1269,
+      "sha256": "764aa731d2aa5ad12b42178b31b287e7a3a1450cc08dbbe36a198b325c883910"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 788,
+      "sha256": "6cfc99dbebf113129205c6282801f82f92512722cbb39817bdae6d98a4f2ed2d"
+    },
+    {
+      "filename": "doc1.xml",
+      "size": 781,
+      "sha256": "b65bce820a3fee39ef40eedad2986e0af20ea74206a703377d2fe288f70d7c58"
+    }
+  ],
+  "combined_size": 15475
+}

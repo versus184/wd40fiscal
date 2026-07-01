@@ -1,0 +1,41 @@
+{
+  "accession": "0001104659-20-018876",
+  "files": [
+    {
+      "filename": "tm207553-1_sc13ga10.txt",
+      "size": 5460,
+      "sha256": "d0434d73c8c790b27fad6de02a0d4c0de7670e31d6b8348864df2cdaff6f8152"
+    },
+    {
+      "filename": "index.json",
+      "size": 803,
+      "sha256": "7266cbb6da8b3144217c1da937c572e02e2e3ebfcf8297ffb7456b24a5f5bc97"
+    },
+    {
+      "filename": "0001104659-20-018876.txt",
+      "size": 6722,
+      "sha256": "f5b34d1b62c63490532bb10675872adc19135cd85e22242d20b9e9760b334652"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 803,
+      "sha256": "7266cbb6da8b3144217c1da937c572e02e2e3ebfcf8297ffb7456b24a5f5bc97"
+    },
+    {
+      "filename": "0001104659-20-018876-index-headers.html",
+      "size": 1474,
+      "sha256": "f9751fdf1f72a2ef13ab7553c8b5490ff5ca6b2ed74489f2298d3bdfcfbb2ee3"
+    },
+    {
+      "filename": "tm207553-1_sc13ga10.txt",
+      "size": 5460,
+      "sha256": "d0434d73c8c790b27fad6de02a0d4c0de7670e31d6b8348864df2cdaff6f8152"
+    },
+    {
+      "filename": "0001104659-20-018876-index.html",
+      "size": 1281,
+      "sha256": "1d7a60bfe4590ab58fb7d938415736485b2defe5a2fab3ba9acd74294a115eb7"
+    }
+  ],
+  "combined_size": 22245
+}

@@ -1,0 +1,215 @@
+<SEC-DOCUMENT>0000105132-26-000022.txt : 20260406
+<SEC-HEADER>0000105132-26-000022.hdr.sgml : 20260406
+<ACCEPTANCE-DATETIME>20260406163718
+ACCESSION NUMBER:		0000105132-26-000022
+CONFORMED SUBMISSION TYPE:	3
+PUBLIC DOCUMENT COUNT:		2
+CONFORMED PERIOD OF REPORT:	20260406
+FILED AS OF DATE:		20260406
+DATE AS OF CHANGE:		20260406
+
+REPORTING-OWNER:	
+
+	OWNER DATA:	
+		COMPANY CONFORMED NAME:			CLOEZ CHRISTOPHE PAUL
+		CENTRAL INDEX KEY:			0002127440
+		ORGANIZATION NAME:           	
+
+	FILING VALUES:
+		FORM TYPE:		3
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-06936
+		FILM NUMBER:		26841749
+
+	MAIL ADDRESS:	
+		STREET 1:		C/O WD-40 COMPANY
+		STREET 2:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+
+ISSUER:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WD 40 CO
+		CENTRAL INDEX KEY:			0000105132
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISCELLANEOUS CHEMICAL PRODUCTS [2890]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				951797918
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0831
+
+	BUSINESS ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+		BUSINESS PHONE:		6192751400
+
+	MAIL ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>3
+<SEQUENCE>1
+<FILENAME>form3.xml
+<TEXT>
+<XML>
+<?xml version="1.0"?>
+<ownershipDocument>
+
+    <schemaVersion>X0607</schemaVersion>
+
+    <documentType>3</documentType>
+
+    <periodOfReport>2026-04-06</periodOfReport>
+
+    <noSecuritiesOwned>0</noSecuritiesOwned>
+
+    <issuer>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD 40 CO</issuerName>
+        <issuerTradingSymbol>WDFC</issuerTradingSymbol>
+        <issuerForeignTradingSymbol></issuerForeignTradingSymbol>
+    </issuer>
+
+    <reportingOwner>
+        <reportingOwnerId>
+            <rptOwnerCik>0002127440</rptOwnerCik>
+            <rptOwnerName>CLOEZ CHRISTOPHE PAUL</rptOwnerName>
+        </reportingOwnerId>
+        <reportingOwnerAddress>
+            <rptOwnerNonUSAddressFlag>false</rptOwnerNonUSAddressFlag>
+            <rptOwnerStreet1>C/O:  WD-40 COMPANY</rptOwnerStreet1>
+            <rptOwnerStreet2>9715 BUSINESSPARK AVENUE</rptOwnerStreet2>
+            <rptOwnerCity>SAN DIEGO</rptOwnerCity>
+            <rptOwnerState>CA</rptOwnerState>
+            <rptOwnerZipCode>92131</rptOwnerZipCode>
+            <rptOwnerStateDescription></rptOwnerStateDescription>
+        </reportingOwnerAddress>
+        <reportingOwnerRelationship>
+            <isOfficer>true</isOfficer>
+            <officerTitle>Managing Director, EIMEA</officerTitle>
+        </reportingOwnerRelationship>
+    </reportingOwner>
+
+    <nonDerivativeTable>
+        <nonDerivativeHolding>
+            <securityTitle>
+                <value>COMMON STOCK</value>
+            </securityTitle>
+            <postTransactionAmounts>
+                <sharesOwnedFollowingTransaction>
+                    <value>4697</value>
+                    <footnoteId id="F1"/>
+                </sharesOwnedFollowingTransaction>
+            </postTransactionAmounts>
+            <ownershipNature>
+                <directOrIndirectOwnership>
+                    <value>D</value>
+                </directOrIndirectOwnership>
+            </ownershipNature>
+        </nonDerivativeHolding>
+    </nonDerivativeTable>
+
+    <footnotes>
+        <footnote id="F1">Amount reported includes: (i) 1,104 unvested restricted stock units, (ii) 247 shares of restricted Common Stock received upon settlement of performance stock units, and (iii) 94 vested deferred performance units, which are Common Stock equivalents.</footnote>
+    </footnotes>
+
+    <remarks>See attached Power of Attorney dated March 17, 2026.</remarks>
+
+    <ownerSignature>
+        <signatureName>Ann T. Nguyen, attorney-in-fact for Christophe Paul Cloez</signatureName>
+        <signatureDate>2026-04-06</signatureDate>
+    </ownerSignature>
+</ownershipDocument>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-24
+<SEQUENCE>2
+<FILENAME>poa-cloez.htm
+<TEXT>
+<html>
+  <head>
+    <title></title>
+    <!-- Licensed to: WDFC
+         Document created using Broadridge PROfile 26.3.2.5342
+         Copyright 1995 - 2026 Broadridge -->
+  </head>
+<body bgcolor="#ffffff" style="font-family: 'Times New Roman', Times, serif; font-size: 10pt; text-align: left; color: #000000;">
+  <div style="text-align: right; background-color: rgb(255, 255, 255); font-weight: bold; color: rgb(0, 0, 0); font-family: 'Times New Roman',Times,serif; font-style: normal; font-variant: normal; text-transform: none;">Exhibit
+    24<br>
+  </div>
+  <div><font style="background-color: rgb(255, 255, 255); font-weight: bold; color: rgb(0, 0, 0); font-family: 'Times New Roman',Times,serif; font-style: normal; font-variant: normal; text-transform: none;"> </font><br>
+  </div>
+  <div>
+    <div style="text-align: center; font-size: 12pt; font-weight: bold;">POWER OF ATTORNEY</div>
+    <div><br>
+    </div>
+    <div><br>
+    </div>
+    <div style="text-indent: 36pt; font-size: 12pt;">KNOW ALL BY THESE PRESENTS, THAT THE UNDERSIGNED HEREBY CONSTITUTES AND APPOINTS EACH OF<font style="font-weight: bold;">&#160;</font>(I)<font style="font-weight: bold;">&#160;</font>THE VICE PRESIDENT, GENERAL COUNSEL AND CHIEF COMPLIANCE OFFICER WHO IS CURRENTLY <font style="font-weight: bold;">PHENIX Q. KIAMILEV</font>, AND (II) THE DEPUTY GENERAL COUNSEL, WHO IS CURRENTLY <font style="font-weight: bold;">ANH-THU (&#8220;ANN&#8221;) T. NGUYEN</font>, AND THEIR RESPECTIVE SUCCESSORS, SIGNING SINGLY, THE UNDERSIGNED&#8217;S TRUE AND LAWFUL ATTORNEYS-IN-FACT TO:</div>
+    <div><br>
+    </div>
+    <div style="text-indent: 36pt;"><font style="font-size: 12pt;">(1)</font><font class="TRGRRTFtoHTMLTab" style="display: inline-block; text-indent: 0px; font-size: 1px; width: 36pt">&#160;</font><font style="font-size: 12pt;">prepare, execute for and on behalf of the undersigned, and submit to the U.S. Securities and Exchange Commission (the &#8220;SEC&#8221;) a Form ID application, including amendments,
+        corrections, supplements or changes thereto, and any other documents necessary or appropriate to obtain codes and passwords enabling the undersigned to make electronic filings on the SEC&#8217;s Electronic Date Gathering, Analysis, and Retrieval system
+        (EDGAR) as required by Section 16(a) of the Securities Exchange Act of 1934, as amended, or any rule or regulation of the SEC thereunder (the &#8220;Exchange Act&#8221;);</font></div>
+    <div><br>
+    </div>
+    <div style="text-indent: 36pt;"><font style="font-size: 12pt;">(2)</font><font class="TRGRRTFtoHTMLTab" style="display: inline-block; text-indent: 0px; font-size: 1px; width: 36pt">&#160;</font><font style="font-size: 12pt;">execute for and on behalf of the undersigned, in the undersigned&#8217;s capacity as an officer when designated by the Board of Directors of WD-40 Company (the &#8220;Company&#8221;) and/or
+        beneficial owner of more than 5% of the Company&#8217;s capital stock, Forms 3, 4, and 5 and any amendments, corrections, supplements or changes thereto, in accordance with the Exchange Act, and Forms 144 and any amendments, corrections, supplements or
+        changes thereto, in accordance with Rule 144 promulgated under the Securities Act of 1933, as amended, or any rule or regulation of the SEC thereunder (the &#8220;Securities Act&#8221;);</font></div>
+    <div><br>
+    </div>
+    <div style="text-indent: 36pt;"><font style="font-size: 12pt;">(3)</font><font class="TRGRRTFtoHTMLTab" style="display: inline-block; text-indent: 0px; font-size: 1px; width: 36pt">&#160;</font><font style="font-size: 12pt;">do and perform any and all acts for and on behalf of the undersigned which may be necessary or desirable to complete and execute any of the foregoing filings and timely file
+        such forms with the SEC and any stock exchange or similar authority; and</font></div>
+    <div><br>
+    </div>
+    <div style="text-indent: 36pt;"><font style="font-size: 12pt;">(4)</font><font class="TRGRRTFtoHTMLTab" style="display: inline-block; text-indent: 0px; font-size: 1px; width: 36pt">&#160;</font><font style="font-size: 12pt;">take any other action of any type whatsoever in connection with the foregoing which, in the opinion of such attorney-in-fact, may be of benefit to, in the best interest of, or
+        legally required by, the undersigned, it being understood that the documents executed by such attorney-in-fact on behalf of the undersigned pursuant to this Power of Attorney shall be in such form and shall contain such terms and conditions as such
+        attorney-in-fact may approve in such attorney-in-fact&#8216;s discretion.</font></div>
+    <div><br>
+    </div>
+    <div style="text-indent: 34.05pt; font-size: 12pt;">The undersigned hereby grants to each such attorney-in-fact full power and authority to do and perform any and every act and thing
+      whatsoever requisite, necessary, or proper to be done in the exercise of any of the rights and powers herein granted, as fully to all intents and purposes as the undersigned might or could do if personally present, with full power of substitution or
+      revocation, hereby ratifying and confirming all that such attorney-in-fact, or such attorney-in-fact&#8217;s substitute or substitutes, shall lawfully do or cause to be done by virtue of this Power of Attorney and the rights and powers herein granted.</div>
+    <div><br>
+    </div>
+    <div style="text-indent: 33.85pt; font-size: 12pt;">The undersigned agrees that each such attorney-in-fact herein may rely entirely on information furnished orally or in writing by the
+      undersigned to such attorney-in-fact for purposes of executing, acknowledging, delivering or filing the Form ID, Forms 3, 4 or 5, Forms 144, including any amendments, corrections, supplements or changes thereto (collectively, &#8220;Section 16 Filings&#8221;).&#160;
+      The undersigned acknowledges that the foregoing attorneys-in-fact, in serving in such capacity at the request of the undersigned, are not assuming, nor is the Company assuming, any of the undersigned's responsibilities to comply with Section 16 of
+      the Exchange Act or Rule 144 promulgated under the Securities Act.</div>
+    <div><br>
+    </div>
+    <div style="text-indent: 33.85pt; font-size: 12pt;">This Power of Attorney supersedes any power of attorney previously executed by the undersigned regarding the purposes outlined in the
+      first paragraph hereof (&#8220;Prior Power of Attorney&#8221;), and the authority of the attorney-in-fact named in any Prior Power of Attorney is hereby revoked.</div>
+    <div><br>
+    </div>
+    <div style="text-indent: 33.85pt; font-size: 12pt;">This Power of Attorney shall remain in full force and effect until the undersigned is no longer required to file Section 16 Filings with
+      respect to the undersigned&#8217;s holdings of and transactions in securities issued by the Company, unless earlier revoked by the undersigned in a signed writing delivered to the foregoing attorneys-in-fact.</div>
+    <div><br>
+    </div>
+    <div style="text-indent: 36pt; font-size: 12pt;">This Power of Attorney may be executed and delivered by PDF or other electronic transmission and shall be deemed to have the same legal
+      effect as delivery of an original signed copy of this Power of Attorney.</div>
+    <div><br>
+    </div>
+    <div style="text-indent: 34.05pt; font-size: 12pt;">IN WITNESS WHEREOF, the undersigned has caused this Power of Attorney to be executed as of this 17<sup style="vertical-align: text-top; line-height: 1; font-size: smaller;">th</sup> day of March, 2026.</div>
+    <div><br>
+    </div>
+    <div><br>
+    </div>
+    <div><br>
+    </div>
+    <div style="margin-left: 234pt;"><font style="font-size: 12pt; font-family: 'Times New Roman',Times,serif;"><font style="width: 9pt; font-size: 1px; display: inline-block;" class="HorizontalTab">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</font>Signature:</font><font style="width: 9pt; font-size: 1px; display: inline-block;" class="HorizontalTab"> &#160;&#160;</font><font style="font-size: 12pt; font-family: 'Times New Roman',Times,serif;">/s/ CHRISTOPHE CLOEZ</font></div>
+    <div style="margin-left: 234pt;"><font style="font-size: 12pt; font-family: 'Times New Roman',Times,serif;"><font style="width: 9pt; font-size: 1px; display: inline-block;" class="HorizontalTab">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</font>Print Name:</font><font style="width: 9pt; font-size: 1px; display: inline-block;" class="HorizontalTab"> &#160;</font><font style="font-size: 12pt; font-family: 'Times New Roman',Times,serif;">CHRISTOPHE CLOEZ</font></div>
+  </div>
+</body>
+</html>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

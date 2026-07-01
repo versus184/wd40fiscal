@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FilingSummary>
+  <Version>3.23.3</Version>
+  <ProcessingTime/>
+  <ReportFormat>html</ReportFormat>
+  <ContextCount>45</ContextCount>
+  <ElementCount>28</ElementCount>
+  <EntityCount>1</EntityCount>
+  <FootnotesReported>false</FootnotesReported>
+  <SegmentCount>9</SegmentCount>
+  <ScenarioCount>0</ScenarioCount>
+  <TuplesReported>false</TuplesReported>
+  <UnitCount>1</UnitCount>
+  <MyReports>
+    <Report instance="wdfc-20231102.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R1.htm</HtmlFileName>
+      <LongName>995100 - Document - Cover</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/dei/role/document/Cover</Role>
+      <ShortName>Cover</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>1</Position>
+    </Report>
+    <Report instance="wdfc-20231102.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R2.htm</HtmlFileName>
+      <LongName>995410 - Disclosure - Pay vs Performance Disclosure</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/PvpDisclosure</Role>
+      <ShortName>Pay vs Performance Disclosure</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>2</Position>
+    </Report>
+    <Report>
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <LongName>All Reports</LongName>
+      <ReportType>Book</ReportType>
+      <ShortName>All Reports</ShortName>
+    </Report>
+  </MyReports>
+  <InputFiles>
+    <File doctype="DEF 14A" isProxy="true" isUsgaap="true" original="wdfc-20231102.htm">wdfc-20231102.htm</File>
+    <File>wdfc-20231102.xsd</File>
+    <File>wdfc-20231102_def.xml</File>
+    <File>wdfc-20231102_lab.xml</File>
+    <File>wdfc-20231102_pre.xml</File>
+  </InputFiles>
+  <SupplementalFiles>
+    <File>wdfc-20231102_g1.jpg</File>
+    <File>wdfc-20231102_g10.jpg</File>
+    <File>wdfc-20231102_g2.jpg</File>
+    <File>wdfc-20231102_g3.jpg</File>
+    <File>wdfc-20231102_g4.jpg</File>
+    <File>wdfc-20231102_g5.jpg</File>
+    <File>wdfc-20231102_g6.jpg</File>
+    <File>wdfc-20231102_g7.jpg</File>
+    <File>wdfc-20231102_g8.jpg</File>
+    <File>wdfc-20231102_g9.jpg</File>
+  </SupplementalFiles>
+  <BaseTaxonomies>
+    <BaseTaxonomy items="3">http://fasb.org/us-gaap/2023</BaseTaxonomy>
+    <BaseTaxonomy items="4">http://xbrl.sec.gov/dei/2023</BaseTaxonomy>
+    <BaseTaxonomy items="67">http://xbrl.sec.gov/ecd/2023</BaseTaxonomy>
+  </BaseTaxonomies>
+  <HasPresentationLinkbase>true</HasPresentationLinkbase>
+  <HasCalculationLinkbase>false</HasCalculationLinkbase>
+</FilingSummary>

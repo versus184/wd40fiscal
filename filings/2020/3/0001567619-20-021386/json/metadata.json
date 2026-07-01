@@ -1,0 +1,46 @@
+{
+  "accession": "0001567619-20-021386",
+  "files": [
+    {
+      "filename": "xslF345X02_doc1.xml",
+      "size": 5276,
+      "sha256": "7db01b3ea81b6e49ec5af20568003eb37779a63c68ddc84c556783d3350f7c6f"
+    },
+    {
+      "filename": "index.json",
+      "size": 940,
+      "sha256": "fea2b69596bc086b91470a106684d4ffc5433b94bfa7ac4f98e9a800c8782df3"
+    },
+    {
+      "filename": "poa_lindeman.htm",
+      "size": 3446,
+      "sha256": "510c2c028f0b444671ea9a12ce7fc3e4107e5da9881a65ff432d11247307cb9d"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 940,
+      "sha256": "fea2b69596bc086b91470a106684d4ffc5433b94bfa7ac4f98e9a800c8782df3"
+    },
+    {
+      "filename": "0001567619-20-021386-index.html",
+      "size": 1194,
+      "sha256": "380d5fa8374413245b33ce0d1f66811aefb78ab5d4c7bec263ad40c71c63ff92"
+    },
+    {
+      "filename": "doc1.xml",
+      "size": 376,
+      "sha256": "012a2e440f7a82f2e539e4cddab6558e12ef7278471c4c3864ae9bedd8a3a93f"
+    },
+    {
+      "filename": "0001567619-20-021386.txt",
+      "size": 10502,
+      "sha256": "d53a879b81840ad9bc4513124b49fe40bad755cdcfba9a414c416e10e5f73b89"
+    },
+    {
+      "filename": "0001567619-20-021386-index-headers.html",
+      "size": 1386,
+      "sha256": "0df5ed0e9d2851d98f39a9dc1381e228fae507adae83c30ba2d1443d33837942"
+    }
+  ],
+  "combined_size": 24310
+}

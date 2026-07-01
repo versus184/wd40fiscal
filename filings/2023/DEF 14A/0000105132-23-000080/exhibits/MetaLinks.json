@@ -1,0 +1,6644 @@
+{
+ "version": "2.2",
+ "instance": {
+  "wdfc-20231102.htm": {
+   "nsprefix": "wdfc",
+   "nsuri": "http://wd40.com/20231102",
+   "dts": {
+    "inline": {
+     "local": [
+      "wdfc-20231102.htm"
+     ]
+    },
+    "schema": {
+     "local": [
+      "wdfc-20231102.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/2006/ref-2006-02-27.xsd",
+      "http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd",
+      "http://www.xbrl.org/lrr/role/net-2009-12-16.xsd",
+      "http://www.xbrl.org/lrr/role/reference-2009-12-16.xsd",
+      "https://www.xbrl.org/2020/extensible-enumerations-2.0.xsd",
+      "https://www.xbrl.org/dtr/type/2020-01-21/types.xsd",
+      "https://www.xbrl.org/dtr/type/2022-03-31/types.xsd",
+      "https://xbrl.fasb.org/srt/2023/elts/srt-2023.xsd",
+      "https://xbrl.fasb.org/srt/2023/elts/srt-roles-2023.xsd",
+      "https://xbrl.fasb.org/srt/2023/elts/srt-types-2023.xsd",
+      "https://xbrl.fasb.org/us-gaap/2023/elts/us-gaap-2023.xsd",
+      "https://xbrl.fasb.org/us-gaap/2023/elts/us-roles-2023.xsd",
+      "https://xbrl.fasb.org/us-gaap/2023/elts/us-types-2023.xsd",
+      "https://xbrl.sec.gov/country/2023/country-2023.xsd",
+      "https://xbrl.sec.gov/dei/2023/dei-2023.xsd",
+      "https://xbrl.sec.gov/dei/2023/dei-2023_def.xsd",
+      "https://xbrl.sec.gov/dei/2023/dei-2023_lab.xsd",
+      "https://xbrl.sec.gov/dei/2023/dei-2023_pre.xsd",
+      "https://xbrl.sec.gov/dei/2023/dei-sub-2023.xsd",
+      "https://xbrl.sec.gov/ecd/2023/ecd-2023.xsd",
+      "https://xbrl.sec.gov/ecd/2023/ecd-sub-2023.xsd"
+     ]
+    },
+    "definitionLink": {
+     "local": [
+      "wdfc-20231102_def.xml"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "wdfc-20231102_lab.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "wdfc-20231102_pre.xml"
+     ]
+    }
+   },
+   "keyStandard": 27,
+   "keyCustom": 1,
+   "axisStandard": 3,
+   "axisCustom": 0,
+   "memberStandard": 3,
+   "memberCustom": 6,
+   "hidden": {
+    "total": 3,
+    "http://xbrl.sec.gov/dei/2023": 3
+   },
+   "contextCount": 45,
+   "entityCount": 1,
+   "segmentCount": 9,
+   "elementCount": 256,
+   "unitCount": 1,
+   "baseTaxonomies": {
+    "http://xbrl.sec.gov/dei/2023": 4,
+    "http://xbrl.sec.gov/ecd/2023": 67,
+    "http://fasb.org/us-gaap/2023": 3
+   },
+   "report": {
+    "R1": {
+     "role": "http://xbrl.sec.gov/dei/role/document/Cover",
+     "longName": "995100 - Document - Cover",
+     "shortName": "Cover",
+     "isDefault": "true",
+     "groupType": "document",
+     "subGroupType": "",
+     "menuCat": "Cover",
+     "order": "1",
+     "firstAnchor": {
+      "contextRef": "c-1",
+      "name": "dei:EntityRegistrantName",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "span",
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "wdfc-20231102.htm",
+      "first": true,
+      "unique": true
+     },
+     "uniqueAnchor": {
+      "contextRef": "c-1",
+      "name": "dei:EntityRegistrantName",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "span",
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "wdfc-20231102.htm",
+      "first": true,
+      "unique": true
+     }
+    },
+    "R2": {
+     "role": "http://xbrl.sec.gov/ecd/role/PvpDisclosure",
+     "longName": "995410 - Disclosure - Pay vs Performance Disclosure",
+     "shortName": "Pay vs Performance Disclosure",
+     "isDefault": "false",
+     "groupType": "disclosure",
+     "subGroupType": "",
+     "menuCat": "Notes",
+     "order": "2",
+     "firstAnchor": {
+      "contextRef": "c-1",
+      "name": "ecd:PvpTableTextBlock",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "wdfc-20231102.htm",
+      "first": true,
+      "unique": true
+     },
+     "uniqueAnchor": {
+      "contextRef": "c-1",
+      "name": "ecd:PvpTableTextBlock",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "wdfc-20231102.htm",
+      "first": true,
+      "unique": true
+     }
+    }
+   },
+   "tag": {
+    "ecd_AwardTmgDiscLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardTmgDiscLineItems",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Timing Disclosures [Line Items]",
+        "terseLabel": "Award Timing Disclosures"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "ecd_MeasureName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "MeasureName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Measure Name",
+        "terseLabel": "Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r127"
+     ]
+    },
+    "dei_CityAreaCode": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "CityAreaCode",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "City Area Code",
+        "documentation": "Area code of city"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_PeerGroupIssuersFnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PeerGroupIssuersFnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Peer Group Issuers, Footnote [Text Block]",
+        "terseLabel": "Peer Group Issuers, Footnote"
+       }
+      }
+     },
+     "auth_ref": [
+      "r126"
+     ]
+    },
+    "ecd_NonPeoNeoAvgCompActuallyPaidAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonPeoNeoAvgCompActuallyPaidAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-PEO NEO Average Compensation Actually Paid Amount",
+        "terseLabel": "Non-PEO NEO Average Compensation Actually Paid Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r125"
+     ]
+    },
+    "ecd_ForgoneRecoveryDueToExpenseOfEnforcementAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ForgoneRecoveryDueToExpenseOfEnforcementAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Forgone Recovery due to Expense of Enforcement, Amount",
+        "terseLabel": "Forgone Recovery due to Expense of Enforcement, Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r88",
+      "r100",
+      "r116",
+      "r144"
+     ]
+    },
+    "ecd_PeoActuallyPaidCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PeoActuallyPaidCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "PEO Actually Paid Compensation Amount",
+        "terseLabel": "PEO Actually Paid Compensation Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r125"
+     ]
+    },
+    "ecd_OtherPerfMeasureAmt": {
+     "xbrltype": "decimalItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "OtherPerfMeasureAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Other Performance Measure, Amount",
+        "terseLabel": "Other Performance Measure, Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r127"
+     ]
+    },
+    "dei_Extension": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "Extension",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Extension",
+        "documentation": "Extension number for local phone number."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_OutstandingRecoveryCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "OutstandingRecoveryCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Outstanding Recovery Compensation Amount",
+        "terseLabel": "Compensation Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r89",
+      "r101",
+      "r117",
+      "r145"
+     ]
+    },
+    "dei_DocumentFinStmtErrorCorrectionFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentFinStmtErrorCorrectionFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Financial Statement Error Correction [Flag]",
+        "documentation": "Indicates whether any of the financial statement period in the filing include a restatement due to error correction."
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92",
+      "r136"
+     ]
+    },
+    "ecd_CoSelectedMeasureName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "CoSelectedMeasureName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Company Selected Measure Name",
+        "terseLabel": "Company Selected Measure Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r127"
+     ]
+    },
+    "dei_EntityInteractiveDataCurrent": {
+     "xbrltype": "yesNoItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityInteractiveDataCurrent",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Interactive Data Current",
+        "documentation": "Boolean flag that is true when the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T during the preceding 12 months (or for such shorter period that the registrant was required to submit such files)."
+       }
+      }
+     },
+     "auth_ref": [
+      "r162"
+     ]
+    },
+    "dei_LocalPhoneNumber": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "LocalPhoneNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Local Phone Number",
+        "documentation": "Local phone number for entity."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentShellCompanyEventDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentShellCompanyEventDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Shell Company Event Date",
+        "documentation": "Date of event requiring a shell company report."
+       }
+      }
+     },
+     "auth_ref": [
+      "r79"
+     ]
+    },
+    "dei_DocumentFinStmtRestatementRecoveryAnalysisFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentFinStmtRestatementRecoveryAnalysisFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Financial Statement Restatement Recovery Analysis [Flag]",
+        "documentation": "Indicates whether any of the financial statement periods include restatements that required a recovery analysis of incentive-based compensation received by any of the registrant's executive officers during the relevant recovery period pursuant to \u00a7240.10D-1(b)."
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92",
+      "r136"
+     ]
+    },
+    "dei_DocumentRegistrationStatement": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentRegistrationStatement",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Registration Statement",
+        "documentation": "Boolean flag that is true only for a form used as a registration statement."
+       }
+      }
+     },
+     "auth_ref": [
+      "r65"
+     ]
+    },
+    "dei_EntityListingsExchangeAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingsExchangeAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listings, Exchange [Axis]",
+        "documentation": "The axis of a table defines the relationship between the domain members or categories in the table and the line items or concepts that complete the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_OutstandingRecoveryIndName": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "OutstandingRecoveryIndName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Outstanding Recovery, Individual Name",
+        "terseLabel": "Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r89",
+      "r101",
+      "r117",
+      "r145"
+     ]
+    },
+    "ecd_RestatementDoesNotRequireRecoveryTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "RestatementDoesNotRequireRecoveryTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Restatement Does Not Require Recovery [Text Block]",
+        "terseLabel": "Restatement does not require Recovery"
+       }
+      }
+     },
+     "auth_ref": [
+      "r90",
+      "r102",
+      "r118",
+      "r146"
+     ]
+    },
+    "ecd_TotalShareholderRtnAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TotalShareholderRtnAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Total Shareholder Return Amount",
+        "terseLabel": "Total Shareholder Return Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r126"
+     ]
+    },
+    "dei_EntityListingsTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingsTable",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listings [Table]",
+        "documentation": "Container for exchange listing information for an entity"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_RegistrationStatementAmendmentNumber": {
+     "xbrltype": "sequenceNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "RegistrationStatementAmendmentNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Registration Statement Amendment Number",
+        "documentation": "Amendment number to registration statement under the Investment Company Act of 1940."
+       }
+      }
+     },
+     "auth_ref": [
+      "r65"
+     ]
+    },
+    "dei_LegalEntityAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "LegalEntityAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/AuditInformation",
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Legal Entity [Axis]",
+        "documentation": "The set of legal entities associated with a report."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PreEffectiveAmendmentNumber": {
+     "xbrltype": "sequenceNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PreEffectiveAmendmentNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pre-Effective Amendment Number",
+        "documentation": "Amendment number to registration statement under the Securities Act of 1933 before the registration becomes effective."
+       }
+      }
+     },
+     "auth_ref": [
+      "r65"
+     ]
+    },
+    "dei_ContainedFileInformationFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContainedFileInformationFileNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contained File Information, File Number",
+        "documentation": "The SEC Document Number of the contained file."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_ExchangeDomain": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ExchangeDomain",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Exchange [Domain]",
+        "documentation": "The set of all exchanges. MIC exchange codes are drawn from ISO 10383."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_ChangedPeerGroupFnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ChangedPeerGroupFnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Changed Peer Group, Footnote [Text Block]",
+        "terseLabel": "Changed Peer Group, Footnote"
+       }
+      }
+     },
+     "auth_ref": [
+      "r126"
+     ]
+    },
+    "wdfc_EquityAwardsGrantedDuringTheYearMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "EquityAwardsGrantedDuringTheYearMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Awards Granted During the Year [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PreEffectiveAmendment": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PreEffectiveAmendment",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pre-Effective Amendment"
+       }
+      }
+     },
+     "auth_ref": [
+      "r65"
+     ]
+    },
+    "dei_EntityListingsLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingsLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listings [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_NonGaapMeasureDescriptionTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonGaapMeasureDescriptionTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-GAAP Measure Description [Text Block]",
+        "terseLabel": "Non-GAAP Measure Description"
+       }
+      }
+     },
+     "auth_ref": [
+      "r127"
+     ]
+    },
+    "ecd_PeerGroupTotalShareholderRtnAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PeerGroupTotalShareholderRtnAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Peer Group Total Shareholder Return Amount",
+        "terseLabel": "Peer Group Total Shareholder Return Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r126"
+     ]
+    },
+    "dei_Security12bTitle": {
+     "xbrltype": "securityTitleItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "Security12bTitle",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Title of 12(b) Security",
+        "documentation": "Title of a 12(b) registered security."
+       }
+      }
+     },
+     "auth_ref": [
+      "r66"
+     ]
+    },
+    "dei_PostEffectiveAmendment": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PostEffectiveAmendment",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Post-Effective Amendment"
+       }
+      }
+     },
+     "auth_ref": [
+      "r65"
+     ]
+    },
+    "ecd_CoSelectedMeasureAmt": {
+     "xbrltype": "decimalItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "CoSelectedMeasureAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Company Selected Measure Amount",
+        "terseLabel": "Company Selected Measure Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r127"
+     ]
+    },
+    "dei_NoTradingSymbolFlag": {
+     "xbrltype": "trueItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NoTradingSymbolFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "No Trading Symbol Flag",
+        "documentation": "Boolean flag that is true only for a security having no trading symbol."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PostEffectiveAmendmentNumber": {
+     "xbrltype": "sequenceNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PostEffectiveAmendmentNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Post-Effective Amendment Number",
+        "documentation": "Amendment number to registration statement under the Securities Act of 1933 after the registration becomes effective."
+       }
+      }
+     },
+     "auth_ref": [
+      "r65"
+     ]
+    },
+    "dei_InvestmentCompanyActRegistration": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "InvestmentCompanyActRegistration",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Investment Company Act Registration"
+       }
+      }
+     },
+     "auth_ref": [
+      "r121"
+     ]
+    },
+    "dei_TradingSymbol": {
+     "xbrltype": "tradingSymbolItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "TradingSymbol",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Symbol",
+        "documentation": "Trading symbol of an instrument as listed on an exchange."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_ForgoneRecoveryDueToViolationOfHomeCountryLawAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ForgoneRecoveryDueToViolationOfHomeCountryLawAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Forgone Recovery due to Violation of Home Country Law, Amount",
+        "terseLabel": "Forgone Recovery due to Violation of Home Country Law, Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r88",
+      "r100",
+      "r116",
+      "r144"
+     ]
+    },
+    "dei_AuditedAnnualFinancialStatements": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AuditedAnnualFinancialStatements",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Audited Annual Financial Statements",
+        "documentation": "Boolean flag with value true on a form if it is an annual report containing audited financial statements."
+       }
+      }
+     },
+     "auth_ref": [
+      "r92"
+     ]
+    },
+    "ecd_ErrCompRecoveryTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ErrCompRecoveryTable",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Erroneously Awarded Compensation Recovery [Table]",
+        "terseLabel": "Erroneously Awarded Compensation Recovery"
+       }
+      }
+     },
+     "auth_ref": [
+      "r81",
+      "r93",
+      "r109",
+      "r137"
+     ]
+    },
+    "dei_SecurityExchangeName": {
+     "xbrltype": "edgarExchangeCodeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "SecurityExchangeName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Security Exchange Name",
+        "documentation": "Name of the Exchange on which a security is registered."
+       }
+      }
+     },
+     "auth_ref": [
+      "r69"
+     ]
+    },
+    "dei_InvestmentCompanyRegistrationAmendmentNumber": {
+     "xbrltype": "sequenceNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "InvestmentCompanyRegistrationAmendmentNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Investment Company Registration Amendment Number"
+       }
+      }
+     },
+     "auth_ref": [
+      "r121"
+     ]
+    },
+    "dei_InvestmentCompanyRegistrationAmendment": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "InvestmentCompanyRegistrationAmendment",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Investment Company Registration Amendment"
+       }
+      }
+     },
+     "auth_ref": [
+      "r121"
+     ]
+    },
+    "ecd_CompActuallyPaidVsOtherMeasureTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "CompActuallyPaidVsOtherMeasureTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Compensation Actually Paid vs. Other Measure [Text Block]",
+        "terseLabel": "Compensation Actually Paid vs. Other Measure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r133"
+     ]
+    },
+    "dei_Security12gTitle": {
+     "xbrltype": "securityTitleItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "Security12gTitle",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Title of 12(g) Security",
+        "documentation": "Title of a 12(g) registered security."
+       }
+      }
+     },
+     "auth_ref": [
+      "r70"
+     ]
+    },
+    "ecd_ForgoneRecoveryExplanationOfImpracticabilityTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ForgoneRecoveryExplanationOfImpracticabilityTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Forgone Recovery, Explanation of Impracticability [Text Block]",
+        "terseLabel": "Forgone Recovery, Explanation of Impracticability"
+       }
+      }
+     },
+     "auth_ref": [
+      "r88",
+      "r100",
+      "r116",
+      "r144"
+     ]
+    },
+    "dei_AnnualInformationForm": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AnnualInformationForm",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Annual Information Form",
+        "documentation": "Boolean flag with value true on a form if it is an annual report containing an annual information form."
+       }
+      }
+     },
+     "auth_ref": [
+      "r92"
+     ]
+    },
+    "ecd_TabularListTableTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TabularListTableTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Tabular List [Table Text Block]",
+        "terseLabel": "Tabular List, Table"
+       }
+      }
+     },
+     "auth_ref": [
+      "r134"
+     ]
+    },
+    "wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "EquityAwardsGrantedInPriorYearsUnvestedMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Awards Granted in Prior Years, Unvested [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_PvpTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PvpTable",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pay vs Performance Disclosure [Table]",
+        "terseLabel": "Pay vs Performance Disclosure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r123"
+     ]
+    },
+    "ecd_PayVsPerformanceDisclosureLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PayVsPerformanceDisclosureLineItems",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pay vs Performance Disclosure [Line Items]",
+        "terseLabel": "Pay vs Performance Disclosure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r123"
+     ]
+    },
+    "dei_OtherReportingStandardItemNumber": {
+     "xbrltype": "otherReportingStandardItemNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "OtherReportingStandardItemNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Other Reporting Standard Item Number",
+        "documentation": "\"Item 17\" or \"Item 18\" specified when the basis of accounting is neither US GAAP nor IFRS."
+       }
+      }
+     },
+     "auth_ref": [
+      "r79"
+     ]
+    },
+    "ecd_PvpTableTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PvpTableTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pay vs Performance [Table Text Block]",
+        "terseLabel": "Pay vs Performance Disclosure, Table"
+       }
+      }
+     },
+     "auth_ref": [
+      "r123"
+     ]
+    },
+    "ecd_MeasureAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "MeasureAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Measure [Axis]",
+        "terseLabel": "Measure:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r127"
+     ]
+    },
+    "dei_SecurityReportingObligation": {
+     "xbrltype": "securityReportingObligationItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "SecurityReportingObligation",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Security Reporting Obligation",
+        "documentation": "15(d), indicating whether the security has a reporting obligation under that section of the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r74"
+     ]
+    },
+    "dei_DocumentAccountingStandard": {
+     "xbrltype": "accountingStandardItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentAccountingStandard",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Accounting Standard",
+        "documentation": "The basis of accounting the registrant has used to prepare the financial statements included in this filing This can either be 'U.S. GAAP', 'International Financial Reporting Standards', or 'Other'."
+       }
+      }
+     },
+     "auth_ref": [
+      "r79"
+     ]
+    },
+    "dei_EntitiesTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntitiesTable",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entities [Table]",
+        "documentation": "Container to assemble all relevant information about each entity associated with the document instance"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AwardTmgMnpiDiscTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardTmgMnpiDiscTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Timing MNPI Disclosure [Text Block]",
+        "terseLabel": "Award Timing MNPI Disclosure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "ecd_NonPeoNeoAvgTotalCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonPeoNeoAvgTotalCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-PEO NEO Average Total Compensation Amount",
+        "terseLabel": "Non-PEO NEO Average Total Compensation Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r124"
+     ]
+    },
+    "dei_EntityListingParValuePerShare": {
+     "xbrltype": "perShareItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingParValuePerShare",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listing, Par Value Per Share",
+        "documentation": "The par value per share of security quoted in same currency as Trading currency. Example: '0.01'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DelayedOrContinuousOffering": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DelayedOrContinuousOffering",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Delayed or Continuous Offering"
+       }
+      }
+     },
+     "auth_ref": [
+      "r104",
+      "r105",
+      "r119"
+     ]
+    },
+    "ecd_AwardTmgMethodTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardTmgMethodTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Timing Method [Text Block]",
+        "terseLabel": "Award Timing Method"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "dei_EntityCommonStockSharesOutstanding": {
+     "xbrltype": "sharesItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityCommonStockSharesOutstanding",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Common Stock, Shares Outstanding",
+        "documentation": "Indicate number of shares or other units outstanding of each of registrant's classes of capital or common stock or other ownership interests, if and as stated on cover of related periodic report. Where multiple classes or units exist define each class/interest by adding class of stock items such as Common Class A [Member], Common Class B [Member] or Partnership Interest [Member] onto the Instrument [Domain] of the Entity Listings, Instrument."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DividendOrInterestReinvestmentPlanOnly": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DividendOrInterestReinvestmentPlanOnly",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Dividend or Interest Reinvestment Plan Only"
+       }
+      }
+     },
+     "auth_ref": [
+      "r104",
+      "r105",
+      "r119"
+     ]
+    },
+    "dei_EffectiveUponFiling462e": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveUponFiling462e",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective Upon Filing, 462(e)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r169"
+     ]
+    },
+    "ecd_PeoTotalCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PeoTotalCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "PEO Total Compensation Amount",
+        "terseLabel": "PEO Total Compensation Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r124"
+     ]
+    },
+    "dei_EntityListingPrimary": {
+     "xbrltype": "yesNoItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingPrimary",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listing, Primary",
+        "documentation": "Yes or No value indicating whether a listing of an instrument on an exchange is primary for the entity."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AwardsCloseToMnpiDiscIndName": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardsCloseToMnpiDiscIndName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Awards Close in Time to MNPI Disclosures, Individual Name",
+        "terseLabel": "Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r149"
+     ]
+    },
+    "dei_EntityListingForeign": {
+     "xbrltype": "yesNoItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingForeign",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listing, Foreign",
+        "documentation": "Yes or No value indicating whether this is a listing that is a foreign listing or depository receipt."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_ForgoneRecoveryDueToDisqualificationOfTaxBenefitsAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ForgoneRecoveryDueToDisqualificationOfTaxBenefitsAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Forgone Recovery due to Disqualification of Tax Benefits, Amount",
+        "terseLabel": "Forgone Recovery due to Disqualification of Tax Benefits, Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r88",
+      "r100",
+      "r116",
+      "r144"
+     ]
+    },
+    "ecd_AwardExrcPrice": {
+     "xbrltype": "perShareItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardExrcPrice",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Exercise Price",
+        "terseLabel": "Exercise Price"
+       }
+      }
+     },
+     "auth_ref": [
+      "r151"
+     ]
+    },
+    "ecd_CompActuallyPaidVsTotalShareholderRtnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "CompActuallyPaidVsTotalShareholderRtnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Compensation Actually Paid vs. Total Shareholder Return [Text Block]",
+        "terseLabel": "Compensation Actually Paid vs. Total Shareholder Return"
+       }
+      }
+     },
+     "auth_ref": [
+      "r130"
+     ]
+    },
+    "ecd_AwardTmgPredtrmndFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardTmgPredtrmndFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Timing Predetermined [Flag]",
+        "terseLabel": "Award Timing Predetermined"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "dei_DocumentName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Name",
+        "documentation": "Name of the document as assigned by the filer, corresponding to SEC document naming convention standards. Examples appear in the &lt;FILENAME> field of EDGAR filings, such as 'htm_25911.htm', 'exhibit1.htm', 'v105727_8k.txt'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_NamedExecutiveOfficersFnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NamedExecutiveOfficersFnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Named Executive Officers, Footnote [Text Block]",
+        "terseLabel": "Named Executive Officers, Footnote"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "ecd_AwardTmgMnpiCnsdrdFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardTmgMnpiCnsdrdFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Timing MNPI Considered [Flag]",
+        "terseLabel": "Award Timing MNPI Considered"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "ecd_AllIndividualsMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AllIndividualsMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure",
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure",
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements",
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "All Individuals [Member]",
+        "terseLabel": "All Individuals"
+       }
+      }
+     },
+     "auth_ref": [
+      "r91",
+      "r100",
+      "r116",
+      "r135",
+      "r144",
+      "r148",
+      "r156"
+     ]
+    },
+    "ecd_RestatementDateAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "RestatementDateAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Restatement Determination Date [Axis]",
+        "terseLabel": "Restatement Determination Date:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r82",
+      "r94",
+      "r110",
+      "r138"
+     ]
+    },
+    "ecd_ForgoneRecoveryIndName": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ForgoneRecoveryIndName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Forgone Recovery, Individual Name",
+        "terseLabel": "Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r88",
+      "r100",
+      "r116",
+      "r144"
+     ]
+    },
+    "dei_DocumentTitle": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentTitle",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Title",
+        "documentation": "The name or title given to the document resource by the creator or publisher. An example is '2002 Annual Report'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityListingDepositoryReceiptRatio": {
+     "xbrltype": "pureItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingDepositoryReceiptRatio",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listing, Depository Receipt Ratio",
+        "documentation": "The number of underlying shares represented by one American Depository Receipt (ADR) or Global Depository Receipt (GDR). A value of '3' means that one ADR represents 3 underlying shares. If one underlying share represents 2 ADR's then the value would be represented as '0.5'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentSynopsis": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentSynopsis",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Synopsis",
+        "documentation": "A synopsis or description of the document provided by the creator or publisher. Examples are 'This is the 2006 annual report for Company. During this period we saw revenue grow by 10% and earnings per share grow by 15% over the prior period'"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_IndividualAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "IndividualAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure",
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure",
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements",
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Individual [Axis]",
+        "terseLabel": "Individual:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r91",
+      "r100",
+      "r116",
+      "r135",
+      "r144",
+      "r148",
+      "r156"
+     ]
+    },
+    "ecd_AggtErrCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AggtErrCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Aggregate Erroneous Compensation Amount",
+        "terseLabel": "Aggregate Erroneous Compensation Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r84",
+      "r96",
+      "r112",
+      "r140"
+     ]
+    },
+    "ecd_AwardTmgHowMnpiCnsdrdTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardTmgHowMnpiCnsdrdTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Timing, How MNPI Considered [Text Block]",
+        "terseLabel": "Award Timing, How MNPI Considered"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "dei_EntityListingSecurityTradingCurrency": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingSecurityTradingCurrency",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listing, Security Trading Currency",
+        "documentation": "The three character ISO 4217 code for the currency in which the security is quoted. Example: 'USD'"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_ContainedFileInformationFileType": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContainedFileInformationFileType",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contained File Information, File Type",
+        "documentation": "The type or format of the contained file (usually XBRL but may be used for other types such as HTML, Word, PDF, GIF/JPG, etc.)."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityCentralIndexKey": {
+     "xbrltype": "centralIndexKeyItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityCentralIndexKey",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Central Index Key",
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "dei_DocumentSubtitle": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentSubtitle",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Subtitle",
+        "documentation": "The subtitle given to the document resource by the creator or publisher. An example is 'A New Period of Growth'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityListingDescription": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityListingDescription",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Listing, Description",
+        "documentation": "Description of the kind of listing the entity has on the exchange, if necessary to further describe different instruments that are already distinguished by Entity, Exchange and Security."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_NonPeoNeoMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonPeoNeoMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-PEO NEO [Member]",
+        "terseLabel": "Non-PEO NEO"
+       }
+      }
+     },
+     "auth_ref": [
+      "r135"
+     ]
+    },
+    "dei_EntityWellKnownSeasonedIssuer": {
+     "xbrltype": "yesNoItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityWellKnownSeasonedIssuer",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Well-known Seasoned Issuer",
+        "documentation": "Indicate 'Yes' or 'No' if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Is used on Form Type: 10-K, 10-Q, 8-K, 20-F, 6-K, 10-K/A, 10-Q/A, 20-F/A, 6-K/A, N-CSR, N-Q, N-1A."
+       }
+      }
+     },
+     "auth_ref": [
+      "r163"
+     ]
+    },
+    "ecd_AllAdjToCompMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AllAdjToCompMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "All Adjustments to Compensation [Member]",
+        "terseLabel": "All Adjustments to Compensation"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "ecd_AwardsCloseToMnpiDiscTableTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardsCloseToMnpiDiscTableTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Awards Close in Time to MNPI Disclosures [Table Text Block]",
+        "terseLabel": "Awards Close in Time to MNPI Disclosures, Table"
+       }
+      }
+     },
+     "auth_ref": [
+      "r148"
+     ]
+    },
+    "dei_NameChangeEventTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NameChangeEventTable",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Name Change Event [Table]",
+        "documentation": "For a set of related facts in a sequence of name change events, use this table when the events occurred within a single reporting period."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityVoluntaryFilers": {
+     "xbrltype": "yesNoItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityVoluntaryFilers",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Voluntary Filers",
+        "documentation": "Indicate 'Yes' or 'No' if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_TradingArrAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TradingArrAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement [Axis]",
+        "terseLabel": "Trading Arrangement:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r154"
+     ]
+    },
+    "dei_NameChangeEventDateAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NameChangeEventDateAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Name Change Event Date [Axis]",
+        "documentation": "For a sequence of name change event related facts, use this typed dimension to distinguish them.  The axis members are restricted to be a valid for xml schema 'date' or 'datetime' data type."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_NonNeosMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonNeosMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-NEOs [Member]",
+        "terseLabel": "Non-NEOs"
+       }
+      }
+     },
+     "auth_ref": [
+      "r88",
+      "r100",
+      "r116",
+      "r135",
+      "r144"
+     ]
+    },
+    "ecd_MnpiDiscTimedForCompValFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "MnpiDiscTimedForCompValFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "MNPI Disclosure Timed for Compensation Value [Flag]",
+        "terseLabel": "MNPI Disclosure Timed for Compensation Value"
+       }
+      }
+     },
+     "auth_ref": [
+      "r147"
+     ]
+    },
+    "ecd_EquityValuationAssumptionDifferenceFnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "EquityValuationAssumptionDifferenceFnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Valuation Assumption Difference, Footnote [Text Block]",
+        "terseLabel": "Equity Valuation Assumption Difference, Footnote"
+       }
+      }
+     },
+     "auth_ref": [
+      "r129"
+     ]
+    },
+    "dei_DocumentInformationTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentInformationTable",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Information [Table]",
+        "documentation": "Container to support the formal attachment of each official or unofficial, public or private document as part of a submission package."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AwardsCloseToMnpiDiscTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardsCloseToMnpiDiscTable",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Awards Close in Time to MNPI Disclosures [Table]",
+        "terseLabel": "Awards Close in Time to MNPI Disclosures"
+       }
+      }
+     },
+     "auth_ref": [
+      "r148"
+     ]
+    },
+    "dei_EntityCurrentReportingStatus": {
+     "xbrltype": "yesNoItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityCurrentReportingStatus",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Current Reporting Status",
+        "documentation": "Indicate 'Yes' or 'No' whether registrants (1) have filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that registrants were required to file such reports), and (2) have been subject to such filing requirements for the past 90 days. This information should be based on the registrant's current or most recent filing containing the related disclosure."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityShellCompany": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityShellCompany",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Shell Company",
+        "documentation": "Boolean flag that is true when the registrant is a shell company as defined in Rule 12b-2 of the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "dei_DocumentInformationDocumentAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentInformationDocumentAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Information, Document [Axis]",
+        "documentation": "The axis of a table defines the relationship between the domain members or categories in the table and the line items or concepts that complete the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_NameChangeEventLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NameChangeEventLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Name Change Event [Line Items]",
+        "documentation": "Line items represent concepts included in a table. Name change event line item concepts are used for information qualified by domain members of axes in the Name Change Event table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_ContainedFileInformationFileName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContainedFileInformationFileName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contained File Information, File Name",
+        "documentation": "The name of the contained file."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentDomain": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentDomain",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document [Domain]",
+        "documentation": "Type of the document as assigned by the filer, corresponding to SEC document naming convention standards."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_AuditorTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AuditorTable",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/AuditInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Auditor [Table]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AdjToCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AdjToCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Adjustment to Compensation Amount",
+        "terseLabel": "Adjustment to Compensation, Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "dei_DocumentsIncorporatedByReferenceTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentsIncorporatedByReferenceTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Documents Incorporated by Reference [Text Block]",
+        "documentation": "Documents incorporated by reference."
+       }
+      }
+     },
+     "auth_ref": [
+      "r68"
+     ]
+    },
+    "ecd_AdjToPeoCompFnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AdjToPeoCompFnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Adjustment To PEO Compensation, Footnote [Text Block]",
+        "terseLabel": "Adjustment To PEO Compensation, Footnote"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "dei_AuditorLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AuditorLineItems",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Auditor [Line Items]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_CompActuallyPaidVsCoSelectedMeasureTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "CompActuallyPaidVsCoSelectedMeasureTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Compensation Actually Paid vs. Company Selected Measure [Text Block]",
+        "terseLabel": "Compensation Actually Paid vs. Company Selected Measure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r132"
+     ]
+    },
+    "ecd_AwardUndrlygSecuritiesAmt": {
+     "xbrltype": "decimalItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardUndrlygSecuritiesAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Underlying Securities Amount",
+        "terseLabel": "Underlying Securities"
+       }
+      }
+     },
+     "auth_ref": [
+      "r150"
+     ]
+    },
+    "dei_EntityFilerCategory": {
+     "xbrltype": "filerCategoryItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityFilerCategory",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Filer Category",
+        "documentation": "Indicate whether the registrant is one of the following: Large Accelerated Filer, Accelerated Filer, Non-accelerated Filer. Definitions of these categories are stated in Rule 12b-2 of the Exchange Act. This information should be based on the registrant's current or most recent filing containing the related disclosure."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "dei_DocumentInformationLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentInformationLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Information [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_AuditorLocation": {
+     "xbrltype": "internationalNameItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AuditorLocation",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/AuditInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Auditor Location"
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92"
+     ]
+    },
+    "dei_AuditorName": {
+     "xbrltype": "internationalNameItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AuditorName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/AuditInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Auditor Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92"
+     ]
+    },
+    "dei_DocumentInformationTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentInformationTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Information [Text Block]",
+        "documentation": "Container to support the formal attachment of each official or unofficial, public or private document as part of a submission package."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentType": {
+     "xbrltype": "submissionTypeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentType",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Type",
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AdjToCompAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AdjToCompAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Adjustment to Compensation [Axis]",
+        "terseLabel": "Adjustment to Compensation:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "ecd_PeoMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PeoMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "PEO [Member]",
+        "terseLabel": "PEO"
+       }
+      }
+     },
+     "auth_ref": [
+      "r135"
+     ]
+    },
+    "dei_EntitySmallBusiness": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntitySmallBusiness",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Small Business",
+        "documentation": "Indicates that the company is a Smaller Reporting Company (SRC)."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "dei_EntityTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity [Text Block]",
+        "documentation": "Container to serve as parent of six Entity related Table concepts."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentAnnualReport": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentAnnualReport",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Annual Report",
+        "documentation": "Boolean flag that is true only for a form used as an annual report."
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92"
+     ]
+    },
+    "dei_AuditorFirmId": {
+     "xbrltype": "nonemptySequenceNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AuditorFirmId",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/AuditInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Auditor Firm ID",
+        "documentation": "PCAOB issued Audit Firm Identifier"
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92"
+     ]
+    },
+    "dei_DocumentQuarterlyReport": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentQuarterlyReport",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Quarterly Report",
+        "documentation": "Boolean flag that is true only for a form used as an quarterly report."
+       }
+      }
+     },
+     "auth_ref": [
+      "r77"
+     ]
+    },
+    "ecd_AwardGrantDateFairValue": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AwardGrantDateFairValue",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Grant Date Fair Value",
+        "terseLabel": "Fair Value as of Grant Date"
+       }
+      }
+     },
+     "auth_ref": [
+      "r152"
+     ]
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityEmergingGrowthCompany",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Emerging Growth Company",
+        "documentation": "Indicate if registrant meets the emerging growth company criteria."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "dei_ContainedFileInformationFileDescription": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContainedFileInformationFileDescription",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contained File Information, File Description",
+        "documentation": "The description of the contained file."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_UndrlygSecurityMktPriceChngPct": {
+     "xbrltype": "pureItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "UndrlygSecurityMktPriceChngPct",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Underlying Security Market Price Change, Percent",
+        "terseLabel": "Underlying Security Market Price Change"
+       }
+      }
+     },
+     "auth_ref": [
+      "r153"
+     ]
+    },
+    "dei_EntityExTransitionPeriod": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityExTransitionPeriod",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Ex Transition Period",
+        "documentation": "Indicate if an emerging growth company has elected not to use the extended transition period for complying with any new or revised financial accounting standards."
+       }
+      }
+     },
+     "auth_ref": [
+      "r172"
+     ]
+    },
+    "ecd_InsiderTradingArrLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "InsiderTradingArrLineItems",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Insider Trading Arrangements [Line Items]",
+        "terseLabel": "Insider Trading Arrangements:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r154"
+     ]
+    },
+    "dei_EntityFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityFileNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity File Number",
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentTransitionReport": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentTransitionReport",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Transition Report",
+        "documentation": "Boolean flag that is true only for a form used as a transition report."
+       }
+      }
+     },
+     "auth_ref": [
+      "r120"
+     ]
+    },
+    "ecd_Additional402vDisclosureTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "Additional402vDisclosureTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Additional 402(v) Disclosure [Text Block]",
+        "terseLabel": "Additional 402(v) Disclosure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r122"
+     ]
+    },
+    "wdfc_EquityAwardAdjustmentsMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "EquityAwardAdjustmentsMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Award Adjustments [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityPublicFloat": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityPublicFloat",
+     "crdr": "credit",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Public Float",
+        "documentation": "The aggregate market value of the voting and non-voting common equity held by non-affiliates computed by reference to the price at which the common equity was last sold, or the average bid and asked price of such common equity, as of the last business day of the registrant's most recently completed second fiscal quarter."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AdjToNonPeoNeoCompFnTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AdjToNonPeoNeoCompFnTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Adjustment to Non-PEO NEO Compensation Footnote [Text Block]",
+        "terseLabel": "Adjustment to Non-PEO NEO Compensation Footnote"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "ecd_ExecutiveCategoryAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ExecutiveCategoryAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Executive Category [Axis]",
+        "terseLabel": "Executive Category:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r135"
+     ]
+    },
+    "dei_DocumentPeriodStartDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentPeriodStartDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Period Start Date",
+        "documentation": "The start date of the period covered in the document, in YYYY-MM-DD format."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_PeoName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "PeoName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "PEO Name",
+        "terseLabel": "PEO Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r128"
+     ]
+    },
+    "wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "EquityAwardsThatFailedToMeetVestingConditionsMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Awards that Failed to Meet Vesting Conditions [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityInformationLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityInformationLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Information [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityDomain": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityDomain",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/AuditInformation",
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity [Domain]",
+        "documentation": "All the names of the entities being reported upon in a document. Any legal structure used to conduct activities or to hold assets. Some examples of such structures are corporations, partnerships, limited liability companies, grantor trusts, and other trusts. This item does not include business and geographical segments which are included in the geographical or business segments domains."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "wdfc_AdjustmentToCompensationAmountEquityAwards": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "AdjustmentToCompensationAmountEquityAwards",
+     "crdr": "debit",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Adjustment to Compensation Amount, Equity Awards"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_CompActuallyPaidVsNetIncomeTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "CompActuallyPaidVsNetIncomeTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Compensation Actually Paid vs. Net Income [Text Block]",
+        "terseLabel": "Compensation Actually Paid vs. Net Income"
+       }
+      }
+     },
+     "auth_ref": [
+      "r131"
+     ]
+    },
+    "dei_EntityInformationFormerLegalOrRegisteredName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityInformationFormerLegalOrRegisteredName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Information, Former Legal or Registered Name",
+        "documentation": "Former Legal or Registered Name of an entity"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "wdfc_EquityAwardsGrantedInPriorYearsVestedMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "EquityAwardsGrantedInPriorYearsVestedMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Awards Granted in Prior Years, Vested [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AllExecutiveCategoriesMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AllExecutiveCategoriesMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "All Executive Categories [Member]",
+        "terseLabel": "All Executive Categories"
+       }
+      }
+     },
+     "auth_ref": [
+      "r135"
+     ]
+    },
+    "ecd_AllTradingArrangementsMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AllTradingArrangementsMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "All Trading Arrangements [Member]",
+        "terseLabel": "All Trading Arrangements"
+       }
+      }
+     },
+     "auth_ref": [
+      "r154"
+     ]
+    },
+    "ecd_TotalShareholderRtnVsPeerGroupTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TotalShareholderRtnVsPeerGroupTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Total Shareholder Return Vs Peer Group [Text Block]",
+        "terseLabel": "Total Shareholder Return Vs Peer Group"
+       }
+      }
+     },
+     "auth_ref": [
+      "r133"
+     ]
+    },
+    "wdfc_EquityAwardsReportedValueMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://wd40.com/20231102",
+     "localname": "EquityAwardsReportedValueMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Equity Awards Reported Value [Member]"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityInvCompanyType": {
+     "xbrltype": "invCompanyType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityInvCompanyType",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Inv Company Type",
+        "documentation": "One of: N-1A (Mutual Fund), N-1 (Open-End Separate Account with No Variable Annuities), N-2 (Closed-End Investment Company), N-3 (Separate Account Registered as Open-End Management Investment Company), N-4 (Variable Annuity UIT Separate Account), N-5 (Small Business Investment Company), N-6 (Variable Life UIT Separate Account), S-1 or S-3 (Face Amount Certificate Company), S-6 (UIT, Non-Insurance Product)."
+       }
+      }
+     },
+     "auth_ref": [
+      "r161"
+     ]
+    },
+    "dei_DocumentShellCompanyReport": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentShellCompanyReport",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Shell Company Report",
+        "documentation": "Boolean flag that is true for a Shell Company Report pursuant to section 13 or 15(d) of the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r79"
+     ]
+    },
+    "ecd_Rule10b51ArrAdoptedFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "Rule10b51ArrAdoptedFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Rule 10b5-1 Arrangement Adopted [Flag]",
+        "terseLabel": "Rule 10b5-1 Arrangement Adopted"
+       }
+      }
+     },
+     "auth_ref": [
+      "r155"
+     ]
+    },
+    "dei_EntityRegistrantName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityRegistrantName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Registrant Name",
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "ecd_InsiderTrdPoliciesProcAdoptedFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "InsiderTrdPoliciesProcAdoptedFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingPoliciesProc"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Insider Trading Policies and Procedures Adopted [Flag]",
+        "terseLabel": "Insider Trading Policies and Procedures Adopted"
+       }
+      }
+     },
+     "auth_ref": [
+      "r80",
+      "r160"
+     ]
+    },
+    "dei_AdditionalSecuritiesEffective413b": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AdditionalSecuritiesEffective413b",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Additional Securities Effective, 413(b)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r164"
+     ]
+    },
+    "dei_EntityAccountingStandard": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAccountingStandard",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Accounting Standard",
+        "documentation": "The standardized abbreviation of the accounting standard used by the entity. This can either be US GAAP as promulgated by the FASB or IFRS as promulgated by the IASB. Example: 'US GAAP', 'IFRS'.  This is distinct from the Document Accounting Standard element."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "xbrltype": "edgarStateCountryItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityIncorporationStateCountryCode",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Incorporation, State or Country Code",
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_Rule10b51ArrTrmntdFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "Rule10b51ArrTrmntdFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Rule 10b5-1 Arrangement Terminated [Flag]",
+        "terseLabel": "Rule 10b5-1 Arrangement Terminated"
+       }
+      }
+     },
+     "auth_ref": [
+      "r155"
+     ]
+    },
+    "dei_EffectiveWhenDeclaredSection8c": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveWhenDeclaredSection8c",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective when Declared, Section 8(c)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r173"
+     ]
+    },
+    "dei_EntityPrimarySicNumber": {
+     "xbrltype": "sicNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityPrimarySicNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Primary SIC Number",
+        "documentation": "Primary Standard Industrial Classification (SIC) Number for the Entity."
+       }
+      }
+     },
+     "auth_ref": [
+      "r92"
+     ]
+    },
+    "dei_EffectiveUponFiling486b": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveUponFiling486b",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective upon Filing, 486(b)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r171"
+     ]
+    },
+    "ecd_NonRule10b51ArrAdoptedFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonRule10b51ArrAdoptedFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-Rule 10b5-1 Arrangement Adopted [Flag]",
+        "terseLabel": "Non-Rule 10b5-1 Arrangement Adopted"
+       }
+      }
+     },
+     "auth_ref": [
+      "r155"
+     ]
+    },
+    "dei_EffectiveOnSetDate486b": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveOnSetDate486b",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective on Set Date, 486(b)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r171"
+     ]
+    },
+    "ecd_NonRule10b51ArrTrmntdFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "NonRule10b51ArrTrmntdFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Non-Rule 10b5-1 Arrangement Terminated [Flag]",
+        "terseLabel": "Non-Rule 10b5-1 Arrangement Terminated"
+       }
+      }
+     },
+     "auth_ref": [
+      "r155"
+     ]
+    },
+    "dei_EffectiveOnDate486b": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveOnDate486b",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective on Date, 486(b)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r171"
+     ]
+    },
+    "ecd_RestatementDeterminationDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "RestatementDeterminationDate",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Restatement Determination Date",
+        "terseLabel": "Restatement Determination Date"
+       }
+      }
+     },
+     "auth_ref": [
+      "r83",
+      "r95",
+      "r111",
+      "r139"
+     ]
+    },
+    "ecd_MtrlTermsOfTrdArrTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "MtrlTermsOfTrdArrTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Material Terms of Trading Arrangement [Text Block]",
+        "terseLabel": "Material Terms of Trading Arrangement"
+       }
+      }
+     },
+     "auth_ref": [
+      "r155"
+     ]
+    },
+    "dei_EffectiveAfter60Days486a": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveAfter60Days486a",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective after 60 Days, 486(a)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r170"
+     ]
+    },
+    "dei_InvestmentCompanyActFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "InvestmentCompanyActFileNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Investment Company Act File Number"
+       }
+      }
+     },
+     "auth_ref": [
+      "r105",
+      "r106",
+      "r107",
+      "r108"
+     ]
+    },
+    "ecd_TradingArrByIndTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TradingArrByIndTable",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangements, by Individual [Table]",
+        "terseLabel": "Trading Arrangements, by Individual"
+       }
+      }
+     },
+     "auth_ref": [
+      "r156"
+     ]
+    },
+    "dei_EffectiveOnSetDate486a": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveOnSetDate486a",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective on Set Date, 486(a)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r170"
+     ]
+    },
+    "ecd_TrdArrIndName": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TrdArrIndName",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement, Individual Name",
+        "terseLabel": "Name"
+       }
+      }
+     },
+     "auth_ref": [
+      "r156"
+     ]
+    },
+    "dei_EffectiveOnDate486a": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EffectiveOnDate486a",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Effective on Date, 486(a)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r170"
+     ]
+    },
+    "dei_EntityNumberOfEmployees": {
+     "xbrltype": "decimalItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityNumberOfEmployees",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Number of Employees",
+        "documentation": "Number of persons employed by the Entity"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_TrdArrTerminationDate": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TrdArrTerminationDate",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement Termination Date",
+        "terseLabel": "Termination Date"
+       }
+      }
+     },
+     "auth_ref": [
+      "r157"
+     ]
+    },
+    "dei_NewEffectiveDateForPreviousFiling": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NewEffectiveDateForPreviousFiling",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "New Effective Date for Previous Filing"
+       }
+      }
+     },
+     "auth_ref": [
+      "r105",
+      "r106",
+      "r107",
+      "r108"
+     ]
+    },
+    "dei_CountryRegion": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "CountryRegion",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Country Region",
+        "documentation": "Region code of country"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_TrdArrIndTitle": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TrdArrIndTitle",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement, Individual Title",
+        "terseLabel": "Title"
+       }
+      }
+     },
+     "auth_ref": [
+      "r156"
+     ]
+    },
+    "dei_AdditionalSecurities462bFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AdditionalSecurities462bFileNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Additional Securities, 462(b), File Number"
+       }
+      }
+     },
+     "auth_ref": [
+      "r166"
+     ]
+    },
+    "ecd_TrdArrDuration": {
+     "xbrltype": "durationItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TrdArrDuration",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement Duration",
+        "terseLabel": "Arrangement Duration"
+       }
+      }
+     },
+     "auth_ref": [
+      "r158"
+     ]
+    },
+    "dei_AdditionalSecurities462b": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AdditionalSecurities462b",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Additional Securities. 462(b)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r166"
+     ]
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "xbrltype": "employerIdItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityTaxIdentificationNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Tax Identification Number",
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS."
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "ecd_TrdArrAdoptionDate": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TrdArrAdoptionDate",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement Adoption Date",
+        "terseLabel": "Adoption Date"
+       }
+      }
+     },
+     "auth_ref": [
+      "r157"
+     ]
+    },
+    "dei_NoSubstantiveChanges462cFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NoSubstantiveChanges462cFileNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "No Substantive Changes, 462(c), File Number"
+       }
+      }
+     },
+     "auth_ref": [
+      "r167"
+     ]
+    },
+    "us-gaap_EmployeeStockOptionMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "EmployeeStockOptionMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Employee Stock Option [Member]",
+        "terseLabel": "Employee Stock Option",
+        "documentation": "Share-based payment arrangement granting right, subject to vesting and other restrictions, to purchase or sell certain number of shares at predetermined price for specified period of time."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_NoSubstantiveChanges462c": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "NoSubstantiveChanges462c",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "No Substantive Changes, 462(c)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r167"
+     ]
+    },
+    "ecd_RecoveryOfErrCompDisclosureLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "RecoveryOfErrCompDisclosureLineItems",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Recovery of Erroneously Awarded Compensation Disclosure [Line Items]",
+        "terseLabel": "Recovery of Erroneously Awarded Compensation Disclosure"
+       }
+      }
+     },
+     "auth_ref": [
+      "r81",
+      "r93",
+      "r109",
+      "r137"
+     ]
+    },
+    "ecd_InsiderTrdPoliciesProcNotAdoptedTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "InsiderTrdPoliciesProcNotAdoptedTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingPoliciesProc"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Insider Trading Policies and Procedures Not Adopted [Text Block]",
+        "terseLabel": "Insider Trading Policies and Procedures Not Adopted"
+       }
+      }
+     },
+     "auth_ref": [
+      "r80",
+      "r160"
+     ]
+    },
+    "dei_ExhibitsOnly462dFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ExhibitsOnly462dFileNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Exhibits Only, 462(d), File Number"
+       }
+      }
+     },
+     "auth_ref": [
+      "r168"
+     ]
+    },
+    "us-gaap_ShareBasedCompensationArrangementsByShareBasedPaymentAwardAwardTypeAndPlanNameDomain": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "ShareBasedCompensationArrangementsByShareBasedPaymentAwardAwardTypeAndPlanNameDomain",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "All Award Types",
+        "terseLabel": "All Award Types",
+        "documentation": "Award under share-based payment arrangement."
+       }
+      }
+     },
+     "auth_ref": [
+      "r30",
+      "r31",
+      "r32",
+      "r33",
+      "r34",
+      "r35",
+      "r36",
+      "r37",
+      "r38",
+      "r39",
+      "r40",
+      "r41",
+      "r42",
+      "r43",
+      "r44",
+      "r45",
+      "r46",
+      "r47",
+      "r48",
+      "r49",
+      "r50",
+      "r51",
+      "r52",
+      "r53",
+      "r54",
+      "r55"
+     ]
+    },
+    "dei_CoverAbstract": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "CoverAbstract",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Cover [Abstract]",
+        "documentation": "Cover page."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_TrdArrSecuritiesAggAvailAmt": {
+     "xbrltype": "sharesItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "TrdArrSecuritiesAggAvailAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Arrangement, Securities Aggregate Available Amount",
+        "terseLabel": "Aggregate Available"
+       }
+      }
+     },
+     "auth_ref": [
+      "r159"
+     ]
+    },
+    "dei_ExhibitsOnly462d": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ExhibitsOnly462d",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Exhibits Only, 462(d)"
+       }
+      }
+     },
+     "auth_ref": [
+      "r168"
+     ]
+    },
+    "ecd_InsiderTradingPoliciesProcLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "InsiderTradingPoliciesProcLineItems",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Insider Trading Policies and Procedures [Line Items]",
+        "terseLabel": "Insider Trading Policies and Procedures:"
+       }
+      }
+     },
+     "auth_ref": [
+      "r80",
+      "r160"
+     ]
+    },
+    "dei_WrittenCommunications": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "WrittenCommunications",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Written Communications",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r165"
+     ]
+    },
+    "dei_LegalEntityIdentifier": {
+     "xbrltype": "legalEntityIdentifierItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "LegalEntityIdentifier",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Legal Entity Identifier",
+        "documentation": "A globally unique ISO 17442 value to identify entities, commonly abbreviated as LEI."
+       }
+      }
+     },
+     "auth_ref": [
+      "r64"
+     ]
+    },
+    "dei_EntityContactPersonnelLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityContactPersonnelLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Contact Personnel [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_ErrCompAnalysisTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "ErrCompAnalysisTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Erroneous Compensation Analysis [Text Block]",
+        "terseLabel": "Erroneous Compensation Analysis"
+       }
+      }
+     },
+     "auth_ref": [
+      "r84",
+      "r96",
+      "r112",
+      "r140"
+     ]
+    },
+    "dei_ContactPersonnelName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContactPersonnelName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contact Personnel Name",
+        "documentation": "Name of contact personnel"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_SolicitingMaterial": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "SolicitingMaterial",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Soliciting Material",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r75"
+     ]
+    },
+    "dei_CurrentFiscalYearEndDate": {
+     "xbrltype": "gMonthDayItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "CurrentFiscalYearEndDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Current Fiscal Year End Date",
+        "documentation": "End date of current fiscal year in the format --MM-DD."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityLegalForm": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityLegalForm",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Legal Form",
+        "documentation": "The details of the entity's legal form. Examples are partnership, limited liability company, trust, etc."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PreCommencementTenderOffer": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PreCommencementTenderOffer",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pre-commencement Tender Offer",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r73"
+     ]
+    },
+    "dei_ContactPersonnelEmailAddress": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContactPersonnelEmailAddress",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contact Personnel Email Address",
+        "documentation": "Email address of contact personnel."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityHomeCountryISOCode": {
+     "xbrltype": "countryCodeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityHomeCountryISOCode",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Home Country ISO Code",
+        "documentation": "ISO 3166-1 alpha-2 country code for the Entity's home country. If home country is different from country of legal incorporation, then also provide country of legal incorporation in the 'Entity Incorporation, State Country Code' element."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_ContactPersonnelFaxNumber": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ContactPersonnelFaxNumber",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Contact Personnel Fax Number",
+        "documentation": "Fax Number of contact personnel."
+       }
+      }
+     },
+     "auth_ref": [
+      "r79"
+     ]
+    },
+    "dei_ParentEntityLegalName": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ParentEntityLegalName",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Parent Entity Legal Name",
+        "documentation": "If the entity which the financial information concerns is a subsidiary of another company, then provide to full legal name of the parent entity"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PreCommencementIssuerTenderOffer",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pre-commencement Issuer Tender Offer",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r72"
+     ]
+    },
+    "us-gaap_StockAppreciationRightsSARSMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "StockAppreciationRightsSARSMember",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Stock Appreciation Rights (SARs) [Member]",
+        "terseLabel": "Stock Appreciation Rights (SARs)",
+        "documentation": "Right to receive cash or shares equal to appreciation of predetermined number of grantor's shares during predetermined time period."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_AmendmentFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AmendmentFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Amendment Flag",
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityBankruptcyProceedingsReportingCurrent": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityBankruptcyProceedingsReportingCurrent",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Bankruptcy Proceedings, Reporting Current",
+        "documentation": "For registrants involved in bankruptcy proceedings during the preceding five years, the value Yes indicates that the registrant has filed all documents and reports required to be filed by Section 12, 13 or 15(d) of the Securities Exchange Act of 1934 subsequent to the distribution of securities under a plan confirmed by a court; the value No indicates the registrant has not.  Registrants not involved in bankruptcy proceedings during the preceding five years should not report this element."
+       }
+      }
+     },
+     "auth_ref": [
+      "r71"
+     ]
+    },
+    "dei_EntityAddressAddressLine1": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressAddressLine1",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Line One",
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_IcfrAuditorAttestationFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "IcfrAuditorAttestationFlag",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "ICFR Auditor Attestation Flag"
+       }
+      }
+     },
+     "auth_ref": [
+      "r76",
+      "r79",
+      "r92"
+     ]
+    },
+    "dei_EntityReportingCurrencyISOCode": {
+     "xbrltype": "currencyItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityReportingCurrencyISOCode",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Reporting Currency ISO Code",
+        "documentation": "The three character ISO 4217 code for the currency used for reporting purposes. Example: 'USD'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityIncorporationDateOfIncorporation": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityIncorporationDateOfIncorporation",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Incorporation, Date of Incorporation",
+        "documentation": "Date when an entity was incorporated"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_AmendmentDescription": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AmendmentDescription",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Amendment Description",
+        "documentation": "Description of changes contained within amended document."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_StkPrcOrTsrEstimationMethodTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "StkPrcOrTsrEstimationMethodTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Stock Price or TSR Estimation Method [Text Block]",
+        "terseLabel": "Stock Price or TSR Estimation Method"
+       }
+      }
+     },
+     "auth_ref": [
+      "r85",
+      "r97",
+      "r113",
+      "r141"
+     ]
+    },
+    "dei_EntityAddressAddressLine2": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressAddressLine2",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Line Two",
+        "documentation": "Address Line 2 such as Street or Suite number"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressesTable": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressesTable",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Addresses [Table]",
+        "documentation": "Container of address information for the entity"
+       }
+      }
+     },
+     "auth_ref": [
+      "r67"
+     ]
+    },
+    "dei_ApproximateDateOfCommencementOfProposedSaleToThePublic": {
+     "xbrltype": "dateOrAsapItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "ApproximateDateOfCommencementOfProposedSaleToThePublic",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Approximate Date of Commencement of Proposed Sale to Public",
+        "documentation": "The approximate date of a commencement of a proposed sale of securities to the public. This element is disclosed in S-1, S-3, S-4, S-11, F-1, F-3 and F-10 filings."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressesAddressTypeAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressesAddressTypeAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Addresses, Address Type [Axis]",
+        "documentation": "The axis of a table defines the relationship between the domain members or categories in the table and the line items or concepts that complete the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressAddressLine3": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressAddressLine3",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Line Three",
+        "documentation": "Address Line 3 such as an Office Park"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentFiscalYearFocus": {
+     "xbrltype": "gYearItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentFiscalYearFocus",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Fiscal Year Focus",
+        "documentation": "This is focus fiscal year of the document report in YYYY format. For a 2006 annual report, which may also provide financial information from prior periods, fiscal 2006 should be given as the fiscal year focus. Example: 2006."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_AggtErrCompNotYetDeterminedTextBlock": {
+     "xbrltype": "textBlockItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "AggtErrCompNotYetDeterminedTextBlock",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Aggregate Erroneous Compensation Not Yet Determined [Text Block]",
+        "terseLabel": "Aggregate Erroneous Compensation Not Yet Determined"
+       }
+      }
+     },
+     "auth_ref": [
+      "r87",
+      "r99",
+      "r115",
+      "r143"
+     ]
+    },
+    "dei_AddressTypeDomain": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "AddressTypeDomain",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Address Type [Domain]",
+        "documentation": "An entity may have several addresses for different purposes and this domain represents all such types."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressCityOrTown": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressCityOrTown",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, City or Town",
+        "documentation": "Name of the City or Town"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentFiscalPeriodFocus": {
+     "xbrltype": "fiscalPeriodItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentFiscalPeriodFocus",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Fiscal Period Focus",
+        "documentation": "Fiscal period values are FY, Q1, Q2, and Q3.  1st, 2nd and 3rd quarter 10-Q or 10-QT statements have value Q1, Q2, and Q3 respectively, with 10-K, 10-KT or other fiscal year statements having FY."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "xbrltype": "stateOrProvinceItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressStateOrProvince",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, State or Province",
+        "documentation": "Name of the state or province."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentDescription": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentDescription",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Description",
+        "documentation": "The description of the document."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_BusinessContactMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "BusinessContactMember",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Business Contact [Member]",
+        "documentation": "Business contact for the entity"
+       }
+      }
+     },
+     "auth_ref": [
+      "r79",
+      "r92"
+     ]
+    },
+    "dei_EntityAddressCountry": {
+     "xbrltype": "countryCodeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressCountry",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Country",
+        "documentation": "ISO 3166-1 alpha-2 country code."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentCreationDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentCreationDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Creation Date",
+        "documentation": "The date the document was made available and submitted, in YYYY-MM-DD format. The date of submission, date of acceptance by the recipient, and the document effective date are all potentially different."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_FormerAddressMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "FormerAddressMember",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Former Address [Member]",
+        "documentation": "Former address for entity"
+       }
+      }
+     },
+     "auth_ref": [
+      "r78",
+      "r103"
+     ]
+    },
+    "dei_FormerFiscalYearEndDate": {
+     "xbrltype": "gMonthDayItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "FormerFiscalYearEndDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Former Fiscal Year End Date",
+        "documentation": "Former end date of previous fiscal years"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressPostalZipCode",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Postal Zip Code",
+        "documentation": "Code for the postal or zip code"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentEffectiveDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentEffectiveDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Effective Date",
+        "documentation": "The date when a document, upon receipt and acceptance, becomes officially effective, in YYYY-MM-DD format. Usually it is a system-assigned date time value, but it may be declared by the submitter in some cases."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_OtherAddressMember": {
+     "xbrltype": "domainItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "OtherAddressMember",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Other Address [Member]",
+        "documentation": "Other address for entity"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityPhoneFaxNumbersLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityPhoneFaxNumbersLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Phone Fax Numbers [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "us-gaap_NetIncomeLoss": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "NetIncomeLoss",
+     "crdr": "credit",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/PvpDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Net Income (Loss)",
+        "terseLabel": "Net Income (Loss)",
+        "documentation": "The portion of profit or loss for the period, net of income taxes, which is attributable to the parent."
+       }
+      }
+     },
+     "auth_ref": [
+      "r0",
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5",
+      "r6",
+      "r7",
+      "r8",
+      "r9",
+      "r10",
+      "r11",
+      "r12",
+      "r13",
+      "r14",
+      "r15",
+      "r16",
+      "r17",
+      "r18",
+      "r19",
+      "r20",
+      "r21",
+      "r22",
+      "r23",
+      "r24",
+      "r25",
+      "r26",
+      "r27",
+      "r28",
+      "r29",
+      "r56",
+      "r57",
+      "r58",
+      "r59",
+      "r60",
+      "r61",
+      "r62",
+      "r63",
+      "r174"
+     ]
+    },
+    "dei_PhoneFaxNumberDescription": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "PhoneFaxNumberDescription",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Phone Fax Number Description",
+        "documentation": "Description of Phone or Fax Number"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentPeriodEndDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentPeriodEndDate",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Period End Date",
+        "documentation": "For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressesLineItems": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressesLineItems",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Addresses [Line Items]",
+        "documentation": "Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentVersion": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentVersion",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Version",
+        "documentation": "The version identifier of the document."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressAddressDescription": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "EntityAddressAddressDescription",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Description",
+        "documentation": "Description of the kind of address for the entity, if needed to distinguish more finely among mailing, principal, legal, accounting, contact or other addresses."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "ecd_OutstandingAggtErrCompAmt": {
+     "xbrltype": "monetaryItemType",
+     "nsuri": "http://xbrl.sec.gov/ecd/2023",
+     "localname": "OutstandingAggtErrCompAmt",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/ErrCompDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Outstanding Aggregate Erroneous Compensation Amount",
+        "terseLabel": "Outstanding Aggregate Erroneous Compensation Amount"
+       }
+      }
+     },
+     "auth_ref": [
+      "r86",
+      "r98",
+      "r114",
+      "r142"
+     ]
+    },
+    "dei_DocumentCopyrightInformation": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2023",
+     "localname": "DocumentCopyrightInformation",
+     "presentation": [
+      "http://xbrl.sec.gov/dei/role/document/Cover"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Copyright Information",
+        "documentation": "The copyright information for the document."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "us-gaap_AwardTypeAxis": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://fasb.org/us-gaap/2023",
+     "localname": "AwardTypeAxis",
+     "presentation": [
+      "http://xbrl.sec.gov/ecd/role/AwardTimingDisclosure"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Award Type [Axis]",
+        "terseLabel": "Award Type",
+        "documentation": "Information by type of award under share-based payment arrangement."
+       }
+      }
+     },
+     "auth_ref": [
+      "r30",
+      "r31",
+      "r32",
+      "r33",
+      "r34",
+      "r35",
+      "r36",
+      "r37",
+      "r38",
+      "r39",
+      "r40",
+      "r41",
+      "r42",
+      "r43",
+      "r44",
+      "r45",
+      "r46",
+      "r47",
+      "r48",
+      "r49",
+      "r50",
+      "r51",
+      "r52",
+      "r53",
+      "r54",
+      "r55"
+     ]
+    }
+   }
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "role": "http://fasb.org/us-gaap/role/ref/legacyRef",
+   "Topic": "220",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "2",
+   "Subparagraph": "(SX 210.5-03(20))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483621/220-10-S99-2"
+  },
+  "r1": {
+   "role": "http://fasb.org/us-gaap/role/ref/legacyRef",
+   "Topic": "230",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "45",
+   "Paragraph": "28",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482740/230-10-45-28"
+  },
+  "r2": {
+   "role": "http://fasb.org/us-gaap/role/ref/legacyRef",
+   "Topic": "942",
+   "SubTopic": "220",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1",
+   "Subparagraph": "(SX 210.9-04(22))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483589/942-220-S99-1"
+  },
+  "r3": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "205",
+   "SubTopic": "20",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "7",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483499/205-20-50-7"
+  },
+  "r4": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "220",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "45",
+   "Paragraph": "1A",
+   "Subparagraph": "(a)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482790/220-10-45-1A"
+  },
+  "r5": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "220",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "45",
+   "Paragraph": "1B",
+   "Subparagraph": "(a)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482790/220-10-45-1B"
+  },
+  "r6": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "220",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "6",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482765/220-10-50-6"
+  },
+  "r7": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "235",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1",
+   "Subparagraph": "(SX 210.4-08(g)(1)(ii))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480678/235-10-S99-1"
+  },
+  "r8": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "1",
+   "Subparagraph": "(b)(2)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-1"
+  },
+  "r9": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "11",
+   "Subparagraph": "(a)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-11"
+  },
+  "r10": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "11",
+   "Subparagraph": "(b)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-11"
+  },
+  "r11": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "3",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-3"
+  },
+  "r12": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "4",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-4"
+  },
+  "r13": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "8",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-8"
+  },
+  "r14": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "250",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "9",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483443/250-10-50-9"
+  },
+  "r15": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "260",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "45",
+   "Paragraph": "60B",
+   "Subparagraph": "(a)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482689/260-10-45-60B"
+  },
+  "r16": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "280",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "22",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482810/280-10-50-22"
+  },
+  "r17": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "280",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "30",
+   "Subparagraph": "(b)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482810/280-10-50-30"
+  },
+  "r18": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "280",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "32",
+   "Subparagraph": "(c)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482810/280-10-50-32"
+  },
+  "r19": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "280",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "32",
+   "Subparagraph": "(f)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482810/280-10-50-32"
+  },
+  "r20": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "323",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "3",
+   "Subparagraph": "(c)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147481687/323-10-50-3"
+  },
+  "r21": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1A",
+   "Subparagraph": "(SX 210.13-01(a)(4)(i))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1A"
+  },
+  "r22": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1A",
+   "Subparagraph": "(SX 210.13-01(a)(4)(iii)(A))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1A"
+  },
+  "r23": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1A",
+   "Subparagraph": "(SX 210.13-01(a)(4)(iv))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1A"
+  },
+  "r24": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1A",
+   "Subparagraph": "(SX 210.13-01(a)(5))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1A"
+  },
+  "r25": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1B",
+   "Subparagraph": "(SX 210.13-02(a)(4)(i))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1B"
+  },
+  "r26": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1B",
+   "Subparagraph": "(SX 210.13-02(a)(4)(iii)(A))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1B"
+  },
+  "r27": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1B",
+   "Subparagraph": "(SX 210.13-02(a)(4)(iii)(B))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1B"
+  },
+  "r28": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1B",
+   "Subparagraph": "(SX 210.13-02(a)(4)(iv))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1B"
+  },
+  "r29": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1B",
+   "Subparagraph": "(SX 210.13-02(a)(5))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1B"
+  },
+  "r30": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(a)(1)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r31": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(a)(2)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r32": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(a)(3)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r33": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(i)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r34": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(ii)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r35": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(iii)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r36": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(iv)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r37": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(iv)(01)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r38": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(iv)(02)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r39": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(iv)(03)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r40": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(1)(iv)(04)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r41": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(2)(i)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r42": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(2)(ii)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r43": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(2)(iii)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r44": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(2)(iii)(01)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r45": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(2)(iii)(02)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r46": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(c)(2)(iii)(03)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r47": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(d)(1)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r48": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(d)(2)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r49": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(e)(1)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r50": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(e)(2)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r51": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(f)(2)(i)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r52": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(f)(2)(ii)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r53": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(f)(2)(iii)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r54": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(f)(2)(iv)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r55": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "718",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "2",
+   "Subparagraph": "(f)(2)(v)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480429/718-10-50-2"
+  },
+  "r56": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "815",
+   "SubTopic": "40",
+   "Name": "Accounting Standards Codification",
+   "Section": "65",
+   "Paragraph": "1",
+   "Subparagraph": "(f)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480175/815-40-65-1"
+  },
+  "r57": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "825",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "28",
+   "Subparagraph": "(f)",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482907/825-10-50-28"
+  },
+  "r58": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "944",
+   "SubTopic": "220",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1",
+   "Subparagraph": "(SX 210.7-04(18))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483586/944-220-S99-1"
+  },
+  "r59": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "946",
+   "SubTopic": "220",
+   "Name": "Accounting Standards Codification",
+   "Section": "45",
+   "Paragraph": "7",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483581/946-220-45-7"
+  },
+  "r60": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "946",
+   "SubTopic": "220",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1",
+   "Subparagraph": "(SX 210.6-07(9))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483575/946-220-S99-1"
+  },
+  "r61": {
+   "role": "http://www.xbrl.org/2003/role/disclosureRef",
+   "Topic": "946",
+   "SubTopic": "220",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "3",
+   "Subparagraph": "(SX 210.6-09(1)(d))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147483575/946-220-S99-3"
+  },
+  "r62": {
+   "role": "http://www.xbrl.org/2003/role/exampleRef",
+   "Topic": "280",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "50",
+   "Paragraph": "31",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147482810/280-10-50-31"
+  },
+  "r63": {
+   "role": "http://www.xbrl.org/2003/role/exampleRef",
+   "Topic": "946",
+   "SubTopic": "830",
+   "Name": "Accounting Standards Codification",
+   "Section": "55",
+   "Paragraph": "10",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480167/946-830-55-10"
+  },
+  "r64": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "Global LEI Foundation",
+   "URI": "www.leiroc.org",
+   "URIDate": "2013-08-21"
+  },
+  "r65": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12"
+  },
+  "r66": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b"
+  },
+  "r67": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b-2"
+  },
+  "r68": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b-23"
+  },
+  "r69": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "d1-1"
+  },
+  "r70": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "g"
+  },
+  "r71": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12, 13, 15d"
+  },
+  "r72": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "13e",
+   "Subsection": "4c"
+  },
+  "r73": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "14d",
+   "Subsection": "2b"
+  },
+  "r74": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "15",
+   "Subsection": "d"
+  },
+  "r75": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Section": "14a",
+   "Number": "240",
+   "Subsection": "12"
+  },
+  "r76": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 10-K",
+   "Number": "249",
+   "Section": "310"
+  },
+  "r77": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 10-Q",
+   "Number": "240",
+   "Section": "308",
+   "Subsection": "a"
+  },
+  "r78": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 10-Q",
+   "Number": "249",
+   "Section": "308",
+   "Subsection": "a"
+  },
+  "r79": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Number": "249",
+   "Section": "220",
+   "Subsection": "f"
+  },
+  "r80": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "16",
+   "Subsection": "J",
+   "Paragraph": "a"
+  },
+  "r81": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1"
+  },
+  "r82": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "i"
+  },
+  "r83": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "A"
+  },
+  "r84": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "B"
+  },
+  "r85": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "C"
+  },
+  "r86": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "D"
+  },
+  "r87": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "E"
+  },
+  "r88": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "ii"
+  },
+  "r89": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "iii"
+  },
+  "r90": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Section": "6",
+   "Subsection": "F",
+   "Paragraph": "2"
+  },
+  "r91": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 20-F",
+   "Subsection": "F",
+   "Paragraph": "1",
+   "Subparagraph": "ii",
+   "Section": "6"
+  },
+  "r92": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Number": "249",
+   "Section": "240",
+   "Subsection": "f"
+  },
+  "r93": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a"
+  },
+  "r94": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "1"
+  },
+  "r95": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "i"
+  },
+  "r96": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "ii"
+  },
+  "r97": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "iii"
+  },
+  "r98": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "iv"
+  },
+  "r99": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "v"
+  },
+  "r100": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "2"
+  },
+  "r101": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "a",
+   "Subparagraph": "3"
+  },
+  "r102": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 40-F",
+   "Section": "19",
+   "Paragraph": "b"
+  },
+  "r103": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form 8-K",
+   "Number": "249",
+   "Section": "308"
+  },
+  "r104": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form F-3"
+  },
+  "r105": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-2"
+  },
+  "r106": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-3"
+  },
+  "r107": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-4"
+  },
+  "r108": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-6"
+  },
+  "r109": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a"
+  },
+  "r110": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "1"
+  },
+  "r111": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "i"
+  },
+  "r112": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "ii"
+  },
+  "r113": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "iii"
+  },
+  "r114": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "iv"
+  },
+  "r115": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "1",
+   "Sentence": "v"
+  },
+  "r116": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "2"
+  },
+  "r117": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "a",
+   "Subparagraph": "3"
+  },
+  "r118": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form N-CSR",
+   "Section": "18",
+   "Paragraph": "b"
+  },
+  "r119": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Form S-3"
+  },
+  "r120": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Forms 10-K, 10-Q, 20-F",
+   "Number": "240",
+   "Section": "13",
+   "Subsection": "a-1"
+  },
+  "r121": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Investment Company Act",
+   "Number": "270"
+  },
+  "r122": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v"
+  },
+  "r123": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "1"
+  },
+  "r124": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "2",
+   "Subparagraph": "ii"
+  },
+  "r125": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "2",
+   "Subparagraph": "iii"
+  },
+  "r126": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "2",
+   "Subparagraph": "iv"
+  },
+  "r127": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "2",
+   "Subparagraph": "vi"
+  },
+  "r128": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "3"
+  },
+  "r129": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "4"
+  },
+  "r130": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "5",
+   "Subparagraph": "i"
+  },
+  "r131": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "5",
+   "Subparagraph": "ii"
+  },
+  "r132": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "5",
+   "Subparagraph": "iii"
+  },
+  "r133": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "5",
+   "Subparagraph": "iv"
+  },
+  "r134": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "6"
+  },
+  "r135": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "v",
+   "Paragraph": "6",
+   "Subparagraph": "i"
+  },
+  "r136": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w"
+  },
+  "r137": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1"
+  },
+  "r138": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "i"
+  },
+  "r139": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "A"
+  },
+  "r140": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "B"
+  },
+  "r141": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "C"
+  },
+  "r142": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "D"
+  },
+  "r143": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "i",
+   "Sentence": "E"
+  },
+  "r144": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "ii"
+  },
+  "r145": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "1",
+   "Subparagraph": "iii"
+  },
+  "r146": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "w",
+   "Paragraph": "2"
+  },
+  "r147": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "1"
+  },
+  "r148": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "2"
+  },
+  "r149": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "2",
+   "Subparagraph": "ii",
+   "Sentence": "A"
+  },
+  "r150": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "2",
+   "Subparagraph": "ii",
+   "Sentence": "C"
+  },
+  "r151": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "2",
+   "Subparagraph": "ii",
+   "Sentence": "D"
+  },
+  "r152": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "2",
+   "Subparagraph": "ii",
+   "Sentence": "E"
+  },
+  "r153": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "402",
+   "Subsection": "x",
+   "Paragraph": "2",
+   "Subparagraph": "ii",
+   "Sentence": "F"
+  },
+  "r154": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "a"
+  },
+  "r155": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "a",
+   "Paragraph": "1"
+  },
+  "r156": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "a",
+   "Paragraph": "2",
+   "Subparagraph": "A"
+  },
+  "r157": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "a",
+   "Paragraph": "2",
+   "Subparagraph": "B"
+  },
+  "r158": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "a",
+   "Paragraph": "2",
+   "Subparagraph": "C"
+  },
+  "r159": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "a",
+   "Paragraph": "2",
+   "Subparagraph": "D"
+  },
+  "r160": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-K",
+   "Number": "229",
+   "Section": "408",
+   "Subsection": "b",
+   "Paragraph": "1"
+  },
+  "r161": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-T",
+   "Number": "232",
+   "Section": "313"
+  },
+  "r162": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Regulation S-T",
+   "Number": "232",
+   "Section": "405"
+  },
+  "r163": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "405"
+  },
+  "r164": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "413",
+   "Subsection": "b"
+  },
+  "r165": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "425"
+  },
+  "r166": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "462",
+   "Subsection": "b"
+  },
+  "r167": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "462",
+   "Subsection": "c"
+  },
+  "r168": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "462",
+   "Subsection": "d"
+  },
+  "r169": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "462",
+   "Subsection": "e"
+  },
+  "r170": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "486",
+   "Subsection": "a"
+  },
+  "r171": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "486",
+   "Subsection": "b"
+  },
+  "r172": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "7A",
+   "Section": "B",
+   "Subsection": "2"
+  },
+  "r173": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Section": "8",
+   "Subsection": "c"
+  },
+  "r174": {
+   "role": "http://www.xbrl.org/2009/role/commonPracticeRef",
+   "Topic": "470",
+   "SubTopic": "10",
+   "Name": "Accounting Standards Codification",
+   "Section": "S99",
+   "Paragraph": "1A",
+   "Subparagraph": "(SX 210.13-01(a)(4)(ii))",
+   "Publisher": "FASB",
+   "URI": "https://asc.fasb.org//1943274/2147480097/470-10-S99-1A"
+  }
+ }
+}

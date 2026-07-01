@@ -1,0 +1,46 @@
+{
+  "accession": "0001140361-16-089782",
+  "files": [
+    {
+      "filename": "xslF345X02_doc1.xml",
+      "size": 5231,
+      "sha256": "6cad2aa5abecd2a6251d57be368882abf12dd30104769556a6014d2a452a523c"
+    },
+    {
+      "filename": "index.json",
+      "size": 938,
+      "sha256": "ba9c8ba0c514844759c75ab1793b7f2b1aea3d8137553e59044821533a91730b"
+    },
+    {
+      "filename": "poa_brass.htm",
+      "size": 3417,
+      "sha256": "b661bf49ca9abf4fb094932a83010f2f3d5e5d20a644f7be24d7aeb1a4e7bd96"
+    },
+    {
+      "filename": "0001140361-16-089782-index.html",
+      "size": 1178,
+      "sha256": "d53cbee09c65f76a83207f4e7c94dfa52ba7bab6c40f929373bab10d86e075d0"
+    },
+    {
+      "filename": "0001140361-16-089782-index-headers.html",
+      "size": 1376,
+      "sha256": "cfd38b42f2f970a50738aff399eab8e66e5d1e2b6319176d33bfcbdf99337c43"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 938,
+      "sha256": "ba9c8ba0c514844759c75ab1793b7f2b1aea3d8137553e59044821533a91730b"
+    },
+    {
+      "filename": "0001140361-16-089782.txt",
+      "size": 18831,
+      "sha256": "bef3ab228769cc472685a2f88de5f42d884e4741b4cfb9b540d328cd202783f4"
+    },
+    {
+      "filename": "doc1.xml",
+      "size": 330,
+      "sha256": "e219cc8ed1fef569340847fdbae2d331e955839a3d7b40d9d4549ef8633e9d67"
+    }
+  ],
+  "combined_size": 32486
+}

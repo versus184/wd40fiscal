@@ -1,0 +1,1379 @@
+<SEC-DOCUMENT>0000105132-16-000106.txt : 20161219
+<SEC-HEADER>0000105132-16-000106.hdr.sgml : 20161219
+<ACCEPTANCE-DATETIME>20161219124054
+ACCESSION NUMBER:		0000105132-16-000106
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		1
+CONFORMED PERIOD OF REPORT:	20161219
+ITEM INFORMATION:		Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
+ITEM INFORMATION:		Submission of Matters to a Vote of Security Holders
+FILED AS OF DATE:		20161219
+DATE AS OF CHANGE:		20161219
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WD 40 CO
+		CENTRAL INDEX KEY:			0000105132
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISCELLANEOUS CHEMICAL PRODUCTS [2890]
+		IRS NUMBER:				951797918
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0831
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-06936
+		FILM NUMBER:		162058400
+
+	BUSINESS ADDRESS:	
+		STREET 1:		1061 CUDAHY PL
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92110
+		BUSINESS PHONE:		6192751400
+
+	MAIL ADDRESS:	
+		STREET 1:		1061 CUDAHY PLACE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92110
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>8-K
+<SEQUENCE>1
+<FILENAME>wdfc-20161219x8k.htm
+<DESCRIPTION>8-K
+<TEXT>
+<!--HTML document created with Certent Disclosure Management 6.4.0.99-->
+<!--Created on: 12/19/2016 9:39:51 AM-->
+<html>
+	<head>
+		<title>
+			8K_2016 Proxy Voting Results
+		</title>
+	</head>
+	<body><div style="margin-left:72pt;margin-right:72pt;">
+		<p style="margin:0pt;border-bottom:1pt none #D9D9D9 ;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 8pt">
+			<a name="_GoBack"></a><font style="display: inline;font-size:8pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;border-top:1pt none #D9D9D9 ;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;">UNITED STATES</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">SECURITIES AND EXCHANGE COMMISSION</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 12pt">
+			<font style="display: inline;">Washington, D.C. 20549</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;text-decoration:underline;"></font><font style="display: inline;font-weight:bold;text-decoration:underline;"></font><font style="display: inline;font-weight:bold;font-size:16pt;text-decoration:underline;">__________</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-weight:bold;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;">FORM 8-K</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">__________</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 12pt">
+			<font style="display: inline;">CURRENT REPORT</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-weight:bold;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-weight:bold;">PURSUANT TO SECTION 13 OR 15(d) OF THE</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-weight:bold;">SECURITIES EXCHANGE ACT OF 1934</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-weight:bold;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;">Date of Report (date of earliest event reported): </font><font style="display: inline;">December </font><font style="display: inline;">13</font><font style="display: inline;">, 201</font><font style="display: inline;">6</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">__________</font>
+		</p>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-weight:bold;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-weight:bold;font-family:Times New Roman;font-size: 20pt">
+			<font style="display: inline;">WD-40 COMPANY</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+			<font style="display: inline;font-weight:bold;font-size:7pt;">(Exact Name of Registrant as specified in its charter</font><font style="display: inline;font-weight:bold;font-size:6pt;">)</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">__________</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" align="center" style="border-collapse:collapse;margin-left:0pt;">
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:100.80pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;font-size: 9pt">
+						<font style="display: inline;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:100.80pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:36.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 8pt">
+						<font style="display: inline;font-weight:bold;font-size:8pt;">Delaware </font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">(State or other jurisdiction of incorporation or organization)</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:36.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:36.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 8pt">
+						<font style="display: inline;font-weight:bold;font-size:8pt;">000-06936</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">(Commission File Number)</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:36.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:36.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 8pt">
+						<font style="display: inline;font-weight:bold;font-size:8pt;">95-1797918</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">(I.R.S. Employer</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">Identification Number)</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;height:3.60pt;font-size: 8pt">
+						<font style="display: inline;font-weight:bold;font-size:8pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">1061 Cudahy Place, San Diego, California 92110</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">(Address of principal executive offices, with zip code)</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:21.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:21.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:21.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">(619) 275-1400</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">(Registrant&#x2019;s telephone number, including area code)</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:21.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:21.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:100.80pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:30.60pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:189.00pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">n/a</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 7pt">
+						<font style="display: inline;font-weight:bold;font-size:7pt;">(Former name or former address, if changed since last report)</font></p>
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:32.40pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:100.80pt;height:28.80pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;font-size: 9pt">
+						<font style="display: inline;font-weight:bold;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:30.60pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:189.00pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:32.40pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:100.80pt;height:3.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.60pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 16pt">
+			<font style="display: inline;font-weight:bold;font-size:16pt;">__________</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;border-bottom:1pt none #D9D9D9 ;font-family:Times New Roman;font-size: 9pt">
+			<font style="display: inline;">Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):</font>
+		</p>
+		<p style="margin:0pt;border-top:1pt none #D9D9D9 ;font-family:Times New Roman;font-size: 9pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-left:0pt;">
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:41.40pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;font-size: 9pt">
+						<font style="display: inline;font-size:9pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:437.40pt;height:3.30pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:3.30pt;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:41.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;">&#x2610;</font></p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:437.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;">Written Communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:41.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;">&#x2610;</font></p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:437.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-size:9pt;">Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:41.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;">&#x2610;</font></p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:437.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-size:9pt;">Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:41.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;">&#x2610;</font></p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:437.40pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;font-size:9pt;">Pre-commencement c</font><font style="display: inline;font-size:9pt;">ommunications pursuant to Rule </font><font style="display: inline;font-size:9pt;">13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:41.40pt;border-bottom:1pt solid #000000 ;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						<font style="display: inline;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:437.40pt;border-bottom:1pt solid #000000 ;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+						&nbsp;</p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 9pt">
+			<font style="display: inline;font-size:9pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 16pt">
+
+		</p>
+		<p><font size="1"> </font></p><hr size="3" style="color:#999999" width="100%" align="center"></hr><p style="page-break-after:always">&nbsp;</p>
+		<p style="margin:0pt;font-family:Times New Roman;;font-size: 16pt"><font style="display: inline;font-weight:bold;font-size:16pt;"></font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 72pt;text-indent: -72pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-weight:bold;font-size:11pt;">Item 5.02.</font><font style="display: inline;font-weight:bold;font-size:11pt;;font-size: 11pt;font-family:Times New Roman;text-indent:0pt;margin-left:0pt;padding:0pt 39pt 0pt 0pt;"></font><font style="display: inline;font-weight:bold;font-size:11pt;"></font><font style="display: inline;font-weight:bold;font-size:11pt;">Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.</font>
+		</p>
+		<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;">On December 13, 2016, the stockholders of WD-40 Company (the &#x201C;Company&#x201D;) voted to approve the WD</font><font style="display: inline;font-size:11pt;">&#8209;40 Company 2016 Stock Incentive Plan (the &#x201C;Plan&#x201D;). The Plan authorizes the payment of compensation and the issuance of shares of the Company&#x2019;s common stock to the Company&#x2019;s executive officers, Company employees, directors of the Company, and third party consultants pursuant to equity compensation awards granted by the Company&#x2019;s board of directors (the &#x201C;Board&#x201D;) or by the compensation committee of the Board. Subject to limitations on individual awards and the requirements for counting shares reserved for issuance under outstanding equity awards, a total of 1,000,000 shares of the Company&#x2019;s common stock have been reserved for issuance pursuant to equity awards granted under the Plan. The terms and conditions for equity awards granted pursuant to the Plan, including a list of performance measures that may be applicable to performance-based equity compensation awards, are provided for in the Plan. Specific equity award terms and conditions are provided for in approved award agreements. A complete description of the Plan and the equity awards authorized by the Plan is included in the Company&#x2019;s Proxy Statement for its Annual Meeting of Stockholders filed on November 3, 2016 (the &#x201C;Proxy Statement&#x201D;). A copy of the Plan is attached as Appendix A to the Proxy Statement. No equity awards have been </font><font style="display: inline;font-size:11pt;">granted to date pursuant</font><font style="display: inline;font-size:11pt;"> to the Plan to any of the Company&#x2019;s Named Executive Officers identified in the Proxy Statement.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 72pt;text-indent: -72pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-weight:bold;font-size:11pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 72pt;text-indent: -72pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-weight:bold;font-size:11pt;">Item 5.07.</font><font style="display: inline;font-weight:bold;font-size:11pt;;font-size: 11pt;font-family:Times New Roman;text-indent:0pt;margin-left:0pt;padding:0pt 39pt 0pt 0pt;"></font><font style="display: inline;font-weight:bold;font-size:11pt;"></font><font style="display: inline;font-weight:bold;font-size:11pt;">Submission of Matters to a Vote of Security Holders.</font>
+		</p>
+		<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;">On December 13, 2016, the Company held its Annual Meeting of Stockholders (the &#x201C;Annual Meeting&#x201D;) in San Diego, California. At the Annual Meeting, the holders of 13,136,477 shares of common stock, which represents approximately 93% of the outstanding shares entitled to vote as of the record date of October 18, 2016, were represented in person or by proxy. The proposals are described in more detail in the Company&#x2019;s Proxy Statement. The matters voted upon at the Annual Meeting and the voting results are set forth below</font><font style="display: inline;font-size:11pt;">.</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 72pt;text-indent: -45pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table style="width:100%;" cellpadding="0" cellspacing="0"><tr><td style="width:18pt;"><p style="width:18pt;font-size:0pt;"></p></td><td valign="top" align="left" style="width: 18.00pt; display: inline;">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+				<font style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size:11pt;;"> 1.</font>
+			</p>
+		</td><td style="width:0pt;"><p style="width:0pt;width:0pt;font-size:0pt;"></p></td><td align="left" valign="top">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+			<font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">Election of Directors</font><font style="display: inline;font-size:11pt;color:#000000;">: The Company&#x2019;s stockholders </font><font style="display: inline;font-size:11pt;color:#000000;">elected the following directors to each serve until the next Annual</font><font style="display: inline;font-size:11pt;color:#000000;"> Meeting or until a successor is duly elected and qualified. The voting results were as follows:</font></p></td></tr></table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width: 100.00%;margin-left:0pt;">
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size: 1pt">
+						<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes For</font></p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes Withheld</font></p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Broker Non-Votes</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Peter D. Bewley</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">6,039,656&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">4,766,192&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Daniel T. Carter</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">9,620,291&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">1,185,557&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Melissa Claassen</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">9,388,710&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">1,417,138&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Mario L. Crivello</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">9,195,189&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">1,610,659&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Eric P. Etchart</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">10,756,485&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">49,363&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Linda A. Lang</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">10,717,886&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">87,962&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Daniel E. Pittard</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">10,753,218&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">52,630&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Garry O. Ridge</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">10,723,253&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">82,595&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Gregory A. Sandfort</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">9,384,204&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">1,421,644&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">Neal E. Schmale</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">9,367,074&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">1,438,774&nbsp;
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:39.56%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt 0pt 0pt 12pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:04.12%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:17.40%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;color:#000000;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table style="width:100%;" cellpadding="0" cellspacing="0"><tr><td style="width:18pt;"><p style="width:18pt;font-size:0pt;"></p></td><td valign="top" align="left" style="width: 18.00pt; display: inline;">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+				<font style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size:11pt;;"> 2.</font>
+			</p>
+		</td><td style="width:0pt;"><p style="width:0pt;width:0pt;font-size:0pt;"></p></td><td align="left" valign="top">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+			<font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">Advisory Vote to approve Executive Compensation</font><font style="display: inline;font-size:11pt;color:#000000;">: The Company&#x2019;s stockholders approved, by advisory vote, the compensation paid to the Company&#x2019;s</font><font style="display: inline;font-size:11pt;color:#000000;"> named executive officers. The voting results were as follows:</font></p></td></tr></table></div>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-weight:bold;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-weight:bold;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 36pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 36pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width: 100.00%;margin-left:0pt;">
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size: 1pt">
+						<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes For</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes Against</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Abstain</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Broker Non-Votes</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">10,372,203&nbsp;
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">371,601&nbsp;
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">62,044&nbsp;
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+		</table></div>
+		<p><font size="1"> </font></p><hr size="3" style="color:#999999" width="100%" align="center"></hr><p style="page-break-after:always">&nbsp;</p>
+		<div style="width:100%"><table style="width:100%;" cellpadding="0" cellspacing="0"><tr><td style="width:18pt;"><p style="width:18pt;font-size:0pt;"></p></td><td valign="top" align="left" style="width: 18.00pt; display: inline;">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+				<font style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size:11pt;;"> 3.</font>
+			</p>
+		</td><td style="width:0pt;"><p style="width:0pt;width:0pt;font-size:0pt;"></p></td><td align="left" valign="top">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+			<font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">Approval of</font><font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">&nbsp;</font><font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">the </font><font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">Company&#x2019;s</font><font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;"> 2016 Stock Incentive Plan</font><font style="display: inline;font-size:11pt;color:#000000;">: The Company&#x2019;s stockholders approved</font><font style="display: inline;font-size:11pt;color:#000000;"> the WD-40 2016 Stock Incentive Plan</font><font style="display: inline;font-size:11pt;color:#000000;">. The voting results were as follows:</font></p></td></tr></table></div>
+		<p style="margin:0pt 0pt 0pt 36pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-size:11pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 36pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 36pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width: 100.00%;margin-left:0pt;">
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size: 1pt">
+						<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes For</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes Against</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Abstain</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Broker Non-Votes</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">10,165,563&nbsp;
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">580,954&nbsp;
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">59,331&nbsp;
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">2,330,629&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.24%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:05.02%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:21.22%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;color:#000000;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table style="width:100%;" cellpadding="0" cellspacing="0"><tr><td style="width:18pt;"><p style="width:18pt;font-size:0pt;"></p></td><td valign="top" align="left" style="width: 18.00pt; display: inline;">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+				<font style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size:11pt;;"> 4.</font>
+			</p>
+		</td><td style="width:0pt;"><p style="width:0pt;width:0pt;font-size:0pt;"></p></td><td align="left" valign="top">
+			<p style="text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt;margin:0pt;">
+			<font style="display: inline;font-weight:bold;font-size:11pt;color:#000000;">Ratification of Appointment of Independent Auditor</font><font style="display: inline;font-size:11pt;color:#000000;">: The Company&#x2019;s stockholders ratified the selection of PricewaterhouseCoopers LLP as the Company&#x2019;s independent registered public accounting firm for the fiscal year ending </font><font style="display: inline;font-size:11pt;color:#000000;">August 31, 201</font><font style="display: inline;font-size:11pt;color:#000000;">7</font><font style="display: inline;font-size:11pt;color:#000000;">.</font><font style="display: inline;font-size:11pt;color:#000000;"> The voting results were as follows:</font></p></td></tr></table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 1pt">
+			<font style="display: inline;font-weight:bold;font-size:1pt;color:#000000;">SIGNATURE</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;width: 100.00%;margin-left:0pt;">
+			<tr>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size: 1pt">
+						<font style="display: inline;font-size:1pt;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:1.00pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes For</font></p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Votes Against</font></p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt solid #000000 ;border-right:1pt none #D9D9D9 ;background-color: #auto;height:11.25pt;padding:0pt;">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;font-weight:bold;color:#000000;">Abstain</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:28.80%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">13,055,218&nbsp;
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">50,942&nbsp;
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;background-color: #CCEEFF;height:12.75pt;color:#000000;font-family:Times New Roman;font-size:10pt;text-align:right;" nowrap="nowrap">30,317&nbsp;
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;color:#000000;">&#xFEFF;</font></p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:06.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="bottom" style="width:28.80%;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.75pt;padding:0pt;">
+					<p style="margin:0pt;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;text-indent:0pt;text-align:center;punctuation-wrap:hanging;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-weight:bold;color:#000000;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+
+		</p>
+		<p><font size="1"> </font></p><hr size="3" style="color:#999999" width="100%" align="center"></hr><p style="page-break-after:always">&nbsp;</p>
+		<p style="margin:0pt;font-family:Times New Roman;;font-size: 10pt"><font style="display: inline;font-weight:bold;"></font>
+		</p>
+		<p style="margin:0pt;text-indent:0pt;text-align:center;border-bottom:1pt none #D9D9D9 ;punctuation-wrap:hanging;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 11pt">
+			<font style="display: inline;font-weight:bold;">SIGNATURE</font>
+		</p>
+		<p style="margin:0pt;text-indent:0pt;border-top:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;punctuation-wrap:hanging;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-size:10pt;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-indent:0pt;border-top:1pt none #D9D9D9 ;punctuation-wrap:hanging;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;font-size:10pt;">Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</font>
+		</p>
+		<p style="margin:0pt 0pt 0pt 72pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-left:0.9pt;">
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:128.55pt;height:1.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size: 1pt">
+						<font style="display: inline;font-size:1pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:135.50pt;height:1.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:202.15pt;height:1.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:128.55pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:135.50pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:202.15pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">WD-40 Company</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:128.55pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:135.50pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:202.15pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">(Registrant)</font></p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<div style="width:100%"><table cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-left:0.9pt;">
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:131.40pt;height:1.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size: 1pt">
+						<font style="display: inline;font-size:1pt;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:139.50pt;height:1.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:206.10pt;height:1.00pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;font-family:Times New Roman;height:1.00pt;overflow:hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:131.40pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">Date: December 1</font><font style="display: inline;">9</font><font style="display: inline;">, 201</font><font style="display: inline;">6</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:139.50pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="width:206.10pt;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1.5pt solid #000000 ;border-right:1pt none #D9D9D9 ;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">/s/ JAY W. REMBOLT</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:131.40pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:139.50pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="width:206.10pt;border-top:1.5pt solid #000000 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">Jay W. Rembolt</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;width:131.40pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;width:139.50pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;width:206.10pt;height:12.60pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">Vice President, Finance</font></p>
+				</td>
+			</tr>
+			<tr>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:131.40pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">&#xFEFF;</font></p>
+				</td>
+				<td valign="top" style="border-right:1pt none #D9D9D9 ;border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:139.50pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:justify;text-justify:inter-ideograph;font-family:Times New Roman;overflow: hidden;font-size:0pt;">
+						&nbsp;</p>
+				</td>
+				<td valign="top" style="border-left:1pt none #D9D9D9 ;border-top:1pt none #D9D9D9 ;border-right:1pt none #D9D9D9 ;border-bottom:1pt none #D9D9D9 ;width:206.10pt;height:12.95pt;padding:0pt 6.5pt">
+					<p style="margin:0pt;text-align:center;font-family:Times New Roman;font-size: 10pt">
+						<font style="display: inline;">Treasurer and Chief Financial Officer</font></p>
+				</td>
+			</tr>
+		</table></div>
+		<p style="margin:0pt;font-family:Times New Roman;font-size: 10pt">
+			<font style="display: inline;">&#xFEFF;</font>
+		</p>
+		<p><font size="1"> </font></p><hr size="3" style="color:#999999" width="100%" align="center"></hr>
+	</div></body>
+</html>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,41 @@
+{
+  "accession": "0001567619-20-001286",
+  "files": [
+    {
+      "filename": "form144.htm",
+      "size": 6296,
+      "sha256": "f27426f8e7e2445c0e86a05ae7e71582305311bcd73e589ddbd0126d637a255f"
+    },
+    {
+      "filename": "index.json",
+      "size": 792,
+      "sha256": "6592f53a8df3162bcc1e8687afc57d2d97410049ac9281a73d06a05b09d49ec2"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 792,
+      "sha256": "6592f53a8df3162bcc1e8687afc57d2d97410049ac9281a73d06a05b09d49ec2"
+    },
+    {
+      "filename": "0001567619-20-001286.txt",
+      "size": 63957,
+      "sha256": "3d245e4c329764a50543b05a32ec0732e3dffa5d08952cfadf9c934a06e35238"
+    },
+    {
+      "filename": "form144.htm",
+      "size": 6296,
+      "sha256": "f27426f8e7e2445c0e86a05ae7e71582305311bcd73e589ddbd0126d637a255f"
+    },
+    {
+      "filename": "0001567619-20-001286-index.html",
+      "size": 1120,
+      "sha256": "b69bb17b52bf4b23efdddbbaa7a7b7ed67270e202e82c6fc2c0649eaee87459d"
+    },
+    {
+      "filename": "0001567619-20-001286-index-headers.html",
+      "size": 1289,
+      "sha256": "510bbdf237c0def95128269772b1fbf6f439e498daa0b3f441e49f443c353585"
+    }
+  ],
+  "combined_size": 80760
+}

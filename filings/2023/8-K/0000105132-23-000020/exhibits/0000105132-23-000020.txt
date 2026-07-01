@@ -1,0 +1,2419 @@
+<SEC-DOCUMENT>0000105132-23-000020.txt : 20230501
+<SEC-HEADER>0000105132-23-000020.hdr.sgml : 20230501
+<ACCEPTANCE-DATETIME>20230501162049
+ACCESSION NUMBER:		0000105132-23-000020
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		12
+CONFORMED PERIOD OF REPORT:	20230426
+ITEM INFORMATION:		Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers
+FILED AS OF DATE:		20230501
+DATE AS OF CHANGE:		20230501
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WD 40 CO
+		CENTRAL INDEX KEY:			0000105132
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISCELLANEOUS CHEMICAL PRODUCTS [2890]
+		IRS NUMBER:				951797918
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0831
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	000-06936
+		FILM NUMBER:		23873983
+
+	BUSINESS ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+		BUSINESS PHONE:		6192751400
+
+	MAIL ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>8-K
+<SEQUENCE>1
+<FILENAME>wdfc-20230426.htm
+<DESCRIPTION>8-K
+<TEXT>
+<XBRL>
+<?xml version="1.0" ?><!--XBRL Document Created with Wdesk from Workiva--><!--Copyright 2023 Workiva--><!--r:65eed255-a4bc-4a0a-8dfd-2ea63e525492,g:fbfd6442-aecf-4c93-b997-4b1486a79383,d:c1e65371b5474cd39d2ad5c68357eb09--><html xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2020-02-12" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2022" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="en-US"><head><meta http-equiv="Content-Type" content="text/html"/>
+
+
+<title>wdfc-20230426</title></head><body><div style="display:none"><ix:header><ix:hidden><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:AmendmentFlag" format="ixt:fixed-false" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV82Ni9mcmFnOmQ1YWNmNDViNjAwZTQ1Yjc4MGY0MGY3OTA4ZDM4Y2E4L3RhYmxlOjZhMTYwMmY0YTNiNzQxNjdiMWU0YWJiZDUxYTE5MzgzL3RhYmxlcmFuZ2U6NmExNjAyZjRhM2I3NDE2N2IxZTRhYmJkNTFhMTkzODNfMC0xLTEtMS0xNTY3_3eba10e9-3765-4e18-ae7c-187021e0299c">FALSE</ix:nonNumeric><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityCentralIndexKey" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV82Ni9mcmFnOmQ1YWNmNDViNjAwZTQ1Yjc4MGY0MGY3OTA4ZDM4Y2E4L3RhYmxlOjZhMTYwMmY0YTNiNzQxNjdiMWU0YWJiZDUxYTE5MzgzL3RhYmxlcmFuZ2U6NmExNjAyZjRhM2I3NDE2N2IxZTRhYmJkNTFhMTkzODNfMS0xLTEtMS0xNTcw_4fd1c27b-27d9-4ee1-95a0-f20bdf93b76b">0000105132</ix:nonNumeric></ix:hidden><ix:references xml:lang="en-US"><link:schemaRef xlink:type="simple" xlink:href="wdfc-20230426.xsd"></link:schemaRef></ix:references><ix:resources><xbrli:context id="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000105132</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-04-26</xbrli:startDate><xbrli:endDate>2023-04-26</xbrli:endDate></xbrli:period></xbrli:context></ix:resources></ix:header></div><div id="ic1e65371b5474cd39d2ad5c68357eb09_1"></div><div style="min-height:45pt;width:100%"><div><span><br/></span></div></div><div style="margin-top:6pt;text-align:center"><table style="border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:100.000%"><tr><td style="width:1.0%"></td><td style="width:98.900%"></td><td style="width:0.1%"></td></tr><tr style="height:3pt"><td colspan="3" style="border-bottom:3pt double #000;padding:0 1pt"></td></tr></table></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:14pt;font-weight:700;line-height:120%">UNITED STATES</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:14pt;font-weight:700;line-height:120%">SECURITIES AND EXCHANGE COMMISSION</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:12pt;font-weight:700;line-height:120%">Washington, D.C. 20549</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:16pt;font-weight:700;line-height:120%">__________</span></div><div style="margin-top:12pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:14pt;font-weight:700;line-height:120%">FORM <ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:DocumentType" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTQ4_b5a0f6e1-069b-4176-86e8-63dc4c03003c">8-K</ix:nonNumeric></span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:16pt;font-weight:700;line-height:120%">__________</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:12pt;font-weight:700;line-height:120%">CURRENT REPORT</span></div><div style="margin-top:10pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:120%">PURSUANT TO SECTION 13 OR 15(d) OF THE</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:120%">SECURITIES EXCHANGE ACT OF 1934</span></div><div style="margin-top:10pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:120%">Date of Report (date of earliest event reported): <ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:DocumentPeriodEndDate" format="ixt:date-monthname-day-year-en" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTUx_81d79c70-0300-4445-bc03-877b2e259a7c">April 26, 2023</ix:nonNumeric></span></div><div style="margin-top:12pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:20pt;font-weight:700;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityRegistrantName" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTY3_53b06471-ebc2-4bba-94ee-f8abfb6f6651">WD-40 COMPANY</ix:nonNumeric></span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(Exact Name of Registrant as specified in its charter)</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:16pt;font-weight:700;line-height:120%">__________</span></div><div style="margin-top:10pt"><table style="border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.848%"><tr><td style="width:1.0%"></td><td style="width:31.828%"></td><td style="width:0.1%"></td><td style="width:0.1%"></td><td style="width:0.406%"></td><td style="width:0.1%"></td><td style="width:1.0%"></td><td style="width:31.828%"></td><td style="width:0.1%"></td><td style="width:0.1%"></td><td style="width:0.406%"></td><td style="width:0.1%"></td><td style="width:1.0%"></td><td style="width:31.832%"></td><td style="width:0.1%"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityIncorporationStateCountryCode" format="ixt-sec:stateprovnameen" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6MDRiMWU2MzdiZWZkNGUzYWE1ZjU0MjU3Y2M4NTY0NWMvdGFibGVyYW5nZTowNGIxZTYzN2JlZmQ0ZTNhYTVmNTQyNTdjYzg1NjQ1Y18wLTAtMS0xLTE1NDQ_76f82949-d578-476d-84eb-e6f1e669a288">Delaware</ix:nonNumeric> </span></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityFileNumber" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6MDRiMWU2MzdiZWZkNGUzYWE1ZjU0MjU3Y2M4NTY0NWMvdGFibGVyYW5nZTowNGIxZTYzN2JlZmQ0ZTNhYTVmNTQyNTdjYzg1NjQ1Y18wLTItMS0xLTE1NDY_8127faba-a8eb-40cd-a65e-b2e79969f752">000-06936</ix:nonNumeric></span></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityTaxIdentificationNumber" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6MDRiMWU2MzdiZWZkNGUzYWE1ZjU0MjU3Y2M4NTY0NWMvdGFibGVyYW5nZTowNGIxZTYzN2JlZmQ0ZTNhYTVmNTQyNTdjYzg1NjQ1Y18wLTQtMS0xLTE1NDc_60c3be82-90e7-4489-a98b-66e8acf22a26">95-1797918</ix:nonNumeric></span></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(State or other jurisdiction of incorporation or organization)</span></div></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(Commission File Number)</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:8pt;font-weight:700;line-height:120%">WD 40 CO</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(Commission Company Name)</span></div></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(I.R.S. Employer</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">Identification Number)</span></div></td></tr></table></div><div style="margin-top:12pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityAddressAddressLine1" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTY5_20d84a0f-793c-43c0-9ccd-e45fca7b5562">9715 Businesspark Avenue</ix:nonNumeric>, <ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityAddressCityOrTown" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTcw_b7d55ed8-b79c-4477-a92f-cbc808e9ce0f">San Diego</ix:nonNumeric>, <ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityAddressStateOrProvince" format="ixt-sec:stateprovnameen" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTcx_2c0c3fb9-848c-4158-b410-70d0f57cf2a3">California</ix:nonNumeric> <ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityAddressPostalZipCode" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTcz_f0f2f2aa-c94d-49c3-a899-d57b03b25b3c">92131</ix:nonNumeric></span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(Address of principal executive offices, with zip code)</span></div><div style="margin-top:18pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:700;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:CityAreaCode" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTgw_d2357bb1-7e00-4982-a706-21a0201cacb3">(619)</ix:nonNumeric> <ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:LocalPhoneNumber" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTg2_620b1dbf-b36a-4860-8bb4-99a241ad985e">275-1400</ix:nonNumeric></span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(Registrant&#8217;s telephone number, including area code)</span></div><div style="margin-top:18pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:700;line-height:120%">n/a</span></div><div style="text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:7pt;font-weight:700;line-height:120%">(Former name or former address, if changed since last report)</span></div><div style="margin-top:18pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):</span></div><div style="margin-top:12pt"><table style="border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:100.000%"><tr><td style="width:1.0%"></td><td style="width:1.930%"></td><td style="width:0.1%"></td><td style="width:1.0%"></td><td style="width:95.870%"></td><td style="width:0.1%"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Wingdings',sans-serif;font-size:9pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:WrittenCommunications" format="ixt:fixed-false" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF8wLTAtMS0xLTE0NzI_805b9486-cc82-4f5a-9db2-43461c9bd003">o</ix:nonNumeric></span></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Written Communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</span></td></tr><tr style="height:6pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Wingdings',sans-serif;font-size:9pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:SolicitingMaterial" format="ixt:fixed-false" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF8yLTAtMS0xLTE0NzU_a8d02ba2-c7d6-44fd-a72a-d66b555e4c70">o</ix:nonNumeric></span></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</span></td></tr><tr style="height:6pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Wingdings',sans-serif;font-size:9pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:PreCommencementTenderOffer" format="ixt:fixed-false" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF80LTAtMS0xLTE0Nzc_d0397061-4e01-4745-b59a-4087c9de34a6">o</ix:nonNumeric></span></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</span></td></tr><tr style="height:6pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Wingdings',sans-serif;font-size:9pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:PreCommencementIssuerTenderOffer" format="ixt:fixed-false" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF82LTAtMS0xLTE0Nzk_3fc9dea5-154f-4b12-bc8e-6d7832221b68">o</ix:nonNumeric></span></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</span></td></tr></table></div><div style="margin-top:15pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Securities registered pursuant to Section 12(b) of the Act:</span></div><div><table style="border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.848%"><tr><td style="width:1.0%"></td><td style="width:38.201%"></td><td style="width:0.1%"></td><td style="width:0.1%"></td><td style="width:0.406%"></td><td style="width:0.1%"></td><td style="width:1.0%"></td><td style="width:19.082%"></td><td style="width:0.1%"></td><td style="width:0.1%"></td><td style="width:0.406%"></td><td style="width:0.1%"></td><td style="width:1.0%"></td><td style="width:38.205%"></td><td style="width:0.1%"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:700;line-height:120%">Title of each class</span></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:700;line-height:120%">Trading Symbol</span></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:700;line-height:120%">Name of exchange on which registered</span></td></tr><tr><td colspan="3" style="border-top:1pt solid #000000;padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:Security12bTitle" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6OTE4NmIyZGMxMWFhNDcxZDhiMmRkMTNkY2YwODJkYTAvdGFibGVyYW5nZTo5MTg2YjJkYzExYWE0NzFkOGIyZGQxM2RjZjA4MmRhMF8xLTAtMS0xLTE0ODE_3d4fe518-7760-4ccc-aceb-68fc44d29b43">Common stock, par value $0.001 per share</ix:nonNumeric></span></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="border-top:1pt solid #000000;padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:TradingSymbol" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6OTE4NmIyZGMxMWFhNDcxZDhiMmRkMTNkY2YwODJkYTAvdGFibGVyYW5nZTo5MTg2YjJkYzExYWE0NzFkOGIyZGQxM2RjZjA4MmRhMF8xLTItMS0xLTE0ODE_2c082977-f6a1-4a0f-ae7a-8ca569bde014">WDFC</ix:nonNumeric></span></td><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="border-top:1pt solid #000000;padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:SecurityExchangeName" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6OTE4NmIyZGMxMWFhNDcxZDhiMmRkMTNkY2YwODJkYTAvdGFibGVyYW5nZTo5MTg2YjJkYzExYWE0NzFkOGIyZGQxM2RjZjA4MmRhMF8xLTQtMS0xLTE0ODE_8ac81f47-2ecf-4840-93b8-961a1fc4d7c5">NASDAQ</ix:nonNumeric></span></td></tr></table></div><div style="margin-top:8pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter)</span></div><div style="margin-top:8pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">Emerging Growth Company </span><span style="color:#000000;font-family:'Wingdings',sans-serif;font-size:9pt;font-weight:400;line-height:120%"><ix:nonNumeric contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426" name="dei:EntityEmergingGrowthCompany" format="ixt:fixed-false" id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTY4_2459a379-0759-4e34-821e-6b5b5c45c126">o</ix:nonNumeric></span></div><div style="margin-top:8pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:9pt;font-weight:400;line-height:120%">If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act </span><span style="color:#000000;font-family:'Wingdings',sans-serif;font-size:9pt;font-weight:400;line-height:120%">o</span><table style="border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:100.000%"><tr><td style="width:1.0%"></td><td style="width:98.900%"></td><td style="width:0.1%"></td></tr><tr style="height:3pt"><td colspan="3" style="border-bottom:3pt double #000;padding:0 1pt"></td></tr></table></div><div style="height:45pt;position:relative;width:100%"><div style="bottom:0;position:absolute;width:100%"><div><span><br/></span></div></div></div><div id="ic1e65371b5474cd39d2ad5c68357eb09_4"></div><hr style="page-break-after:always"/><div style="min-height:45pt;width:100%"><div><span><br/></span></div></div><div><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:120%">ITEM 5.02.&#160;&#160;&#160;&#160;Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</span></div><div style="text-indent:58.5pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:700;line-height:120%">Officers; Compensatory Arrangements of Certain Officers</span></div><div style="padding-left:72pt"><span><br/></span></div><div style="padding-left:58.5pt;text-indent:-22.5pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">(b)&#160;&#160;&#160;&#160;On April 26, 2023, Melissa Claassen notified WD-40 Company (the &#8220;Company&#8221;) of her decision to resign from the Company&#8217;s Board of Directors (the &#8220;Board&#8221;), effective June 12, 2023.  Ms. Claassen&#8217;s decision to resign was not due to any disagreement with the Company on any matter relating to its operations, policies or practices.  Ms. Claassen, who has served as a member of the Board since 2015, also served as a member of the Compensation Committee and the Finance Committee.</span></div><div style="padding-left:72pt"><span><br/></span></div><div style="padding-left:58.5pt"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Effective upon Ms. Claassen's resignation as a director, the size of the Company's Board will be reduced from 12 to 11 directors.</span></div><div style="height:45pt;position:relative;width:100%"><div style="bottom:0;position:absolute;width:100%"><div><span><br/></span></div></div></div><div id="ic1e65371b5474cd39d2ad5c68357eb09_10"></div><hr style="page-break-after:always"/><div style="min-height:45pt;width:100%"><div><span><br/></span></div></div><div style="margin-top:12pt;text-align:center"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:11pt;font-weight:700;line-height:120%">SIGNATURE</span></div><div style="margin-top:12pt;text-align:justify"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</span></div><div style="margin-top:12pt"><table style="border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:100.000%"><tr><td style="width:1.0%"></td><td style="width:48.900%"></td><td style="width:0.1%"></td><td style="width:1.0%"></td><td style="width:48.900%"></td><td style="width:0.1%"></td></tr><tr><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">WD-40 Company</span></td></tr><tr style="height:6pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">(Registrant)</span></td></tr><tr style="height:15pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:2px 1pt;text-align:left;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Date: May 1, 2023</span></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">/s/ PHENIX Q. KIAMILEV</span></td></tr><tr><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="border-top:1.5pt solid #000000;padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Phenix Q. Kiamilev</span></td></tr><tr style="height:3pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Vice President, General Counsel and</span></td></tr><tr style="height:3pt"><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:0 1pt"></td></tr><tr><td colspan="3" style="padding:0 1pt"></td><td colspan="3" style="padding:2px 1pt;text-align:center;vertical-align:top"><span style="color:#000000;font-family:'Times New Roman',sans-serif;font-size:10pt;font-weight:400;line-height:120%">Corporate Secretary</span></td></tr></table></div><div style="height:45pt;position:relative;width:100%"><div style="bottom:0;position:absolute;width:100%"><div><span><br/></span></div></div></div></body></html>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-101.SCH
+<SEQUENCE>2
+<FILENAME>wdfc-20230426.xsd
+<DESCRIPTION>XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT
+<TEXT>
+<XBRL>
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with Wdesk from Workiva-->
+<!--Copyright 2023 Workiva-->
+<!--r:65eed255-a4bc-4a0a-8dfd-2ea63e525492,g:fbfd6442-aecf-4c93-b997-4b1486a79383-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:wdfc="http://www.sec.gov/20230426" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://www.sec.gov/20230426">
+  <xs:import namespace="http://www.w3.org/1999/xlink" schemaLocation="http://www.xbrl.org/2003/xlink-2003-12-31.xsd"/>
+  <xs:import namespace="http://www.xbrl.org/2003/instance" schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd"/>
+  <xs:import namespace="http://www.xbrl.org/2003/linkbase" schemaLocation="http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd"/>
+  <xs:import namespace="http://xbrl.sec.gov/dei/2022" schemaLocation="https://xbrl.sec.gov/dei/2022/dei-2022.xsd"/>
+  <xs:annotation>
+    <xs:appinfo>
+      <link:linkbaseRef xmlns:xlink="http://www.w3.org/1999/xlink" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="wdfc-20230426_lab.xml" xlink:role="http://www.xbrl.org/2003/role/labelLinkbaseRef" xlink:type="simple"/>
+      <link:linkbaseRef xmlns:xlink="http://www.w3.org/1999/xlink" xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="wdfc-20230426_pre.xml" xlink:role="http://www.xbrl.org/2003/role/presentationLinkbaseRef" xlink:type="simple"/>
+      <link:roleType id="DocumentAndEntityInformation" roleURI="http://www.sec.gov/role/DocumentAndEntityInformation">
+        <link:definition>0000001 - Document - Document And Entity Information</link:definition>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-101.LAB
+<SEQUENCE>3
+<FILENAME>wdfc-20230426_lab.xml
+<DESCRIPTION>XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT
+<TEXT>
+<XBRL>
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with Wdesk from Workiva-->
+<!--Copyright 2023 Workiva-->
+<!--r:65eed255-a4bc-4a0a-8dfd-2ea63e525492,g:fbfd6442-aecf-4c93-b997-4b1486a79383-->
+<link:linkbase xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedPeriodStartLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedPeriodStartLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/netLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/net-2009-12-16.xsd#netLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedNetLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedNetLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedTerseLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedTerseLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedPeriodEndLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedPeriodEndLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedTotalLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedTotalLabel"/>
+  <link:labelLink xlink:role="http://www.xbrl.org/2003/role/link" xlink:type="extended">
+    <link:label id="lab_dei_EntityCentralIndexKey_1ae22624-7cea-4c72-a3fa-c7ddb6a9d0ea_terseLabel_en-US" xlink:label="lab_dei_EntityCentralIndexKey" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Central Index Key</link:label>
+    <link:label id="lab_dei_EntityCentralIndexKey_label_en-US" xlink:label="lab_dei_EntityCentralIndexKey" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Central Index Key</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityCentralIndexKey" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityCentralIndexKey"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityCentralIndexKey" xlink:to="lab_dei_EntityCentralIndexKey" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityTaxIdentificationNumber_5e4d23c5-4a84-4b66-b8cf-9171bc4ceaf6_terseLabel_en-US" xlink:label="lab_dei_EntityTaxIdentificationNumber" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Tax Identification Number</link:label>
+    <link:label id="lab_dei_EntityTaxIdentificationNumber_label_en-US" xlink:label="lab_dei_EntityTaxIdentificationNumber" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Tax Identification Number</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityTaxIdentificationNumber" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityTaxIdentificationNumber"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityTaxIdentificationNumber" xlink:to="lab_dei_EntityTaxIdentificationNumber" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityAddressAddressLine1_0465c909-32c5-4863-a464-6a458fbc3855_terseLabel_en-US" xlink:label="lab_dei_EntityAddressAddressLine1" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, Address Line One</link:label>
+    <link:label id="lab_dei_EntityAddressAddressLine1_label_en-US" xlink:label="lab_dei_EntityAddressAddressLine1" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, Address Line One</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressAddressLine1" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressAddressLine1"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityAddressAddressLine1" xlink:to="lab_dei_EntityAddressAddressLine1" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_TradingSymbol_08dea8d6-2c13-478c-9d1d-8843539df920_terseLabel_en-US" xlink:label="lab_dei_TradingSymbol" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Trading Symbol</link:label>
+    <link:label id="lab_dei_TradingSymbol_label_en-US" xlink:label="lab_dei_TradingSymbol" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Trading Symbol</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_TradingSymbol" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_TradingSymbol"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_TradingSymbol" xlink:to="lab_dei_TradingSymbol" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityFileNumber_465a058f-8695-459c-9ed9-8d4e98c4a106_terseLabel_en-US" xlink:label="lab_dei_EntityFileNumber" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity File Number</link:label>
+    <link:label id="lab_dei_EntityFileNumber_label_en-US" xlink:label="lab_dei_EntityFileNumber" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity File Number</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityFileNumber" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityFileNumber"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityFileNumber" xlink:to="lab_dei_EntityFileNumber" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_PreCommencementIssuerTenderOffer_585b9c66-fa05-447d-bb5c-26ada760de34_terseLabel_en-US" xlink:label="lab_dei_PreCommencementIssuerTenderOffer" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Pre-commencement Issuer Tender Offer</link:label>
+    <link:label id="lab_dei_PreCommencementIssuerTenderOffer_label_en-US" xlink:label="lab_dei_PreCommencementIssuerTenderOffer" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Pre-commencement Issuer Tender Offer</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_PreCommencementIssuerTenderOffer" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_PreCommencementIssuerTenderOffer"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_PreCommencementIssuerTenderOffer" xlink:to="lab_dei_PreCommencementIssuerTenderOffer" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_SolicitingMaterial_5db3f12b-9a6a-48b7-8600-17b992863019_terseLabel_en-US" xlink:label="lab_dei_SolicitingMaterial" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Soliciting Material</link:label>
+    <link:label id="lab_dei_SolicitingMaterial_label_en-US" xlink:label="lab_dei_SolicitingMaterial" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Soliciting Material</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_SolicitingMaterial" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_SolicitingMaterial"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_SolicitingMaterial" xlink:to="lab_dei_SolicitingMaterial" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityAddressCityOrTown_38199d43-1fc0-423d-8202-1f497181859f_terseLabel_en-US" xlink:label="lab_dei_EntityAddressCityOrTown" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, City or Town</link:label>
+    <link:label id="lab_dei_EntityAddressCityOrTown_label_en-US" xlink:label="lab_dei_EntityAddressCityOrTown" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, City or Town</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressCityOrTown" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressCityOrTown"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityAddressCityOrTown" xlink:to="lab_dei_EntityAddressCityOrTown" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityIncorporationStateCountryCode_fb904580-ad21-485e-b41b-de971f39cf03_terseLabel_en-US" xlink:label="lab_dei_EntityIncorporationStateCountryCode" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Incorporation, State or Country Code</link:label>
+    <link:label id="lab_dei_EntityIncorporationStateCountryCode_label_en-US" xlink:label="lab_dei_EntityIncorporationStateCountryCode" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Incorporation, State or Country Code</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityIncorporationStateCountryCode" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityIncorporationStateCountryCode"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityIncorporationStateCountryCode" xlink:to="lab_dei_EntityIncorporationStateCountryCode" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_LocalPhoneNumber_2691dea1-a591-4a49-9645-3e4d7d38c55e_terseLabel_en-US" xlink:label="lab_dei_LocalPhoneNumber" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Local Phone Number</link:label>
+    <link:label id="lab_dei_LocalPhoneNumber_label_en-US" xlink:label="lab_dei_LocalPhoneNumber" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Local Phone Number</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_LocalPhoneNumber" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_LocalPhoneNumber"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_LocalPhoneNumber" xlink:to="lab_dei_LocalPhoneNumber" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityAddressPostalZipCode_3b0fcec4-6128-41bc-90b8-5b57a83a0576_terseLabel_en-US" xlink:label="lab_dei_EntityAddressPostalZipCode" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, Postal Zip Code</link:label>
+    <link:label id="lab_dei_EntityAddressPostalZipCode_label_en-US" xlink:label="lab_dei_EntityAddressPostalZipCode" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, Postal Zip Code</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressPostalZipCode" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressPostalZipCode"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityAddressPostalZipCode" xlink:to="lab_dei_EntityAddressPostalZipCode" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_WrittenCommunications_5f579051-6485-4d96-95b5-7651842607d2_terseLabel_en-US" xlink:label="lab_dei_WrittenCommunications" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Written Communications</link:label>
+    <link:label id="lab_dei_WrittenCommunications_label_en-US" xlink:label="lab_dei_WrittenCommunications" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Written Communications</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_WrittenCommunications" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_WrittenCommunications"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_WrittenCommunications" xlink:to="lab_dei_WrittenCommunications" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_CityAreaCode_c8bf6a04-6f84-402d-ae9a-f94106dc7c51_terseLabel_en-US" xlink:label="lab_dei_CityAreaCode" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">City Area Code</link:label>
+    <link:label id="lab_dei_CityAreaCode_label_en-US" xlink:label="lab_dei_CityAreaCode" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">City Area Code</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_CityAreaCode" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_CityAreaCode"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_CityAreaCode" xlink:to="lab_dei_CityAreaCode" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_CoverAbstract_label_en-US" xlink:label="lab_dei_CoverAbstract" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Cover [Abstract]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_CoverAbstract" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_CoverAbstract"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_CoverAbstract" xlink:to="lab_dei_CoverAbstract" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_Security12bTitle_cbf51e11-2951-49e3-a1af-fbddee1bf5c0_terseLabel_en-US" xlink:label="lab_dei_Security12bTitle" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Title of 12(b) Security</link:label>
+    <link:label id="lab_dei_Security12bTitle_label_en-US" xlink:label="lab_dei_Security12bTitle" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Title of 12(b) Security</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_Security12bTitle" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_Security12bTitle"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_Security12bTitle" xlink:to="lab_dei_Security12bTitle" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_DocumentType_af148005-e8bb-4ad7-a3cc-caf7c14a3c4f_terseLabel_en-US" xlink:label="lab_dei_DocumentType" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Document Type</link:label>
+    <link:label id="lab_dei_DocumentType_label_en-US" xlink:label="lab_dei_DocumentType" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Document Type</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_DocumentType" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_DocumentType"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_DocumentType" xlink:to="lab_dei_DocumentType" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_AmendmentFlag_9e254a50-1a35-4c80-ad7d-a242791bb661_terseLabel_en-US" xlink:label="lab_dei_AmendmentFlag" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Amendment Flag</link:label>
+    <link:label id="lab_dei_AmendmentFlag_label_en-US" xlink:label="lab_dei_AmendmentFlag" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Amendment Flag</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_AmendmentFlag" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_AmendmentFlag"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_AmendmentFlag" xlink:to="lab_dei_AmendmentFlag" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_SecurityExchangeName_f4e5a30b-0097-454a-9b70-66472425fa93_terseLabel_en-US" xlink:label="lab_dei_SecurityExchangeName" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Security Exchange Name</link:label>
+    <link:label id="lab_dei_SecurityExchangeName_label_en-US" xlink:label="lab_dei_SecurityExchangeName" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Security Exchange Name</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_SecurityExchangeName" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_SecurityExchangeName"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_SecurityExchangeName" xlink:to="lab_dei_SecurityExchangeName" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityRegistrantName_fe538b70-9316-40aa-b552-377c682db87c_terseLabel_en-US" xlink:label="lab_dei_EntityRegistrantName" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Registrant Name</link:label>
+    <link:label id="lab_dei_EntityRegistrantName_label_en-US" xlink:label="lab_dei_EntityRegistrantName" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Registrant Name</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityRegistrantName" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityRegistrantName"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityRegistrantName" xlink:to="lab_dei_EntityRegistrantName" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityEmergingGrowthCompany_e346b3f1-4c47-4a68-b6f5-6d7d9955c19d_terseLabel_en-US" xlink:label="lab_dei_EntityEmergingGrowthCompany" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Emerging Growth Company</link:label>
+    <link:label id="lab_dei_EntityEmergingGrowthCompany_label_en-US" xlink:label="lab_dei_EntityEmergingGrowthCompany" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Emerging Growth Company</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityEmergingGrowthCompany" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityEmergingGrowthCompany"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityEmergingGrowthCompany" xlink:to="lab_dei_EntityEmergingGrowthCompany" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_EntityAddressStateOrProvince_6e196144-099d-48fe-95d3-2e996b32f481_terseLabel_en-US" xlink:label="lab_dei_EntityAddressStateOrProvince" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, State or Province</link:label>
+    <link:label id="lab_dei_EntityAddressStateOrProvince_label_en-US" xlink:label="lab_dei_EntityAddressStateOrProvince" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Entity Address, State or Province</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressStateOrProvince" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressStateOrProvince"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_EntityAddressStateOrProvince" xlink:to="lab_dei_EntityAddressStateOrProvince" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_DocumentPeriodEndDate_eedfb5a0-4092-4b7e-9c14-b294f54fbba8_terseLabel_en-US" xlink:label="lab_dei_DocumentPeriodEndDate" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Document Period End Date</link:label>
+    <link:label id="lab_dei_DocumentPeriodEndDate_label_en-US" xlink:label="lab_dei_DocumentPeriodEndDate" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Document Period End Date</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_DocumentPeriodEndDate" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_DocumentPeriodEndDate"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_DocumentPeriodEndDate" xlink:to="lab_dei_DocumentPeriodEndDate" xlink:type="arc" order="1"/>
+    <link:label id="lab_dei_PreCommencementTenderOffer_4d678c2a-d55e-4a4e-b786-1d218b0881f5_terseLabel_en-US" xlink:label="lab_dei_PreCommencementTenderOffer" xlink:role="http://www.xbrl.org/2003/role/terseLabel" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Pre-commencement Tender Offer</link:label>
+    <link:label id="lab_dei_PreCommencementTenderOffer_label_en-US" xlink:label="lab_dei_PreCommencementTenderOffer" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Pre-commencement Tender Offer</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_PreCommencementTenderOffer" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_PreCommencementTenderOffer"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_dei_PreCommencementTenderOffer" xlink:to="lab_dei_PreCommencementTenderOffer" xlink:type="arc" order="1"/>
+  </link:labelLink>
+</link:linkbase>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-101.PRE
+<SEQUENCE>4
+<FILENAME>wdfc-20230426_pre.xml
+<DESCRIPTION>XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT
+<TEXT>
+<XBRL>
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with Wdesk from Workiva-->
+<!--Copyright 2023 Workiva-->
+<!--r:65eed255-a4bc-4a0a-8dfd-2ea63e525492,g:fbfd6442-aecf-4c93-b997-4b1486a79383-->
+<link:linkbase xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:roleRef roleURI="http://www.sec.gov/role/DocumentAndEntityInformation" xlink:type="simple" xlink:href="wdfc-20230426.xsd#DocumentAndEntityInformation"/>
+  <link:presentationLink xlink:role="http://www.sec.gov/role/DocumentAndEntityInformation" xlink:type="extended">
+    <link:loc xlink:type="locator" xlink:label="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_CoverAbstract"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_DocumentType_69e49245-16f6-47a1-8678-348421f0b606" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_DocumentType"/>
+    <link:presentationArc order="1" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_DocumentType_69e49245-16f6-47a1-8678-348421f0b606" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_DocumentPeriodEndDate_82380a9d-7a3e-475d-af22-3ea56be85567" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_DocumentPeriodEndDate"/>
+    <link:presentationArc order="2" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_DocumentPeriodEndDate_82380a9d-7a3e-475d-af22-3ea56be85567" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityRegistrantName_dcfb1a21-c4a8-4202-9166-ab6ac20ac2a5" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityRegistrantName"/>
+    <link:presentationArc order="3" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityRegistrantName_dcfb1a21-c4a8-4202-9166-ab6ac20ac2a5" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityIncorporationStateCountryCode_b34d55f5-4c5f-4074-82da-14eb73a23d50" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityIncorporationStateCountryCode"/>
+    <link:presentationArc order="4" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityIncorporationStateCountryCode_b34d55f5-4c5f-4074-82da-14eb73a23d50" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityFileNumber_95080e08-ff63-453b-b935-b17347040b85" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityFileNumber"/>
+    <link:presentationArc order="5" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityFileNumber_95080e08-ff63-453b-b935-b17347040b85" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityTaxIdentificationNumber_5f725d65-8578-427d-a5f8-f57d395203f5" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityTaxIdentificationNumber"/>
+    <link:presentationArc order="6" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityTaxIdentificationNumber_5f725d65-8578-427d-a5f8-f57d395203f5" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressAddressLine1_30d96019-a69e-4fe8-b96c-db79e7082d97" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressAddressLine1"/>
+    <link:presentationArc order="7" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityAddressAddressLine1_30d96019-a69e-4fe8-b96c-db79e7082d97" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressCityOrTown_45950ff0-9467-4cec-9ac9-cacfc1252dcd" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressCityOrTown"/>
+    <link:presentationArc order="8" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityAddressCityOrTown_45950ff0-9467-4cec-9ac9-cacfc1252dcd" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressStateOrProvince_1a380c27-8661-4b9c-b76a-d1ae88879caa" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressStateOrProvince"/>
+    <link:presentationArc order="9" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityAddressStateOrProvince_1a380c27-8661-4b9c-b76a-d1ae88879caa" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityAddressPostalZipCode_4990933f-4263-40b5-85a1-b5c7bbb72199" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityAddressPostalZipCode"/>
+    <link:presentationArc order="10" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityAddressPostalZipCode_4990933f-4263-40b5-85a1-b5c7bbb72199" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_CityAreaCode_4227ae4e-b4d4-4a02-89d0-2a3f9a9ccbe4" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_CityAreaCode"/>
+    <link:presentationArc order="11" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_CityAreaCode_4227ae4e-b4d4-4a02-89d0-2a3f9a9ccbe4" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_LocalPhoneNumber_5465bd23-2544-470f-94df-336f3ca05ba7" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_LocalPhoneNumber"/>
+    <link:presentationArc order="12" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_LocalPhoneNumber_5465bd23-2544-470f-94df-336f3ca05ba7" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_WrittenCommunications_224f5338-ec5f-499c-8127-0af053a2ac06" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_WrittenCommunications"/>
+    <link:presentationArc order="13" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_WrittenCommunications_224f5338-ec5f-499c-8127-0af053a2ac06" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_SolicitingMaterial_b0232f65-a6a8-4f89-950a-b611b0291a5a" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_SolicitingMaterial"/>
+    <link:presentationArc order="14" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_SolicitingMaterial_b0232f65-a6a8-4f89-950a-b611b0291a5a" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_PreCommencementTenderOffer_f3f9be18-da98-42a9-a3bb-4a98ec326a93" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_PreCommencementTenderOffer"/>
+    <link:presentationArc order="15" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_PreCommencementTenderOffer_f3f9be18-da98-42a9-a3bb-4a98ec326a93" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_PreCommencementIssuerTenderOffer_99593962-49b8-4b94-b1d5-87e9573e5fe4" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_PreCommencementIssuerTenderOffer"/>
+    <link:presentationArc order="16" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_PreCommencementIssuerTenderOffer_99593962-49b8-4b94-b1d5-87e9573e5fe4" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_Security12bTitle_59aba20c-f37a-4105-a687-bfd1194426d5" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_Security12bTitle"/>
+    <link:presentationArc order="17" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_Security12bTitle_59aba20c-f37a-4105-a687-bfd1194426d5" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_TradingSymbol_b6f5ff5c-f8a5-43d0-800e-22b5f70504ca" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_TradingSymbol"/>
+    <link:presentationArc order="18" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_TradingSymbol_b6f5ff5c-f8a5-43d0-800e-22b5f70504ca" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_SecurityExchangeName_7a435308-5a9e-4ae4-a366-fe196a62aff0" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_SecurityExchangeName"/>
+    <link:presentationArc order="19" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_SecurityExchangeName_7a435308-5a9e-4ae4-a366-fe196a62aff0" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityEmergingGrowthCompany_2e66f86a-06c4-4295-a46f-80d7d9c77de9" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityEmergingGrowthCompany"/>
+    <link:presentationArc order="20" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityEmergingGrowthCompany_2e66f86a-06c4-4295-a46f-80d7d9c77de9" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_AmendmentFlag_f55a8cc3-ae35-4c62-a1e1-52a91c44fa04" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_AmendmentFlag"/>
+    <link:presentationArc order="21" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_AmendmentFlag_f55a8cc3-ae35-4c62-a1e1-52a91c44fa04" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+    <link:loc xlink:type="locator" xlink:label="loc_dei_EntityCentralIndexKey_f91791e3-75a2-40b1-b758-b21b9ba19b16" xlink:href="https://xbrl.sec.gov/dei/2022/dei-2022.xsd#dei_EntityCentralIndexKey"/>
+    <link:presentationArc order="22" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_dei_CoverAbstract_459704c0-97e6-4aaa-b500-d394b4cfb27d" xlink:to="loc_dei_EntityCentralIndexKey_f91791e3-75a2-40b1-b758-b21b9ba19b16" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/terseLabel"/>
+  </link:presentationLink>
+</link:linkbase>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>5
+<FILENAME>R1.htm
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+<html>
+<head>
+<title></title>
+<link rel="stylesheet" type="text/css" href="include/report.css">
+<script type="text/javascript" src="Show.js">/* Do Not Remove This Comment */</script><script type="text/javascript">
+							function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}</script>
+</head>
+<body>
+<span style="display: none;">v3.23.1</span><table class="report" border="0" cellspacing="2" id="idm139715029044224">
+<tr>
+<th class="tl" colspan="1" rowspan="1"><div style="width: 200px;"><strong>Document And Entity Information<br></strong></div></th>
+<th class="th"><div>Apr. 26, 2023</div></th>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_CoverAbstract', window );"><strong>Cover [Abstract]</strong></a></td>
+<td class="text">&#160;<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_DocumentType', window );">Document Type</a></td>
+<td class="text">8-K<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_DocumentPeriodEndDate', window );">Document Period End Date</a></td>
+<td class="text">Apr. 26,  2023<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityRegistrantName', window );">Entity Registrant Name</a></td>
+<td class="text">WD-40 COMPANY<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityIncorporationStateCountryCode', window );">Entity Incorporation, State or Country Code</a></td>
+<td class="text">DE<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityFileNumber', window );">Entity File Number</a></td>
+<td class="text">000-06936<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityTaxIdentificationNumber', window );">Entity Tax Identification Number</a></td>
+<td class="text">95-1797918<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressAddressLine1', window );">Entity Address, Address Line One</a></td>
+<td class="text">9715 Businesspark Avenue<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressCityOrTown', window );">Entity Address, City or Town</a></td>
+<td class="text">San Diego<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressStateOrProvince', window );">Entity Address, State or Province</a></td>
+<td class="text">CA<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressPostalZipCode', window );">Entity Address, Postal Zip Code</a></td>
+<td class="text">92131<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_CityAreaCode', window );">City Area Code</a></td>
+<td class="text">(619)<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_LocalPhoneNumber', window );">Local Phone Number</a></td>
+<td class="text">275-1400<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_WrittenCommunications', window );">Written Communications</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_SolicitingMaterial', window );">Soliciting Material</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_PreCommencementTenderOffer', window );">Pre-commencement Tender Offer</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_PreCommencementIssuerTenderOffer', window );">Pre-commencement Issuer Tender Offer</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_Security12bTitle', window );">Title of 12(b) Security</a></td>
+<td class="text">Common stock, par value $0.001 per share<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_TradingSymbol', window );">Trading Symbol</a></td>
+<td class="text">WDFC<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_SecurityExchangeName', window );">Security Exchange Name</a></td>
+<td class="text">NASDAQ<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityEmergingGrowthCompany', window );">Entity Emerging Growth Company</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_AmendmentFlag', window );">Amendment Flag</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityCentralIndexKey', window );">Entity Central Index Key</a></td>
+<td class="text">0000105132<span></span>
+</td>
+</tr>
+</table>
+<div style="display: none;">
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_AmendmentFlag">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_AmendmentFlag</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_CityAreaCode">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Area code of city</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_CityAreaCode</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_CoverAbstract">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Cover page.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_CoverAbstract</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:stringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_DocumentPeriodEndDate">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_DocumentPeriodEndDate</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:dateItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_DocumentType">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_DocumentType</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:submissionTypeItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressAddressLine1">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Address Line 1 such as Attn, Building Name, Street Name</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressAddressLine1</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressCityOrTown">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Name of the City or Town</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressCityOrTown</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressPostalZipCode">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Code for the postal or zip code</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressPostalZipCode</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressStateOrProvince">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Name of the state or province.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressStateOrProvince</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:stateOrProvinceItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityCentralIndexKey">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityCentralIndexKey</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:centralIndexKeyItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityEmergingGrowthCompany">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Indicate if registrant meets the emerging growth company criteria.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityEmergingGrowthCompany</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityFileNumber">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityFileNumber</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:fileNumberItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityIncorporationStateCountryCode">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Two-character EDGAR code representing the state or country of incorporation.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityIncorporationStateCountryCode</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:edgarStateCountryItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityRegistrantName">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityRegistrantName</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityTaxIdentificationNumber">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityTaxIdentificationNumber</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:employerIdItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_LocalPhoneNumber">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Local phone number for entity.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_LocalPhoneNumber</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_PreCommencementIssuerTenderOffer">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 13e<br> -Subsection 4c<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_PreCommencementIssuerTenderOffer</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_PreCommencementTenderOffer">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 14d<br> -Subsection 2b<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_PreCommencementTenderOffer</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_Security12bTitle">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Title of a 12(b) registered security.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_Security12bTitle</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:securityTitleItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_SecurityExchangeName">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Name of the Exchange on which a security is registered.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection d1-1<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_SecurityExchangeName</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:edgarExchangeCodeItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_SolicitingMaterial">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Section 14a<br> -Number 240<br> -Subsection 12<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_SolicitingMaterial</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_TradingSymbol">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Trading symbol of an instrument as listed on an exchange.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_TradingSymbol</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:tradingSymbolItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_WrittenCommunications">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Securities Act<br> -Number 230<br> -Section 425<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_WrittenCommunications</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+</div>
+</body>
+</html>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>6
+<FILENAME>wdfc-20230426_htm.xml
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl
+  xml:lang="en-US"
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:dei="http://xbrl.sec.gov/dei/2022"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="wdfc-20230426.xsd" xlink:type="simple"/>
+    <context id="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426">
+        <entity>
+            <identifier scheme="http://www.sec.gov/CIK">0000105132</identifier>
+        </entity>
+        <period>
+            <startDate>2023-04-26</startDate>
+            <endDate>2023-04-26</endDate>
+        </period>
+    </context>
+    <dei:AmendmentFlag
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV82Ni9mcmFnOmQ1YWNmNDViNjAwZTQ1Yjc4MGY0MGY3OTA4ZDM4Y2E4L3RhYmxlOjZhMTYwMmY0YTNiNzQxNjdiMWU0YWJiZDUxYTE5MzgzL3RhYmxlcmFuZ2U6NmExNjAyZjRhM2I3NDE2N2IxZTRhYmJkNTFhMTkzODNfMC0xLTEtMS0xNTY3_3eba10e9-3765-4e18-ae7c-187021e0299c">false</dei:AmendmentFlag>
+    <dei:EntityCentralIndexKey
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV82Ni9mcmFnOmQ1YWNmNDViNjAwZTQ1Yjc4MGY0MGY3OTA4ZDM4Y2E4L3RhYmxlOjZhMTYwMmY0YTNiNzQxNjdiMWU0YWJiZDUxYTE5MzgzL3RhYmxlcmFuZ2U6NmExNjAyZjRhM2I3NDE2N2IxZTRhYmJkNTFhMTkzODNfMS0xLTEtMS0xNTcw_4fd1c27b-27d9-4ee1-95a0-f20bdf93b76b">0000105132</dei:EntityCentralIndexKey>
+    <dei:DocumentType
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTQ4_b5a0f6e1-069b-4176-86e8-63dc4c03003c">8-K</dei:DocumentType>
+    <dei:DocumentPeriodEndDate
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTUx_81d79c70-0300-4445-bc03-877b2e259a7c">2023-04-26</dei:DocumentPeriodEndDate>
+    <dei:EntityRegistrantName
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTY3_53b06471-ebc2-4bba-94ee-f8abfb6f6651">WD-40 COMPANY</dei:EntityRegistrantName>
+    <dei:EntityIncorporationStateCountryCode
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6MDRiMWU2MzdiZWZkNGUzYWE1ZjU0MjU3Y2M4NTY0NWMvdGFibGVyYW5nZTowNGIxZTYzN2JlZmQ0ZTNhYTVmNTQyNTdjYzg1NjQ1Y18wLTAtMS0xLTE1NDQ_76f82949-d578-476d-84eb-e6f1e669a288">DE</dei:EntityIncorporationStateCountryCode>
+    <dei:EntityFileNumber
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6MDRiMWU2MzdiZWZkNGUzYWE1ZjU0MjU3Y2M4NTY0NWMvdGFibGVyYW5nZTowNGIxZTYzN2JlZmQ0ZTNhYTVmNTQyNTdjYzg1NjQ1Y18wLTItMS0xLTE1NDY_8127faba-a8eb-40cd-a65e-b2e79969f752">000-06936</dei:EntityFileNumber>
+    <dei:EntityTaxIdentificationNumber
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6MDRiMWU2MzdiZWZkNGUzYWE1ZjU0MjU3Y2M4NTY0NWMvdGFibGVyYW5nZTowNGIxZTYzN2JlZmQ0ZTNhYTVmNTQyNTdjYzg1NjQ1Y18wLTQtMS0xLTE1NDc_60c3be82-90e7-4489-a98b-66e8acf22a26">95-1797918</dei:EntityTaxIdentificationNumber>
+    <dei:EntityAddressAddressLine1
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTY5_20d84a0f-793c-43c0-9ccd-e45fca7b5562">9715 Businesspark Avenue</dei:EntityAddressAddressLine1>
+    <dei:EntityAddressCityOrTown
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTcw_b7d55ed8-b79c-4477-a92f-cbc808e9ce0f">San Diego</dei:EntityAddressCityOrTown>
+    <dei:EntityAddressStateOrProvince
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTcx_2c0c3fb9-848c-4158-b410-70d0f57cf2a3">CA</dei:EntityAddressStateOrProvince>
+    <dei:EntityAddressPostalZipCode
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTcz_f0f2f2aa-c94d-49c3-a899-d57b03b25b3c">92131</dei:EntityAddressPostalZipCode>
+    <dei:CityAreaCode
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTgw_d2357bb1-7e00-4982-a706-21a0201cacb3">(619)</dei:CityAreaCode>
+    <dei:LocalPhoneNumber
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTg2_620b1dbf-b36a-4860-8bb4-99a241ad985e">275-1400</dei:LocalPhoneNumber>
+    <dei:WrittenCommunications
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF8wLTAtMS0xLTE0NzI_805b9486-cc82-4f5a-9db2-43461c9bd003">false</dei:WrittenCommunications>
+    <dei:SolicitingMaterial
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF8yLTAtMS0xLTE0NzU_a8d02ba2-c7d6-44fd-a72a-d66b555e4c70">false</dei:SolicitingMaterial>
+    <dei:PreCommencementTenderOffer
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF80LTAtMS0xLTE0Nzc_d0397061-4e01-4745-b59a-4087c9de34a6">false</dei:PreCommencementTenderOffer>
+    <dei:PreCommencementIssuerTenderOffer
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6ZGRkNmI4YTNiYTgyNDRjNjllYzU1YzBiZjkzZmRlZTQvdGFibGVyYW5nZTpkZGQ2YjhhM2JhODI0NGM2OWVjNTVjMGJmOTNmZGVlNF82LTAtMS0xLTE0Nzk_3fc9dea5-154f-4b12-bc8e-6d7832221b68">false</dei:PreCommencementIssuerTenderOffer>
+    <dei:Security12bTitle
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6OTE4NmIyZGMxMWFhNDcxZDhiMmRkMTNkY2YwODJkYTAvdGFibGVyYW5nZTo5MTg2YjJkYzExYWE0NzFkOGIyZGQxM2RjZjA4MmRhMF8xLTAtMS0xLTE0ODE_3d4fe518-7760-4ccc-aceb-68fc44d29b43">Common stock, par value $0.001 per share</dei:Security12bTitle>
+    <dei:TradingSymbol
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6OTE4NmIyZGMxMWFhNDcxZDhiMmRkMTNkY2YwODJkYTAvdGFibGVyYW5nZTo5MTg2YjJkYzExYWE0NzFkOGIyZGQxM2RjZjA4MmRhMF8xLTItMS0xLTE0ODE_2c082977-f6a1-4a0f-ae7a-8ca569bde014">WDFC</dei:TradingSymbol>
+    <dei:SecurityExchangeName
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGFibGU6OTE4NmIyZGMxMWFhNDcxZDhiMmRkMTNkY2YwODJkYTAvdGFibGVyYW5nZTo5MTg2YjJkYzExYWE0NzFkOGIyZGQxM2RjZjA4MmRhMF8xLTQtMS0xLTE0ODE_8ac81f47-2ecf-4840-93b8-961a1fc4d7c5">NASDAQ</dei:SecurityExchangeName>
+    <dei:EntityEmergingGrowthCompany
+      contextRef="ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426"
+      id="id3VybDovL2RvY3MudjEvZG9jOmMxZTY1MzcxYjU0NzRjZDM5ZDJhZDVjNjgzNTdlYjA5L3NlYzpjMWU2NTM3MWI1NDc0Y2QzOWQyYWQ1YzY4MzU3ZWIwOV8xL2ZyYWc6MDk2Y2U2YTY3MTY3NGRjMDllYWFmODVjZmYxOTZhZWYvdGV4dHJlZ2lvbjowOTZjZTZhNjcxNjc0ZGMwOWVhYWY4NWNmZjE5NmFlZl80Mzk4MDQ2NTEyNTY4_2459a379-0759-4e34-821e-6b5b5c45c126">false</dei:EntityEmergingGrowthCompany>
+</xbrl>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EXCEL
+<SEQUENCE>7
+<FILENAME>Financial_Report.xlsx
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+begin 644 Financial_Report.xlsx
+M4$L#!!0    ( )B"H58'04UB@0   +$    0    9&]C4')O<',O87!P+GAM
+M;$V./0L",1!$_\IQO;=!P4)B0-!2L+(/>QLOD&1#LD)^OCG!CVX>;QA&WPIG
+M*N*I#BV&5(_C(I(/ !47BK9.7:=N')=HI6-Y #OGD<Z,STA)8*O4'J@)I9GF
+M3?X.CD:?<@X>K7A.YNJQ<&4GPZ4A!0W_<FW>J=0U[R;UEA_6\#MI7E!+ P04
+M    " "8@J%6L;7(.N\    K @  $0   &1O8U!R;W!S+V-O<F4N>&ULS9)-
+M:L,P$$:O4K2W1[;;+(3C34)7+10::.E.2)-$Q/I!FF+G]I7=Q*&T!RAHHYE/
+M;]Z 6A6$\A%?H@\8R6"Z&VWODE!AS8Y$00 D=40K4YD3+C?W/EI)^1H/$*0Z
+MR0-"S?D*+)+4DB1,P"(L1-:U6@D549*/%[Q6"SY\QGZ&:078HT5'":JR M9-
+M$\-Y[%NX 2888;3INX!Z(<[5/[%S!]@E.2:SI(9A*(=FSN4=*GA_?GJ=URV,
+M2R2=POPJ&4'G@&MVG?S6;+:[1];5O&X*_E#P:E=SD<_]ZF-R_>%W$[9>F[WY
+MQ\97P:Z%7_^B^P)02P,$%     @ F(*A5IE<G",0!@  G"<  !,   !X;"]T
+M:&5M92]T:&5M93$N>&UL[5I;<]HX%'[OK]!X9_9M"\8V@;:T$W-I=MNTF83M
+M3A^%$5B-;'EDD81_OT<V$,N6#>V23;J;/ 0LZ?O.14?GZ#AY\^XN8NB&B)3R
+M>&#9+]O6N[<OWN!7,B0103 9IZ_PP JE3%ZU6FD PSA]R1,2P]R"BPA+>!3+
+MUES@6QHO(];JM-O=5H1I;*$81V1@?5XL:$#05%%:;U\@M.4?,_@5RU2-9:,!
+M$U=!)KF(M/+Y;,7\VMX^9<_I.ATR@6XP&U@@?\YOI^1.6HCA5,+$P&IG/U9K
+MQ]'22(""R7V4!;I)]J/3%0@R#3LZG5C.=GSVQ.V?C,K:=#1M&N#C\7@XMLO2
+MBW <!.!1NY["G?1LOZ1!";2C:=!DV/;:KI&FJHU33]/W?=_KFVB<"HU;3]-K
+M=]W3CHG&K=!X#;[Q3X?#KHG&J]!TZVDF)_VN:Z3I%FA"1N/K>A(5M>5 TR
+M6'!VULS2 Y9>*?IUE!K9';O=05SP6.XYB1'^QL4$UFG2&98T1G*=D 4. #?$
+MT4Q0?*]!MHK@PI+27)#6SRFU4!H(FLB!]4>"(<7<K_WUE[O)I#-ZG7TZSFN4
+M?VFK :?MNYO/D_QSZ.2?IY/734+.<+PL"?'[(UMAAR=N.Q-R.AQG0GS/]O:1
+MI24RS^_Y"NM./&<?5I:P7<_/Y)Z,<B.[W?98??9/1VXCUZG LR+7E$8D19_(
+M+;KD$3BU20TR$S\(G8:8:E < J0),9:AAOBTQJP1X!-]M[X(R-^-B/>K;YH]
+M5Z%82=J$^!!&&N*<<^9ST6S[!Z5&T?95O-RCEU@5 9<8WS2J-2S%UGB5P/&M
+MG#P=$Q+-E L&08:7)"82J3E^34@3_BNEVOZ<TT#PE"\D^DJ1CVFS(Z=T)LWH
+M,QK!1J\;=8=HTCQZ_@7YG#4*')$;'0)G&[-&(81IN_ >KR2.FJW"$2M"/F(9
+M-AIRM1:!MG&IA&!:$L;1>$[2M!'\6:PUDSY@R.S-D77.UI$.$9)>-T(^8LZ+
+MD!&_'H8X2IKMHG%8!/V>7L-)P>B"RV;]N'Z&U3-L+([W1]072N0/)J<_Z3(T
+M!Z.:60F]A%9JGZJ'-#ZH'C(*!?&Y'C[E>G@*-Y;&O%"N@GL!_]':-\*K^(+
+M.7\N?<^E[[GT/:'2MS<C?6?!TXM;WD9N6\3[KC':US0N*&-7<LW(QU2ODRG8
+M.9_ [/UH/I[Q[?K9)(2OFEDM(Q:02X&S022X_(O*\"K$">AD6R4)RU3393>*
+M$IY"&V[I4_5*E=?EK[DHN#Q;Y.FOH70^+,_Y/%_GM,T+,T.W<DOJMI2^M28X
+M2O2QS'!.'LL,.V<\DAVV=Z =-?OV77;D(Z4P4Y=#N!I"O@-MNIW<.CB>F)&Y
+M"M-2D&_#^>G%>!KB.=D$N7V85VWGV-'1^^?!4;"C[SR6'<>(\J(A[J&&F,_#
+M0X=Y>U^89Y7&4#04;6RL)"Q&MV"XU_$L%.!D8"V@!X.O40+R4E5@,5O& RN0
+MHGQ,C$7H<.>77%_CT9+CVZ9EM6ZO*7<9;2)2.<)IF!-GJ\K>9;'!51W/55OR
+ML+YJ/;053L_^6:W(GPP13A8+$DACE!>F2J+S&5.^YRM)Q%4XOT4SMA*7&+SC
+MYL=Q3E.X$G:V#P(RN;LYJ7IE,6>F\M\M# DL6XA9$N)-7>W5YYN<KGHB=OJ7
+M=\%@\OUPR4</Y3OG7_1=0ZY^]MWC^FZ3.TA,G'G%$0%T10(CE1P&%A<RY%#N
+MDI &$P'-E,E$\ *"9*8<@)CZ"[WR#+DI%<ZM/CE_12R#ADY>TB42%(JP# 4A
+M%W+C[^^3:G>,U_HL@6V$5#)DU1?*0XG!/3-R0]A4)?.NVB8+A=OB5,V[&KXF
+M8$O#>FZ=+2?_VU[4/;07/4;SHYG@'K.'<YMZN,)%K/]8UA[Y,M\Y<-LZW@->
+MYA,L0Z1^P7V*BH 1JV*^NJ]/^26<.[1[\8$@F_S6VZ3VW> ,?-2K6J5D*Q$_
+M2P=\'Y(&8XQ;]#1?CQ1BK::QK<;:,0QY@%CS#*%F.-^'19H:,]6+K#F-"F]!
+MU4#E/]O4#6CV#30<D05>,9FV-J/D3@H\W/[O#;#"Q([A[8N_ 5!+ P04
+M" "8@J%6@?\:+5($  "7$   &    'AL+W=O<FMS:&5E=',O<VAE970Q+GAM
+M;)68;V_J-A3&OXK%INE>J2UQ^%<Z0$JAW="];5GI5FW37IC$@-7$SFP'RK??
+M<: )TPTGW#=-'.(G/Y]S_-CN8*OTFUES;LE[$DLS;*RM36^:31.N><+,E4JY
+MA%^62B?,0E.OFB;5G$5YIR1N^I[7;29,R,9HD#^;Z=% 9386DL\T,5F2,+V[
+MY;':#ANT\?'@6:S6UCUHC@8I6_$YM[^G,PVM9J$2B81+(Y0DFB^'C8#>W/IM
+MUR%_XP_!M^;HGKBA+)1Z<XUI-&QXCHC'/+1.@L%EP\<\CIT2</Q[$&T4WW0=
+MC^\_U._SP<-@%LSPL8I?1637P\9U@T1\R;+8/JOMK_PPH([3"U5L\K]DNW^W
+MW6Z0,#-6)8?.0) (N;^R]T,@CCO0$QW\0P<_Y]Y_**><,,M& ZVV1+NW0<W=
+MY$/->P.<D"XK<ZOA5P'][&BBP@R";$D@(W(GK; [,I7[;$/4!DT+'W&O-L.#
+MX.U>T#\A&*3ZBOC="^)[?NO_W9O 5@#Z!:"?Z[5.Z(W5AFOR=[ P5D,*_ZDB
+MVBNTJQ5<7=^8E(5\V(#"-5QO>&/TTP^TZ_V,\+4*OA:F7@;P99?R*CB\^_7E
+M%P2B74"TSX.8<2V42V1$H!PJ>7"E(GUU^>L4:!U4\%!3SWPE7 :!\9$EE6"X
+MSNODLNV1\=/#+'C\$^'J%ES=<[BF,E0Z53JO]@LRMQ UHC09JTQ:O8-K5 F+
+MBT_N$,)>0=@[A_!>Q)P\9LF"ZRH07,/SO$NOVV]U$9[K@N?Z')X7]DZF$12;
+M6(HP#QM"AROV.Y>TU^_UZ36"UR_P^N?@!5$$D]Q<?-R0K_ >>9*56<05^SW:
+M(;>9@<<&#$2_D6##9<816.J5ONM]%^[8M:#P7M2VVG5QN3F39"+X2F%P1XL"
+M_2ZX8EK,M-H(&58&LT9S'&!HY7) 43?_!FVFC&4Q^4ND)^=JC6+?IRV*L95+
+M <7-/,]A )NCTRBXP*<N[7_&4,H%@>(^_E6%$)796DG,/&I$_!Y,T+;G843E
+M.D!K#%P+:[F$T"1))@_682JI<*$EBPTZ!\LE@.(V/5>Q"(45<D4>H,"U8'$E
+M#ZY2RU,:/L7=>J;Y90CAX3##]GL*+B/8_3PMER?RA^O5DI763W&G_H9L:DP&
+M9+6 N&PM8&G^%/?J%V%AF51+0OU/B\]DSL,,ZFU7R80KN?J$-0UVWN';!0';
+M)QL69YS\Z%UY'B4I#->LF<:P_7(5\'';?M$L<N4WWR4+55E\-0*OD_LQ1E):
+MOH_;\T?$R-U[N&9RQ4_NTVJ$'H/Y)/@-8SK:^I_E]7<)URL7I5] P:Z=@Z1,
+M5N:V1K"NWOS2ZGW<J0.8!5$^$^YCMJI$P05J44JK]W&7/D1I## :/'\*,_*=
+M?.'5\<&E8+OH4:]#6WX56?/HF.F.[ _,I<60F"]!S;OJ@6_K_2EXW[ JS4^>
+M"V7A')O?KCD#PW OP.]+I>Q'PQUFB_]%C/X#4$L#!!0    ( )B"H5:?H!OP
+ML0(  .(,   -    >&PO<W1Y;&5S+GAM;-U7;6O;,!#^*T(_8&YB:N*1&+9
+M8;"-0O-A7Y58=@1Z\62Y<_KKI[-L)VEU9=V'L<VAR=T]NKM'=R>9KEMWDOSA
+MR+DCO9*ZW="C<\W[)&D/1ZY8^\XT7'ND,E8QYU5;)VUC.2M;<%(R6=[<9(EB
+M0M-BK3MUIUQ+#J;3;D-O:%*L*Z//EI0&@U_*%">/3&[HEDFQMV)8RY20IV!>
+M@N%@I+'$>2I\0Q=@:9\"O @:L!SC**&-!6,2,H3O_;C\&3!IK5>%E#/!)0V&
+M8MTPY[C5=UX9%@_&%Q 9Y=VI\0QKRTZ+Y2T].PP_/LG>V)+;.<V"3J9B+7D%
+M=*RHC_#K3), Z)Q17B@%JXUF X?)8Q1\V .7\@%:^*VZBMU7)/3B4PEM(+#5
+M2?2$1C&$"0K$OXP68E^$O?VML*01C\9][/QN]*!_[XSC]Y97HA_TOIKS8]$7
+M>'36-/+T08I:*Q[V_LL)BS6;_,C16/'DL\&D'+R!6TH>N77B<&GY85FSX[V;
+MIJFO<,[+?Y#SGZUSS36W3%Z2]J/_-U?Y+8R3\?1<'-&K SI;"5R$&_H5[E=Y
+MYD#VG9!.Z%$[BK+D^L4Y]>$=V_L+_"J^7U_RBG72[69P0\_R%UZ*3N7SJGNH
+MR[CJ+'^&^VB1S;>PSR5TR7M>;D?5UOM!)%[P6<<'')XC=\,31S"?@,41P+ \
+M& /,)WAA>?ZG_:S0_00,X[:*(BO49X7Z!*\8LAT^6)ZX3^Z?^$[S/$VS#*OH
+M=AMEL,7JEF7P%X^&<0,/+ ]D>ENM\6[C$_+Z'& ]?6U"L)WBDXCM%*\U(/&Z
+M@4>>Q[N-Y0$/K O8[$#^>!Z8J;A/FD)7,6[8"<:1/,<0F,7XC&894IT,/O'^
+M8*<D3?,\C@ 69Y"F& *G$4<P!L !0])T> \^>Q\ETWLJ.?]74_P$4$L#!!0
+M   ( )B"H5:7BKL<P    !,"   +    7W)E;',O+G)E;'.=DKENPS ,0'_%
+MT)XP!] AB#-E\18$^0%6H@_8$@6*19V_K]JE<9 +&7D]/!+<'FE [3BDMHNI
+M&/T04FE:U;@!2+8ECVG.D4*NU"P>-8?20$3;8T.P6BP^0"X99K>]9!:G<Z17
+MB%S7G:4]VR]/06^ KSI,<4)I2$LS#O#-TG\R]_,,-47E2B.56QIXT^7^=N!)
+MT:$B6!::1<G3HAVE?QW']I#3Z:]C(K1Z6^CY<6A4"H[<8R6,<6*T_C6"R0_L
+M?@!02P,$%     @ F(*A5CJJHN=  0  / (   \   !X;"]W;W)K8F]O:RYX
+M;6R-45UKPS ,_"O&/V!)RU98:09CW4=A;&4=?7=BI1&UK6"K[=9?/R4AK+"7
+M/<DZB=/=>7&BN"^)]NK+NY *W3"W\RQ+50/>I"MJ(<BDIN@-2QMW66HC&)L:
+M /8NF^;Y+/,&@[Y;C%SKF%TVQ% Q4A"P [8(I_0[[UIUQ(0E.N3O0O=O!UIY
+M#.CQ#+;0N5:IH=,+13Q38.,V523G"CT9!EN(C-4?>-.)_#1EZA$VY8<1(86>
+MY4)88TS<;_3\1C0>09:'[L#TA(XA+@W#<Z1#BV'7T8B+[,)&G\-8AQ#G\3\Q
+M4EUC!4NJ#AX"#SE&<)W D!ILDU;!>"CTN*+N@U6/@24DM0H#E>QV3N7TR@ZN
+M6>1>9!CG*(.XLH/P4:V%&@/8-SF0!)?DJG547>EYIM<WDUM)Z.#<@V#OX96,
+M'<V/'W?W U!+ P04    " "8@J%6)!Z;HJT   #X 0  &@   'AL+U]R96QS
+M+W=O<FMB;V]K+GAM;"YR96QSM9$]#H,P#(6O$N4 -5"I0P5,75@K+A %\R,2
+M$L6N"K<OA0&0.G1ALIXM?^_)3I]H%'=NH+;S)$9K!LIDR^SO *1;M(HNSN,P
+M3VH7K.)9A@:\TKUJ$)(HND'8,V2>[IFBG#S^0W1UW6E\./VR./ /,+Q=Z*E%
+M9"E*%1KD3,)HMC;!4N++3):BJ#(9BBJ6<%H@XLD@;6E6?;!/3K3G>1<W]T6N
+MS>,)KM\,<'AT_@%02P,$%     @ F(*A5F60>9(9 0  SP,  !,   !;0V]N
+M=&5N=%]4>7!E<UTN>&ULK9--3L,P$(6O$F5;)2XL6*"F&V +77 !8T\:J_Z3
+M9UK2VS-.VDJ@$A6%3:QXWKS/GI>LWH\1L.B=]=B4'5%\% )5!TYB'2)XKK0A
+M.4G\FK8B2K636Q#WR^6#4,$3>*HH>Y3KU3.T<F^I>.EY&TWP39G 8ED\C<+,
+M:DH9HS5*$M?%P>L?E.I$J+EST&!G(BY84(JKA%SY'7#J>SM 2D9#L9&)7J5C
+ME>BM0#I:P'K:XLH90]L:!3JHO>.6&F,"J;$#(&?KT70Q32:>,(S/N]G\P68*
+MR,I-"A$YL01_QYTCR=U59"-(9*:O>"&R]>S[04Y;@[Z1S>/]#&DWY(%B6.;/
+M^'O&%_\;SO$1PNZ_/[&\UDX:?^:+X3]>?P%02P$"% ,4    " "8@J%6!T%-
+M8H$   "Q    $               @ $     9&]C4')O<',O87!P+GAM;%!+
+M 0(4 Q0    ( )B"H5:QM<@Z[P   "L"   1              "  :\   !D
+M;V-0<F]P<R]C;W)E+GAM;%!+ 0(4 Q0    ( )B"H5:97)PC$ 8  )PG   3
+M              "  <T!  !X;"]T:&5M92]T:&5M93$N>&UL4$L! A0#%
+M  @ F(*A5H'_&BU2!   EQ   !@              ("!#@@  'AL+W=O<FMS
+M:&5E=',O<VAE970Q+GAM;%!+ 0(4 Q0    ( )B"H5:?H!OPL0(  .(,   -
+M              "  98,  !X;"]S='EL97,N>&UL4$L! A0#%     @ F(*A
+M5I>*NQS     $P(   L              ( !<@\  %]R96QS+RYR96QS4$L!
+M A0#%     @ F(*A5CJJHN=  0  / (   \              ( !6Q   'AL
+M+W=O<FMB;V]K+GAM;%!+ 0(4 Q0    ( )B"H58D'INBK0   /@!   :
+M          "  <@1  !X;"]?<F5L<R]W;W)K8F]O:RYX;6PN<F5L<U!+ 0(4
+M Q0    ( )B"H59ED'F2&0$  ,\#   3              "  :T2  !;0V]N
+E=&5N=%]4>7!E<UTN>&UL4$L%!@     )  D /@(  /<3      $!
+
+end
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>8
+<FILENAME>Show.js
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+// Edgar(tm) Renderer was created by staff of the U.S. Securities and Exchange Commission.  Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection. 17 U.S.C. 105.
+var Show={};Show.LastAR=null,Show.showAR=function(a,r,w){if(Show.LastAR)Show.hideAR();var e=a;while(e&&e.nodeName!='TABLE')e=e.nextSibling;if(!e||e.nodeName!='TABLE'){var ref=((window)?w.document:document).getElementById(r);if(ref){e=ref.cloneNode(!0);
+e.removeAttribute('id');a.parentNode.appendChild(e)}}
+if(e)e.style.display='block';Show.LastAR=e};Show.hideAR=function(){Show.LastAR.style.display='none'};Show.toggleNext=function(a){var e=a;while(e.nodeName!='DIV')e=e.nextSibling;if(!e.style){}else if(!e.style.display){}else{var d,p_;if(e.style.display=='none'){d='block';p='-'}else{d='none';p='+'}
+e.style.display=d;if(a.textContent){a.textContent=p+a.textContent.substring(1)}else{a.innerText=p+a.innerText.substring(1)}}}
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>9
+<FILENAME>report.css
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+/* Updated 2009-11-04 */
+/* v2.2.0.24 */
+
+/* DefRef Styles */
+..report table.authRefData{
+	background-color: #def;
+	border: 2px solid #2F4497;
+	font-size: 1em;
+	position: absolute;
+}
+
+..report table.authRefData a {
+	display: block;
+	font-weight: bold;
+}
+
+..report table.authRefData p {
+	margin-top: 0px;
+}
+
+..report table.authRefData .hide {
+	background-color: #2F4497;
+	padding: 1px 3px 0px 0px;
+	text-align: right;
+}
+
+..report table.authRefData .hide a:hover {
+	background-color: #2F4497;
+}
+
+..report table.authRefData .body {
+	height: 150px;
+	overflow: auto;
+	width: 400px;
+}
+
+..report table.authRefData table{
+	font-size: 1em;
+}
+
+/* Report Styles */
+..pl a, .pl a:visited {
+	color: black;
+	text-decoration: none;
+}
+
+/* table */
+..report {
+	background-color: white;
+	border: 2px solid #acf;
+	clear: both;
+	color: black;
+	font: normal 8pt Helvetica, Arial, san-serif;
+	margin-bottom: 2em;
+}
+
+..report hr {
+	border: 1px solid #acf;
+}
+
+/* Top labels */
+..report th {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+	text-align: center;
+}
+
+..report th.void	{
+	background-color: transparent;
+	color: #000000;
+	font: bold 10pt Helvetica, Arial, san-serif;
+	text-align: left;
+}
+
+..report .pl {
+	text-align: left;
+	vertical-align: top;
+	white-space: normal;
+	width: 200px;
+	white-space: normal; /* word-wrap: break-word; */
+}
+
+..report td.pl a.a {
+	cursor: pointer;
+	display: block;
+	width: 200px;
+	overflow: hidden;
+}
+
+..report td.pl div.a {
+	width: 200px;
+}
+
+..report td.pl a:hover {
+	background-color: #ffc;
+}
+
+/* Header rows... */
+..report tr.rh {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+}
+
+/* Calendars... */
+..report .rc {
+	background-color: #f0f0f0;
+}
+
+/* Even rows... */
+..report .re, .report .reu {
+	background-color: #def;
+}
+
+..report .reu td {
+	border-bottom: 1px solid black;
+}
+
+/* Odd rows... */
+..report .ro, .report .rou {
+	background-color: white;
+}
+
+..report .rou td {
+	border-bottom: 1px solid black;
+}
+
+..report .rou table td, .report .reu table td {
+	border-bottom: 0px solid black;
+}
+
+/* styles for footnote marker */
+..report .fn {
+	white-space: nowrap;
+}
+
+/* styles for numeric types */
+..report .num, .report .nump {
+	text-align: right;
+	white-space: nowrap;
+}
+
+..report .nump {
+	padding-left: 2em;
+}
+
+..report .nump {
+	padding: 0px 0.4em 0px 2em;
+}
+
+/* styles for text types */
+..report .text {
+	text-align: left;
+	white-space: normal;
+}
+
+..report .text .big {
+	margin-bottom: 1em;
+	width: 17em;
+}
+
+..report .text .more {
+	display: none;
+}
+
+..report .text .note {
+	font-style: italic;
+	font-weight: bold;
+}
+
+..report .text .small {
+	width: 10em;
+}
+
+..report sup {
+	font-style: italic;
+}
+
+..report .outerFootnotes {
+	font-size: 1em;
+}
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>10
+<FILENAME>FilingSummary.xml
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+<XML>
+<?xml version='1.0' encoding='utf-8'?>
+<FilingSummary>
+  <Version>3.23.1</Version>
+  <ProcessingTime/>
+  <ReportFormat>html</ReportFormat>
+  <ContextCount>1</ContextCount>
+  <ElementCount>22</ElementCount>
+  <EntityCount>1</EntityCount>
+  <FootnotesReported>false</FootnotesReported>
+  <SegmentCount>0</SegmentCount>
+  <ScenarioCount>0</ScenarioCount>
+  <TuplesReported>false</TuplesReported>
+  <UnitCount>0</UnitCount>
+  <MyReports>
+    <Report instance="wdfc-20230426.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R1.htm</HtmlFileName>
+      <LongName>0000001 - Document - Document And Entity Information</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://www.sec.gov/role/DocumentAndEntityInformation</Role>
+      <ShortName>Document And Entity Information</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>1</Position>
+    </Report>
+    <Report>
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <LongName>All Reports</LongName>
+      <ReportType>Book</ReportType>
+      <ShortName>All Reports</ShortName>
+    </Report>
+  </MyReports>
+  <InputFiles>
+    <File doctype="8-K" original="wdfc-20230426.htm">wdfc-20230426.htm</File>
+    <File>wdfc-20230426.xsd</File>
+    <File>wdfc-20230426_lab.xml</File>
+    <File>wdfc-20230426_pre.xml</File>
+  </InputFiles>
+  <SupplementalFiles/>
+  <BaseTaxonomies>
+    <BaseTaxonomy items="22">http://xbrl.sec.gov/dei/2022</BaseTaxonomy>
+  </BaseTaxonomies>
+  <HasPresentationLinkbase>true</HasPresentationLinkbase>
+  <HasCalculationLinkbase>false</HasCalculationLinkbase>
+</FilingSummary>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>JSON
+<SEQUENCE>12
+<FILENAME>MetaLinks.json
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+{
+ "instance": {
+  "wdfc-20230426.htm": {
+   "axisCustom": 0,
+   "axisStandard": 0,
+   "baseTaxonomies": {
+    "http://xbrl.sec.gov/dei/2022": 22
+   },
+   "contextCount": 1,
+   "dts": {
+    "inline": {
+     "local": [
+      "wdfc-20230426.htm"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "wdfc-20230426_lab.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "wdfc-20230426_pre.xml"
+     ]
+    },
+    "schema": {
+     "local": [
+      "wdfc-20230426.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd",
+      "http://www.xbrl.org/lrr/role/net-2009-12-16.xsd",
+      "https://www.xbrl.org/dtr/type/2020-01-21/types.xsd",
+      "https://xbrl.sec.gov/dei/2022/dei-2022.xsd"
+     ]
+    }
+   },
+   "elementCount": 23,
+   "entityCount": 1,
+   "hidden": {
+    "http://xbrl.sec.gov/dei/2022": 2,
+    "total": 2
+   },
+   "keyCustom": 0,
+   "keyStandard": 22,
+   "memberCustom": 0,
+   "memberStandard": 0,
+   "report": {
+    "R1": {
+     "firstAnchor": {
+      "ancestors": [
+       "span",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "wdfc-20230426.htm",
+      "contextRef": "ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     },
+     "groupType": "document",
+     "isDefault": "true",
+     "longName": "0000001 - Document - Document And Entity Information",
+     "menuCat": "Cover",
+     "order": "1",
+     "role": "http://www.sec.gov/role/DocumentAndEntityInformation",
+     "shortName": "Document And Entity Information",
+     "subGroupType": "",
+     "uniqueAnchor": {
+      "ancestors": [
+       "span",
+       "div",
+       "body",
+       "html"
+      ],
+      "baseRef": "wdfc-20230426.htm",
+      "contextRef": "ia65d7db434904b9ca9f86c8249bd5722_D20230426-20230426",
+      "decimals": null,
+      "first": true,
+      "lang": "en-US",
+      "name": "dei:DocumentType",
+      "reportCount": 1,
+      "unique": true,
+      "unitRef": null,
+      "xsiNil": "false"
+     }
+    }
+   },
+   "segmentCount": 0,
+   "tag": {
+    "dei_AmendmentFlag": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.",
+        "label": "Amendment Flag",
+        "terseLabel": "Amendment Flag"
+       }
+      }
+     },
+     "localname": "AmendmentFlag",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_CityAreaCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Area code of city",
+        "label": "City Area Code",
+        "terseLabel": "City Area Code"
+       }
+      }
+     },
+     "localname": "CityAreaCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_CoverAbstract": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Cover page.",
+        "label": "Cover [Abstract]"
+       }
+      }
+     },
+     "localname": "CoverAbstract",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "xbrltype": "stringItemType"
+    },
+    "dei_DocumentPeriodEndDate": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period.  The format of the date is YYYY-MM-DD.",
+        "label": "Document Period End Date",
+        "terseLabel": "Document Period End Date"
+       }
+      }
+     },
+     "localname": "DocumentPeriodEndDate",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "dateItemType"
+    },
+    "dei_DocumentType": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.",
+        "label": "Document Type",
+        "terseLabel": "Document Type"
+       }
+      }
+     },
+     "localname": "DocumentType",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "submissionTypeItemType"
+    },
+    "dei_EntityAddressAddressLine1": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name",
+        "label": "Entity Address, Address Line One",
+        "terseLabel": "Entity Address, Address Line One"
+       }
+      }
+     },
+     "localname": "EntityAddressAddressLine1",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressCityOrTown": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Name of the City or Town",
+        "label": "Entity Address, City or Town",
+        "terseLabel": "Entity Address, City or Town"
+       }
+      }
+     },
+     "localname": "EntityAddressCityOrTown",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Code for the postal or zip code",
+        "label": "Entity Address, Postal Zip Code",
+        "terseLabel": "Entity Address, Postal Zip Code"
+       }
+      }
+     },
+     "localname": "EntityAddressPostalZipCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Name of the state or province.",
+        "label": "Entity Address, State or Province",
+        "terseLabel": "Entity Address, State or Province"
+       }
+      }
+     },
+     "localname": "EntityAddressStateOrProvince",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "stateOrProvinceItemType"
+    },
+    "dei_EntityCentralIndexKey": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.",
+        "label": "Entity Central Index Key",
+        "terseLabel": "Entity Central Index Key"
+       }
+      }
+     },
+     "localname": "EntityCentralIndexKey",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "centralIndexKeyItemType"
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Indicate if registrant meets the emerging growth company criteria.",
+        "label": "Entity Emerging Growth Company",
+        "terseLabel": "Entity Emerging Growth Company"
+       }
+      }
+     },
+     "localname": "EntityEmergingGrowthCompany",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_EntityFileNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.",
+        "label": "Entity File Number",
+        "terseLabel": "Entity File Number"
+       }
+      }
+     },
+     "localname": "EntityFileNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "fileNumberItemType"
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation.",
+        "label": "Entity Incorporation, State or Country Code",
+        "terseLabel": "Entity Incorporation, State or Country Code"
+       }
+      }
+     },
+     "localname": "EntityIncorporationStateCountryCode",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarStateCountryItemType"
+    },
+    "dei_EntityRegistrantName": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.",
+        "label": "Entity Registrant Name",
+        "terseLabel": "Entity Registrant Name"
+       }
+      }
+     },
+     "localname": "EntityRegistrantName",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "auth_ref": [
+      "r1"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.",
+        "label": "Entity Tax Identification Number",
+        "terseLabel": "Entity Tax Identification Number"
+       }
+      }
+     },
+     "localname": "EntityTaxIdentificationNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "employerIdItemType"
+    },
+    "dei_LocalPhoneNumber": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Local phone number for entity.",
+        "label": "Local Phone Number",
+        "terseLabel": "Local Phone Number"
+       }
+      }
+     },
+     "localname": "LocalPhoneNumber",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "normalizedStringItemType"
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "auth_ref": [
+      "r3"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.",
+        "label": "Pre-commencement Issuer Tender Offer",
+        "terseLabel": "Pre-commencement Issuer Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementIssuerTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_PreCommencementTenderOffer": {
+     "auth_ref": [
+      "r4"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.",
+        "label": "Pre-commencement Tender Offer",
+        "terseLabel": "Pre-commencement Tender Offer"
+       }
+      }
+     },
+     "localname": "PreCommencementTenderOffer",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_Security12bTitle": {
+     "auth_ref": [
+      "r0"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Title of a 12(b) registered security.",
+        "label": "Title of 12(b) Security",
+        "terseLabel": "Title of 12(b) Security"
+       }
+      }
+     },
+     "localname": "Security12bTitle",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "securityTitleItemType"
+    },
+    "dei_SecurityExchangeName": {
+     "auth_ref": [
+      "r2"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Name of the Exchange on which a security is registered.",
+        "label": "Security Exchange Name",
+        "terseLabel": "Security Exchange Name"
+       }
+      }
+     },
+     "localname": "SecurityExchangeName",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "edgarExchangeCodeItemType"
+    },
+    "dei_SolicitingMaterial": {
+     "auth_ref": [
+      "r5"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.",
+        "label": "Soliciting Material",
+        "terseLabel": "Soliciting Material"
+       }
+      }
+     },
+     "localname": "SolicitingMaterial",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    },
+    "dei_TradingSymbol": {
+     "auth_ref": [],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Trading symbol of an instrument as listed on an exchange.",
+        "label": "Trading Symbol",
+        "terseLabel": "Trading Symbol"
+       }
+      }
+     },
+     "localname": "TradingSymbol",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "tradingSymbolItemType"
+    },
+    "dei_WrittenCommunications": {
+     "auth_ref": [
+      "r6"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.",
+        "label": "Written Communications",
+        "terseLabel": "Written Communications"
+       }
+      }
+     },
+     "localname": "WrittenCommunications",
+     "nsuri": "http://xbrl.sec.gov/dei/2022",
+     "presentation": [
+      "http://www.sec.gov/role/DocumentAndEntityInformation"
+     ],
+     "xbrltype": "booleanItemType"
+    }
+   },
+   "unitCount": 0
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r1": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "b-2",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r2": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "12",
+   "Subsection": "d1-1",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r3": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "13e",
+   "Subsection": "4c",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r4": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14d",
+   "Subsection": "2b",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r5": {
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Publisher": "SEC",
+   "Section": "14a",
+   "Subsection": "12",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  },
+  "r6": {
+   "Name": "Securities Act",
+   "Number": "230",
+   "Publisher": "SEC",
+   "Section": "425",
+   "role": "http://www.xbrl.org/2003/role/presentationRef"
+  }
+ },
+ "version": "2.2"
+}
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>ZIP
+<SEQUENCE>13
+<FILENAME>0000105132-23-000020-xbrl.zip
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+begin 644 0000105132-23-000020-xbrl.zip
+M4$L#!!0    ( )B"H5;HI"&*:!,  %)Z   1    =V1F8RTR,#(S,#0R-BYH
+M=&WM7>M7XLJR_W[^BKZ<>\]VUK(AZ;QQQK/8@FYF2U!$V?#%U4EW(!@23A+D
+M\=??Z@04? TSQ_$Q6]=22?I5757]J^KJ!Y__/1L%Z)K'B1^%7PIR42J@?^]_
+M_A^,__J]=8RJD3L9\3!%!S&G*6=HZJ<#U&$\N4)>'(U0)XJO_&N*<5;F(!K/
+M8[\_2!&1B'(G,2[K&N>,:!JFJN-BE4H4F\QCF'"J*UPCFFJ1W7[9<SRFJRK!
+ME+L>5EU+P8YE&5AU9-74J6$IIK++RJ[,=4TQ9$=3#=5EBL4(99JKFXIF<$>R
+M1+.#%'H'/0R3LC]+<<+=+X5!FH[+I=)T.BW"<[$?79?\,/!#+GI<2F,:)EX4
+MCV@*'"D12=:P9&)%+BSKF3EQX&_4(MX4H[@/F24%ZDI2&KJ\<-ONP[F?:I1(
+M6")8)K>5/-:BK*Q5M,R^D7>J9#EER[)*,\&/FXXD_D,9H1-RZ:_&\9D[X".*
+M[W8'FKIZHO<BV:')37;&;QO)<JY8#@FBGS<]G-VK>(-PD9IE+0<T['\I\!"?
+MGQ5 P)RR_<\CGE(DBF+^GXE__:5P$(4IJ"UNS\= BIL_?2FD?):6,AZ4]O_Q
+MCW]\3OTTX/M3YKE8**RD$OUS*7_YN917[41LOO^9^=<H2><!_U)@?C(.Z+P<
+M1B$' OQ9663D<?[19XR'V4=(MV'LQ+Z;MS]+6]S[4O"IKC&#.:JB6I+J6"ZU
+M/%-W3:):#M,,0BZK*U)N:"J@D(Y$T]PO5V X,C$D#P/:+Z!<::#:65KV_!EG
+MV*.!8+_/X"53+N9.-;H^)JWKKM*8L&'MNG=D#9NCQJS7[LJ-A3OK#L\E>]$:
+M]JH-K5?].NA5+X;VL+^PVRSH#BO:L6('W<5XV.B<$[O=4!J=NFQ77:E+3A?-
+MSNF\VSF5NXNNVEB<*[U.?=J\,(GM6R-W=!@V1Y#6L4=V]<*WAY5IKPW/0U=M
+M''4E^%6:[8H*[:I=4E./E=:@.YH%S6%OT&AWIXU15^JV;=]>G,[L(?.A?:G;
+M^>KWJN>S;KNF-1;]Q:H,M#7ID7/='M4@;V7>&[8&#5)7[&J-V*0.?17YOE[9
+M[4.H^VK1K-I>XT":';=K:>-,FMGMKG*I<(?*$K>P8N@:5KEL @ 9+I9-0R(R
+MEXAEN87]P\KQ6>US:4/ /U/>M1#T<7X  H]I4 \9G_W)YQ_B_;9XS];%ZTXO
+M58_)+C$<3 QF@7BYC"V-2M@CDL,\2W$,W2GL2_ C2YJLD'LR+FV.[YA[/.:
+MC,D#L"3@JIQD" I:@#+X*J< 1E\*B3\:!P(?LW>#6"C)!@(59PF#*DJ;=>3M
+MWS:ZI"&))G'VE)FE\E+S<O7X$<U;5<0SM5L]^4P\>SZ/4480?]"*'M3_W&3@
+MW<+[JU>;M8^!OQ%;/8&YB=,J.!O[@B@LJ5B \MVT&S+9(UE7*:OG52.E#4:M
+MN'K#QM(:GI< ]7/HS]CY+7_C4BZLEUF:BY$?X@$7/E%9U<;IWM1GZ: L2]+_
+M%;)\^Y^3,06-<N(2E,X_YY7<KXK&?:@MC<9E'6H2]&,:^/VP[ )#>0P5IM0)
+M^"J_$\70#^Q&04#'"2^O/NRM3%CN.."LT-ZR=B=*TVA4%J2"5YCZ+@V6C63M
+MY<FWO2A*>4]2X%?*5BTODXM94BEE]],LLVA)CR=+1?DFK935':\R+)FIC--"
+M5@YZ);CVI: 4[G1\V17(B5@T$8SY)U"[-Z:,^6&_+"$YJ^.VD5+&B0<X_Q"K
+M1:.K=* ABLNB=M& ![H%9GCD!_/R;VU_! AA\REJ12,:_K:;@*L'CFCL>WG&
+MQ%_PLJP"O[/':=X] ^K)A+/LKDP$L\[M>KM616?M2KMVMJDM;Y#:L]K!>:O>
+MKM?.4,6NHMI?!W]4[*,:.F@V&O6SLWK3?L4ND*VZT*') '0EC<)=5"T>%&%>
+M Y.45R1;WXKLRYN?1TE= Y.,%V]%:0Z;K0;ZB?[4:D:;SPQ>TXV:'9,>O'?U
+M1O6*=,DYZ8(7"JZ18A^UAHUJ$'0[AZ,FM-,;=6?-=F_0ZW2OV=&%RO[X&O1(
+M<.T,HRF\'_8@S1ZZX!JY4N^H,6UV+@;=3E>UP37K#6N:/3H,>H$I-197:J-Z
+M"O35YG;[5+UTP/_Q='"$)-URL"H;.C9U;F)=8:[J2@I,Z,#C-?&?]WVA]S\
+MW@K$ $:V:G8;M6HGS59[J_$JO<AXE;8B_^2\=79> ?K;302 WP941[*"FBTD
+M:SOL$VH>HO8?M5>4PG;=6+-5-W:J<M 6Y,N6HKX[L0C?%T4>:O%Q%*=HARV?
+M.07OER<IXM<BK!=GR9Q]*K\$YIYD/G@M]\PW8Q>"/CR"-@>B&&9TCN= *^;A
+MWQJDSV>7ILP,RS4D+/ 8JZJJ80>P&9N&X1!.-(L: -*5<>P'B.B[6>1U:[Q^
+M<2^ ;*>^/SV@TN)]/Q%AU]2&E+^UCG652TUQ)%TU9,P=EV#5<2BV5,ZQ9U+'
+M<W1/US68W':J6)6$]WY2L;MOQR4PMM*HG=J,NBD2TLYQ<25_1!.4C+DK(A0,
+M^2'RTP2Y PJP&'_Z%1R=.R;JQ:,$EE4T5?-'@@2*7#2)N560X/O25$G_H9*_
+M%+$*^9[PRV.QEE4TA8QG(IYRWX+<4Y!H_-QCQ7P;-J4>NE$,_E2VB'>6@D=S
+M$$W"-)X?1&S3W1$+D2*8F?)Q'%V+>MZIGW/H.T?G4*8EXO>DL6!^K].[LH_.
+M%]U.3>X!G8WAN=(E#17LC&1W&LLR%]"6%O;:T=0^$O'[[L(F8,M&IU*O;0^Z
+M[8L13%#!-K%A=]&7[2'0*YO3XW8E7<;UH3^GEX;NF<12+0PR,K%JZ R;*G<P
+MUSV9Z[I%B6F"*\P#.J4QOVNQT UB+H? $]J]$2O\& C?& B'?L"A=@>LXH=2
+M?UNIZVM*W05_GQ@>!0^,FJ#*JN0R#$+A&)Q]P[)TRS,TDBVSB*B-HC_JAWTH
+M]?,J=9O.ZLN5+#=#^ \-WUK#3]<TW+W4)5=QN$FP)7$#9K2FA:EE.EC7N4E=
+MCQ J%B(M#<N&95BR^:2*_[A[$G#OOO>:J>\;G+UD[@2*8A2E QZCX23V$^:[
+M0@_%=,9?=SVR;'&?AOXB>[XSB_GIR/"N&'L0C49^(G:_(6&V4#ZJ7W'BMQW<
+M=:HHFXN_^6GW&G_A(Q PS^;@'SKY!,_JQ5;QK(AJHW$0S7G\UF6\:18?'D%;
+M++*__(KD&XE%5AB+>9(L_QT# ?*[]"J>+2"I71*)F2J5/&Q8BHM5Q96PY8(G
+MS%7-<ZGA:)H.3K!ER!KZ?9( QQ+0C/@*5:YY.+DWT]O]F8L;&S(\@(_-&/RC
+M]SF=?RX)NM-+QV":QIF)'<,"":J& 4X>\;#KN*9D<LOEDE?8/X/A7/5Y/WH]
+MD66>53,^B:-K/]OG_"O&:9Y-L+-+XH+[[CD6-E43!"MK(&)5EK A,<G3#/#?
+MJ5+8/P#@!D:&/KT?=GDAP9Y$(+F@YX_S\-O?66J+2T_R"$B&8M=2&58M5\'4
+MM++(F2,I#M$<L=7#(K(BO[N5G:6\Q3QH',,8]L<T0'S&W4GJ7XO5'G!->+*;
+MGUU9^&-0.7;7 7W$#S%?P@^Q7ML-$5:K$G/ZMQ\H_>DE(PH,"4?&!A?+[99)
+M,#4DX)M,)2+)+G4=@+<=7;8^O22R'4<P;SD91.%[#JP^FYC(I4XD1V:.AQU%
+MIU@U=0F;CJ-BRZ)$E2FS3(T7]HFA85F5I'<':;?+T__ZITED8R]!*0_X6"@
+M"C,-V!5!GV B)KR(PN!]GZ@6ENB;%\8A.(0\S@:C"*UY^2/-K0Z(P1/;!<(^
+M9R@1'B0*:++:6;6U/'XV]]6']QX.N'N%T@%'= P>+EA/$65THAER>!!-1==$
+MHF  ,O&?R/,#H6Y^ KJ7\I!!E],(>CV:!"D->31)@CE*:.HGWCPKN2P0.2!%
+MN@I6BH3X=O_%!.H!=H;S59H7!="X*">\;E_$CA*TDW".CGC(8S#N]1#*3O+H
+M9Z5(BCFYG\K;[G-Z3R<EY**E;'=0XKO.7VA%T_BN\Q?/&G3;4M<[4+&H//FO
+MM/PGFN5.[*<P$$20<Q(N V#)&SV5^5^M%?6.6E?VJ*Z*(WO==G]N5UM #Y19
+MG$,[O_N]X=6B-VH%O?;IG;6B\57OZ)1TAX-!@WP=-*MUR3YJ$##T0[M],6P<
+M?1TUVV#LCRX"^W!CB1_Z7[\T)<VQP+QC%X2"54^CV&(.?%)4779!2)($[MB]
+M\,%WK(+^#+U]3HQ>JAC:U#$TGL3)1, G '!K E"F$FT)I0)#SV#V P5](*/B
+MIFA'-M#!80N!!A<AXZ>'EM#N'+#2GSA@]0,Q^?NGK3X@Y4%(.8L"WP7)A?T&
+M&&.PR,$'GOPPGLPW\>3\DII,(@XEV#68CE758S"](Q0S77<T3>.J:TB_-I[<
+MZA<:+17L/IC(*L4R6<.3VBSW<3?11 4_(<OY 2AO%U!.8BYLAS@UGAU\$WY[
+MW/0\$43X )8?!!9I$UC<2R8IEB'I,E:Y!'\,<4Q#LRA6)=-P+<85E>J_-K"
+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
+M/*7Q [[ 6P_1EO(OR<V^67?__P%02P,$%     @ F(*A5LTDJ&1V @  IP<
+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
+MWEK&N8KW_4(5EVEV^<\BORVO3O/%-<ON9RK 8;7Q7=>]6"=@%L:0APF!H:Z
+M*25$("KM-&R<9Z12WF %*[!@C=96TF9JNRJ[-V'#"-R6*P>A[V6BA][-=@>6
+M_5[G=M6_?WC/;3?U'KO/Q9<B_YEJ^+-0(1HBC*%'J80X3A2D1 ;05Y3J\. G
+M..[\"+QOHI&&@8?]) ^[03> '3??/.6W:RCHS]HPL<"!,/<M."UL]-^$\]3P
+MK]F&T^)>ZT:<MO'N'>>'GP/\75N>*2433IBG"WKJ0\PC'0L$PI#[%"<$)YRS
+MV+;UW)AA;$'@H0V[0@DT3%#AM&]'-XGLWI=VIF>H!G579IQZU4;O>S6MFQ8'
+M[UX;'3*UL<T#>[\'O_U:-I9A% N?04F(JG:\*\BC.(1(^BCF7ARCI/-O0;5/
+M,S9)[[R__2POO?=ZW?W_Y$7WH[_A?J1WV\?P5KO=^^PV;[)O7XDS?73R8O-)
+MNOHI[9,7_P-02P,$%     @ F(*A5N>WSVVN!@  %S$  !4   !W9&9C+3(P
+M,C,P-#(V7W!R92YX;6S56FU/W$@2_IY?,3?W]9KI]W:CP(ICDQ,Z=H,25EG=
+MEU'UVV!EQD9M$^#?7]DPNR' KH5'PODP;^V:KNJG'E=75?OM3S>;]>QKS$U9
+M5P=SMD?GLUCY.I35ZF#^V_E[4LQ_.GSSYNT_"/G]WQ]/9S_7_FH3JW9VG".T
+M,<RNR_9B]CG$YLLLY7HS^USG+^57(.2P_]-Q?7F;R]5%.^.4B^^OYGVM8@Q<
+M*0+2>2*! BE""H1'T"(JKJ3E_UKM)Y>"EI(3B#X1Z:T@SEI#I&.RT&"L*$0_
+MZ;JLONQW;PZ:.,/%54W_\V!^T;:7^XO%]?7UWHW+Z[TZKQ:<4K'82L_OQ6\>
+MR5^+7II9:Q?]U3]$F_(I09R6+7[_Y?23OX@;(&75M%#Y3D%3[C?]X&GMH>TQ
+M_UN[9L]*=+_(5HQT0X1Q(MC>31/FAV]FLSLX<KV.'V.:=9^_?3QYH+*)?F]5
+M?UUTUQ9;YQY5X5W5ENWM297JO.D-1>/[R=K;RW@P;\K-Y3INQRYR3 ?SZY \
+MZ;Q,)=>="?_\R_D6?QIXF6.#8OWX*0[<3]O9M MCXTT;JQ#O(-GJ7-?^@="Z
+M<TB=M_]<@XOK?G098KD\KO$>.7)-F\&W2ZFLH=)38DW42%H XA2E) @KG?3)
+M<1,>8M,MHL%5]/[;+@,G1C]RWGWI@.,]:(_4W2'U,KNW()VC[%+;B'>35(3I
+MA&8;8*30IB!"%I*S1)VF>I39WVI[:/6W'C[*?E;G$#/&FZTZR/Z1MQ]R_5YB
+M<0D9)R+^HES_@7$7>';AJ[;> 7)W;D%SYS-<=8HYQW!ZYY5G%]>OK,4H''O)
+M77C\+.:RQCLC_(QA>EEP45"P@1@0$1>@ H'$,59$4-K%0BEM=N+Z!VH'<8!/
+MGP,OQ_*5R7 7&#_&5=DA4;6_PB8N RZ8 6?$2RB(1#<2R[0FX#1X3O$%:A07
+MGM(ZB IBNE08C>0DF'""J5V^K',/_"?$/Q[75U6;;X_K$)=.R*!44IA?*4RR
+MJ)&DX $(D]$9 5P$17= C+\T8A!/Y-1YLCN<)T&;]^4Z_GJU<3$OK:(%C;0@
+M*6E!I!(.$W&AB&-&2$2,NF(7P>-/C8,(H:9.B!<B. GOG\/-24"LRE3>U2SW
+M"U')<!6T(H4R7?0SN ^JA.M2!D%1G(JT"RH\HWX0+_34>;$+;"=!DJ,0T 7-
+M_0<6<9$M!0U64V8)8/Y,9(H%,EU[$IRQT5",>79<TOFLZD'D,%,GQUA,IT2,
+M8_SZ(9_7UU4'BJ(I(2A2&]P#HR<6O"4>?/*,*Q[\N.KY&<6#2%'\(*1X(9Y3
+MHD2?%WW(9[G^6E8^+AE@7>6YP=):,R*=]<09#20PB$51&.L!=L>+[[0/(H?]
+M0<@Q!MDI,>2L;EI8_Z^\[--F:2VU0F#&S+O$B;IN=P2&^'CCG#.<6;L[?CS0
+M/:R917\0>KP<UE<F1Q?TCG*$.[LY-Q!E)$X&V9T<<%+80 D'D2Q8[UV4H^CP
+MK;9A!)AP._/%T+VRR[MSDO7915UMRR<EM7*!"\*51-L-3;COA42$T$EXH,K!
+MN*3R>XW#7#_A+N8H"%_9_9]SV;:Q.JXWFZOJOD1JEIS+I(0H2.P;*!;WLX+A
+M]D8A426 @Q]YD/&DVF%$F' /<SR8K\R&3_6Z]&5;5JM?,,')):R7CG+!$Q;*
+MH+L6;"HLP6P8 =&,X37+0(U+&A_K',:#"?<H1\+XRB0XR[%C<,3$MC^?ZXYV
+M\X>$=BP3;E\NLH($L%W7!+!,%LXA-+:(7G -5HPBP_.ZAY%BPGW*'<$Z+7*<
+M-,U5S-^NQ5IEA=4< YTKNE)($L<"IKPF6F5$5&EDUOAW%@PCRH0;ESN%^+4W
+ME.BO<%.\9=R=E^TZ+I4%!YQZDH0!(AGM(F)AB$N!,2NQ1 KC>MK?:QQ&APFW
+M*D=!^,KN/\_0/>CVZ7;C:MP#=5(I*32\ $6DP(*HH#02SIU*ABI$9UPJ\4#=
+M,,=/N!WY<O F<M._N_$74*UB?Y1O0 HE:$$4='UUK(YQC].:I,BL!LTAI7%G
+MWT]I'<:!"7<=1T,YB6[CNTW,*Z3R?W)]W5[@YG8)U>V21ZU3H8%0[;%*YK9[
+M1E4GI'4PP7IC0MQ%N_%)Y<,>G)I\OW$\L*_,CR/,<$*7Y;Q?PVJ9E(+">T$@
+MBN[A#4QQ@$5&%&;$S$N9@([+'1^H&\:!";<<7P[>)*+",5J>87V"B>W-?^/M
+M,EEF+(N"& 6\ZY,SXHPJB./,60?,.C:NZ?2DVF$LF'#W<3R8.V/#V\4C$$]Q
+MX/#-_87NK7N2_O#-_P%02P$"% ,4    " "8@J%6Z*0ABF@3  !2>@  $0
+M            @ $     =V1F8RTR,#(S,#0R-BYH=&U02P$"% ,4    " "8
+M@J%6S22H9'8"  "G!P  $0              @ &7$P  =V1F8RTR,#(S,#0R
+M-BYX<V102P$"% ,4    " "8@J%679YT:TL*   870  %0
+M@ $\%@  =V1F8RTR,#(S,#0R-E]L86(N>&UL4$L! A0#%     @ F(*A5N>W
+MSVVN!@  %S$  !4              ( !NB   '=D9F,M,C R,S T,C9?<')E
+:+GAM;%!+!08     !  $  0!  ";)P     !
+
+end
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,46 @@
+{
+  "accession": "0001140361-16-089776",
+  "files": [
+    {
+      "filename": "xslF345X02_doc1.xml",
+      "size": 5650,
+      "sha256": "505f0b01adaef2911ea7046f8bec8a155262c7324f8d1e4809c52803bb313467"
+    },
+    {
+      "filename": "index.json",
+      "size": 940,
+      "sha256": "56f9c3992b251426fef2e14199afd39a9903351a4a46be39584c704247735ba2"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 940,
+      "sha256": "56f9c3992b251426fef2e14199afd39a9903351a4a46be39584c704247735ba2"
+    },
+    {
+      "filename": "0001140361-16-089776-index.html",
+      "size": 1195,
+      "sha256": "2cdff1568a7287f46b642af558c9c01caf861433544f673353021d83d2b6b4f8"
+    },
+    {
+      "filename": "0001140361-16-089776-index-headers.html",
+      "size": 1395,
+      "sha256": "83b444ad9778f03f03b98de15b1e9298ed0bdb8a707ca55ac3f074f6c8300531"
+    },
+    {
+      "filename": "0001140361-16-089776.txt",
+      "size": 15346,
+      "sha256": "4c177afc86f5d7e7b1e8ed5141f84ac037f5ce2a3628efbaf4fc5993cd6edf42"
+    },
+    {
+      "filename": "poa_etchart.htm",
+      "size": 3407,
+      "sha256": "af0b88cfb689b1404a1efbe056bd6fce7cb51eeb3e16369f46dea4c15c06c037"
+    },
+    {
+      "filename": "doc1.xml",
+      "size": 749,
+      "sha256": "9cf224224148038a1bbfb5f74f69eb94fb21457bcd3880537445b59836ef0e8c"
+    }
+  ],
+  "combined_size": 29871
+}

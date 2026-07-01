@@ -1,0 +1,982 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FilingSummary>
+  <Version>3.24.3</Version>
+  <ProcessingTime/>
+  <ReportFormat>html</ReportFormat>
+  <ContextCount>253</ContextCount>
+  <ElementCount>395</ElementCount>
+  <EntityCount>1</EntityCount>
+  <FootnotesReported>false</FootnotesReported>
+  <SegmentCount>68</SegmentCount>
+  <ScenarioCount>0</ScenarioCount>
+  <TuplesReported>false</TuplesReported>
+  <UnitCount>6</UnitCount>
+  <MyReports>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R1.htm</HtmlFileName>
+      <LongName>0000001 - Document - Cover</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/Cover</Role>
+      <ShortName>Cover</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>1</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R2.htm</HtmlFileName>
+      <LongName>0000002 - Document - Audit Information</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AuditInformation</Role>
+      <ShortName>Audit Information</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>2</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R3.htm</HtmlFileName>
+      <LongName>9952151 - Statement - CONSOLIDATED BALANCE SHEETS</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDBALANCESHEETS</Role>
+      <ShortName>CONSOLIDATED BALANCE SHEETS</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>3</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R4.htm</HtmlFileName>
+      <LongName>9952152 - Statement - CONSOLIDATED BALANCE SHEETS (Parenthetical)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDBALANCESHEETSParenthetical</Role>
+      <ShortName>CONSOLIDATED BALANCE SHEETS (Parenthetical)</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>4</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R5.htm</HtmlFileName>
+      <LongName>9952153 - Statement - CONSOLIDATED STATEMENTS OF OPERATIONS</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFOPERATIONS</Role>
+      <ShortName>CONSOLIDATED STATEMENTS OF OPERATIONS</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>5</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R6.htm</HtmlFileName>
+      <LongName>9952154 - Statement - CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFCOMPREHENSIVEINCOME</Role>
+      <ShortName>CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>6</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R7.htm</HtmlFileName>
+      <LongName>9952155 - Statement - CONSOLIDATED STATEMENTS OF SHAREHOLDERS' EQUITY</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFSHAREHOLDERSEQUITY</Role>
+      <ShortName>CONSOLIDATED STATEMENTS OF SHAREHOLDERS' EQUITY</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>7</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R8.htm</HtmlFileName>
+      <LongName>9952156 - Statement - CONSOLIDATED STATEMENTS OF SHAREHOLDERS' EQUITY (Parenthetical)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFSHAREHOLDERSEQUITYParenthetical</Role>
+      <ShortName>CONSOLIDATED STATEMENTS OF SHAREHOLDERS' EQUITY (Parenthetical)</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>8</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R9.htm</HtmlFileName>
+      <LongName>9952157 - Statement - CONSOLIDATED STATEMENTS OF CASH FLOWS</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CONSOLIDATEDSTATEMENTSOFCASHFLOWS</Role>
+      <ShortName>CONSOLIDATED STATEMENTS OF CASH FLOWS</ShortName>
+      <MenuCategory>Statements</MenuCategory>
+      <Position>9</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R10.htm</HtmlFileName>
+      <LongName>9952158 - Disclosure - The Company</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/TheCompany</Role>
+      <ShortName>The Company</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>10</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R11.htm</HtmlFileName>
+      <LongName>9952159 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPolicies</Role>
+      <ShortName>Basis of Presentation and Summary of Significant Accounting Policies</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>11</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R12.htm</HtmlFileName>
+      <LongName>9952160 - Disclosure - Acquisitions</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/Acquisitions</Role>
+      <ShortName>Acquisitions</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>12</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R13.htm</HtmlFileName>
+      <LongName>9952161 - Disclosure - Inventories</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/Inventories</Role>
+      <ShortName>Inventories</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>13</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R14.htm</HtmlFileName>
+      <LongName>9952162 - Disclosure - Property and Equipment and Capitalized Cloud-Based Software Implementation Costs</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudBasedSoftwareImplementationCosts</Role>
+      <ShortName>Property and Equipment and Capitalized Cloud-Based Software Implementation Costs</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>14</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R15.htm</HtmlFileName>
+      <LongName>9952163 - Disclosure - Goodwill and Other Intangible Assets</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/GoodwillandOtherIntangibleAssets</Role>
+      <ShortName>Goodwill and Other Intangible Assets</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>15</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R16.htm</HtmlFileName>
+      <LongName>9952164 - Disclosure - Leases</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/Leases</Role>
+      <ShortName>Leases</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>16</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R17.htm</HtmlFileName>
+      <LongName>9952165 - Disclosure - Accrued and Other Liabilities</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AccruedandOtherLiabilities</Role>
+      <ShortName>Accrued and Other Liabilities</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>17</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R18.htm</HtmlFileName>
+      <LongName>9952166 - Disclosure - Debt</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/Debt</Role>
+      <ShortName>Debt</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>18</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R19.htm</HtmlFileName>
+      <LongName>9952167 - Disclosure - Share Repurchase Plan</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/ShareRepurchasePlan</Role>
+      <ShortName>Share Repurchase Plan</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>19</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R20.htm</HtmlFileName>
+      <LongName>9952168 - Disclosure - Earnings per Common Share</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/EarningsperCommonShare</Role>
+      <ShortName>Earnings per Common Share</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>20</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R21.htm</HtmlFileName>
+      <LongName>9952169 - Disclosure - Revenue</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/Revenue</Role>
+      <ShortName>Revenue</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>21</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R22.htm</HtmlFileName>
+      <LongName>9952170 - Disclosure - Commitments and Contingencies</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CommitmentsandContingencies</Role>
+      <ShortName>Commitments and Contingencies</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>22</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R23.htm</HtmlFileName>
+      <LongName>9952171 - Disclosure - Income Taxes</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxes</Role>
+      <ShortName>Income Taxes</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>23</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R24.htm</HtmlFileName>
+      <LongName>9952172 - Disclosure - Stock-based Compensation</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensation</Role>
+      <ShortName>Stock-based Compensation</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>24</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R25.htm</HtmlFileName>
+      <LongName>9952173 - Disclosure - Other Benefit Plans</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/OtherBenefitPlans</Role>
+      <ShortName>Other Benefit Plans</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>25</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R26.htm</HtmlFileName>
+      <LongName>9952174 - Disclosure - Business Segments and Foreign Operations</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BusinessSegmentsandForeignOperations</Role>
+      <ShortName>Business Segments and Foreign Operations</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>26</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R27.htm</HtmlFileName>
+      <LongName>9952175 - Disclosure - Subsequent Events</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/SubsequentEvents</Role>
+      <ShortName>Subsequent Events</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>27</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R28.htm</HtmlFileName>
+      <LongName>995410 - Disclosure - Pay vs Performance Disclosure</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/PvpDisclosure</Role>
+      <ShortName>Pay vs Performance Disclosure</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>28</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R29.htm</HtmlFileName>
+      <LongName>995445 - Disclosure - Insider Trading Arrangements</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/InsiderTradingArrangements</Role>
+      <ShortName>Insider Trading Arrangements</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>29</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R30.htm</HtmlFileName>
+      <LongName>995447 - Disclosure - Insider Trading Policies and Procedures</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/InsiderTradingPoliciesProc</Role>
+      <ShortName>Insider Trading Policies and Procedures</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>30</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R31.htm</HtmlFileName>
+      <LongName>9954471 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies (Policies)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesPolicies</Role>
+      <ShortName>Basis of Presentation and Summary of Significant Accounting Policies (Policies)</ShortName>
+      <MenuCategory>Policies</MenuCategory>
+      <ParentRole>http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPolicies</ParentRole>
+      <Position>31</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R32.htm</HtmlFileName>
+      <LongName>9954472 - Disclosure - Acquisitions (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AcquisitionsTables</Role>
+      <ShortName>Acquisitions (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/Acquisitions</ParentRole>
+      <Position>32</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R33.htm</HtmlFileName>
+      <LongName>9954473 - Disclosure - Inventories (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/InventoriesTables</Role>
+      <ShortName>Inventories (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/Inventories</ParentRole>
+      <Position>33</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R34.htm</HtmlFileName>
+      <LongName>9954474 - Disclosure - Property and Equipment and Capitalized Cloud-Based Software Implementation Costs (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudBasedSoftwareImplementationCostsTables</Role>
+      <ShortName>Property and Equipment and Capitalized Cloud-Based Software Implementation Costs (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudBasedSoftwareImplementationCosts</ParentRole>
+      <Position>34</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R35.htm</HtmlFileName>
+      <LongName>9954475 - Disclosure - Goodwill and Other Intangible Assets (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/GoodwillandOtherIntangibleAssetsTables</Role>
+      <ShortName>Goodwill and Other Intangible Assets (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/GoodwillandOtherIntangibleAssets</ParentRole>
+      <Position>35</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R36.htm</HtmlFileName>
+      <LongName>9954476 - Disclosure - Leases (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/LeasesTables</Role>
+      <ShortName>Leases (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/Leases</ParentRole>
+      <Position>36</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R37.htm</HtmlFileName>
+      <LongName>9954477 - Disclosure - Accrued and Other Liabilities (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AccruedandOtherLiabilitiesTables</Role>
+      <ShortName>Accrued and Other Liabilities (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/AccruedandOtherLiabilities</ParentRole>
+      <Position>37</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R38.htm</HtmlFileName>
+      <LongName>9954478 - Disclosure - Debt (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/DebtTables</Role>
+      <ShortName>Debt (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/Debt</ParentRole>
+      <Position>38</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R39.htm</HtmlFileName>
+      <LongName>9954479 - Disclosure - Earnings per Common Share (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/EarningsperCommonShareTables</Role>
+      <ShortName>Earnings per Common Share (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/EarningsperCommonShare</ParentRole>
+      <Position>39</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R40.htm</HtmlFileName>
+      <LongName>9954480 - Disclosure - Revenue (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/RevenueTables</Role>
+      <ShortName>Revenue (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/Revenue</ParentRole>
+      <Position>40</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R41.htm</HtmlFileName>
+      <LongName>9954481 - Disclosure - Income Taxes (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesTables</Role>
+      <ShortName>Income Taxes (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/IncomeTaxes</ParentRole>
+      <Position>41</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R42.htm</HtmlFileName>
+      <LongName>9954482 - Disclosure - Stock-based Compensation (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationTables</Role>
+      <ShortName>Stock-based Compensation (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/StockbasedCompensation</ParentRole>
+      <Position>42</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R43.htm</HtmlFileName>
+      <LongName>9954483 - Disclosure - Business Segments and Foreign Operations (Tables)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BusinessSegmentsandForeignOperationsTables</Role>
+      <ShortName>Business Segments and Foreign Operations (Tables)</ShortName>
+      <MenuCategory>Tables</MenuCategory>
+      <ParentRole>http://wd40.com/role/BusinessSegmentsandForeignOperations</ParentRole>
+      <Position>43</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R44.htm</HtmlFileName>
+      <LongName>9954484 - Disclosure - Basis of Presentation and Summary of Significant Accounting Policies (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesDetails</Role>
+      <ShortName>Basis of Presentation and Summary of Significant Accounting Policies (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <ParentRole>http://wd40.com/role/BasisofPresentationandSummaryofSignificantAccountingPoliciesPolicies</ParentRole>
+      <Position>44</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R45.htm</HtmlFileName>
+      <LongName>9954485 - Disclosure - Acquisitions - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AcquisitionsNarrativeDetails</Role>
+      <ShortName>Acquisitions - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>45</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R46.htm</HtmlFileName>
+      <LongName>9954486 - Disclosure - Acquisitions - Summary of Assets Acquired and Liabilities Assumed (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AcquisitionsSummaryofAssetsAcquiredandLiabilitiesAssumedDetails</Role>
+      <ShortName>Acquisitions - Summary of Assets Acquired and Liabilities Assumed (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>46</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R47.htm</HtmlFileName>
+      <LongName>9954487 - Disclosure - Inventories - Schedule Of Inventories (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/InventoriesScheduleOfInventoriesDetails</Role>
+      <ShortName>Inventories - Schedule Of Inventories (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>47</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R48.htm</HtmlFileName>
+      <LongName>9954488 - Disclosure - Property and Equipment and Capitalized Cloud-Based Software Implementation Costs - Schedule of Property and Equipment, Net (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudBasedSoftwareImplementationCostsScheduleofPropertyandEquipmentNetDetails</Role>
+      <ShortName>Property and Equipment and Capitalized Cloud-Based Software Implementation Costs - Schedule of Property and Equipment, Net (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>48</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R49.htm</HtmlFileName>
+      <LongName>9954489 - Disclosure - Property and Equipment and Capitalized Cloud-Based Software Implementation Costs - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudBasedSoftwareImplementationCostsNarrativeDetails</Role>
+      <ShortName>Property and Equipment and Capitalized Cloud-Based Software Implementation Costs - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <ParentRole>http://wd40.com/role/PropertyandEquipmentandCapitalizedCloudBasedSoftwareImplementationCostsTables</ParentRole>
+      <Position>49</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R50.htm</HtmlFileName>
+      <LongName>9954490 - Disclosure - Goodwill and Other Intangible Assets - Summary of Changes in Carrying Amounts of Goodwill (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/GoodwillandOtherIntangibleAssetsSummaryofChangesinCarryingAmountsofGoodwillDetails</Role>
+      <ShortName>Goodwill and Other Intangible Assets - Summary of Changes in Carrying Amounts of Goodwill (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>50</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R51.htm</HtmlFileName>
+      <LongName>9954491 - Disclosure - Goodwill and Other Intangible Assets - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/GoodwillandOtherIntangibleAssetsNarrativeDetails</Role>
+      <ShortName>Goodwill and Other Intangible Assets - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>51</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R52.htm</HtmlFileName>
+      <LongName>9954492 - Disclosure - Goodwill and Other Intangible Assets - Summary of Definite-Lived Intangible Assets (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/GoodwillandOtherIntangibleAssetsSummaryofDefiniteLivedIntangibleAssetsDetails</Role>
+      <ShortName>Goodwill and Other Intangible Assets - Summary of Definite-Lived Intangible Assets (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>52</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R53.htm</HtmlFileName>
+      <LongName>9954493 - Disclosure - Goodwill and Other Intangible Assets - Summary of Changes in Carrying Amounts of Definite-Lived Intangible Assets by Segment (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/GoodwillandOtherIntangibleAssetsSummaryofChangesinCarryingAmountsofDefiniteLivedIntangibleAssetsbySegmentDetails</Role>
+      <ShortName>Goodwill and Other Intangible Assets - Summary of Changes in Carrying Amounts of Definite-Lived Intangible Assets by Segment (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>53</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R54.htm</HtmlFileName>
+      <LongName>9954494 - Disclosure - Leases - Right-of-Use Assets and Lease Liabilities (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/LeasesRightofUseAssetsandLeaseLiabilitiesDetails</Role>
+      <ShortName>Leases - Right-of-Use Assets and Lease Liabilities (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>54</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R55.htm</HtmlFileName>
+      <LongName>9954495 - Disclosure - Leases - Schedule of Maturities of Operating Lease Liabilities (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/LeasesScheduleofMaturitiesofOperatingLeaseLiabilitiesDetails</Role>
+      <ShortName>Leases - Schedule of Maturities of Operating Lease Liabilities (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>55</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R56.htm</HtmlFileName>
+      <LongName>9954496 - Disclosure - Leases - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/LeasesNarrativeDetails</Role>
+      <ShortName>Leases - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>56</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R57.htm</HtmlFileName>
+      <LongName>9954497 - Disclosure - Accrued and Other Liabilities - Schedule of Accrued Liabilities (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AccruedandOtherLiabilitiesScheduleofAccruedLiabilitiesDetails</Role>
+      <ShortName>Accrued and Other Liabilities - Schedule of Accrued Liabilities (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>57</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R58.htm</HtmlFileName>
+      <LongName>9954498 - Disclosure - Accrued and Other Liabilities - Schedule of Accrued Payroll and Related Expenses (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/AccruedandOtherLiabilitiesScheduleofAccruedPayrollandRelatedExpensesDetails</Role>
+      <ShortName>Accrued and Other Liabilities - Schedule of Accrued Payroll and Related Expenses (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>58</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R59.htm</HtmlFileName>
+      <LongName>9954499 - Disclosure - Debt - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/DebtNarrativeDetails</Role>
+      <ShortName>Debt - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>59</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R60.htm</HtmlFileName>
+      <LongName>9954500 - Disclosure - Debt - Schedule of Short-term and Long-term Borrowings (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/DebtScheduleofShorttermandLongtermBorrowingsDetails</Role>
+      <ShortName>Debt - Schedule of Short-term and Long-term Borrowings (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>60</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R61.htm</HtmlFileName>
+      <LongName>9954501 - Disclosure - Share Repurchase Plan (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/ShareRepurchasePlanDetails</Role>
+      <ShortName>Share Repurchase Plan (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <ParentRole>http://wd40.com/role/ShareRepurchasePlan</ParentRole>
+      <Position>61</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R62.htm</HtmlFileName>
+      <LongName>9954502 - Disclosure - Earnings per Common Share - Schedule of Reconciliation of Net Income to Net Income Available to Common Shareholders (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/EarningsperCommonShareScheduleofReconciliationofNetIncometoNetIncomeAvailabletoCommonShareholdersDetails</Role>
+      <ShortName>Earnings per Common Share - Schedule of Reconciliation of Net Income to Net Income Available to Common Shareholders (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>62</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R63.htm</HtmlFileName>
+      <LongName>9954503 - Disclosure - Earnings per Common Share - Schedule of Weighted Average Number of Shares (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/EarningsperCommonShareScheduleofWeightedAverageNumberofSharesDetails</Role>
+      <ShortName>Earnings per Common Share - Schedule of Weighted Average Number of Shares (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>63</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R64.htm</HtmlFileName>
+      <LongName>9954504 - Disclosure - Earnings per Common Share- Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/EarningsperCommonShareNarrativeDetails</Role>
+      <ShortName>Earnings per Common Share- Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>64</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R65.htm</HtmlFileName>
+      <LongName>9954505 - Disclosure - Revenue - Schedule of Revenues by Segment and Major Source (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/RevenueScheduleofRevenuesbySegmentandMajorSourceDetails</Role>
+      <ShortName>Revenue - Schedule of Revenues by Segment and Major Source (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>65</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R66.htm</HtmlFileName>
+      <LongName>9954506 - Disclosure - Revenue - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/RevenueNarrativeDetails</Role>
+      <ShortName>Revenue - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>66</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R67.htm</HtmlFileName>
+      <LongName>9954507 - Disclosure - Commitments and Contingencies (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/CommitmentsandContingenciesDetails</Role>
+      <ShortName>Commitments and Contingencies (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <ParentRole>http://wd40.com/role/CommitmentsandContingencies</ParentRole>
+      <Position>67</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R68.htm</HtmlFileName>
+      <LongName>9954508 - Disclosure - Income Taxes - Schedule of Income Before Income Tax, Domestic and Foreign (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesScheduleofIncomeBeforeIncomeTaxDomesticandForeignDetails</Role>
+      <ShortName>Income Taxes - Schedule of Income Before Income Tax, Domestic and Foreign (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>68</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R69.htm</HtmlFileName>
+      <LongName>9954509 - Disclosure - Income Taxes - Schedule of Components of Income Tax Expense (Benefit) (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesScheduleofComponentsofIncomeTaxExpenseBenefitDetails</Role>
+      <ShortName>Income Taxes - Schedule of Components of Income Tax Expense (Benefit) (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>69</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R70.htm</HtmlFileName>
+      <LongName>9954510 - Disclosure - Income Taxes - Schedule of Deferred Tax Assets and Liabilities (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesScheduleofDeferredTaxAssetsandLiabilitiesDetails</Role>
+      <ShortName>Income Taxes - Schedule of Deferred Tax Assets and Liabilities (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>70</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R71.htm</HtmlFileName>
+      <LongName>9954511 - Disclosure - Income Taxes - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesNarrativeDetails</Role>
+      <ShortName>Income Taxes - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>71</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R72.htm</HtmlFileName>
+      <LongName>9954512 - Disclosure - Income Taxes - Schedule of Statutory Federal Effective Income Tax Rate Reconciliation (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesScheduleofStatutoryFederalEffectiveIncomeTaxRateReconciliationDetails</Role>
+      <ShortName>Income Taxes - Schedule of Statutory Federal Effective Income Tax Rate Reconciliation (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>72</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R73.htm</HtmlFileName>
+      <LongName>9954513 - Disclosure - Income Taxes - Schedule of Unrecognized Tax Benefits Roll Forward (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/IncomeTaxesScheduleofUnrecognizedTaxBenefitsRollForwardDetails</Role>
+      <ShortName>Income Taxes - Schedule of Unrecognized Tax Benefits Roll Forward (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>73</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R74.htm</HtmlFileName>
+      <LongName>9954514 - Disclosure - Stock-based Compensation - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationNarrativeDetails</Role>
+      <ShortName>Stock-based Compensation - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>74</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R75.htm</HtmlFileName>
+      <LongName>9954515 - Disclosure - Stock-based Compensation - Schedule of Stock-based Compensation Expense (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationScheduleofStockbasedCompensationExpenseDetails</Role>
+      <ShortName>Stock-based Compensation - Schedule of Stock-based Compensation Expense (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>75</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R76.htm</HtmlFileName>
+      <LongName>9954516 - Disclosure - Stock-based Compensation - Schedule of Restricted Stock Units Activity (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationScheduleofRestrictedStockUnitsActivityDetails</Role>
+      <ShortName>Stock-based Compensation - Schedule of Restricted Stock Units Activity (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>76</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R77.htm</HtmlFileName>
+      <LongName>9954517 - Disclosure - Stock-based Compensation - Schedule of Valuation Assumptions (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationScheduleofValuationAssumptionsDetails</Role>
+      <ShortName>Stock-based Compensation - Schedule of Valuation Assumptions (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>77</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R78.htm</HtmlFileName>
+      <LongName>9954518 - Disclosure - Stock-based Compensation - Schedule of Market Share Units Activity (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationScheduleofMarketShareUnitsActivityDetails</Role>
+      <ShortName>Stock-based Compensation - Schedule of Market Share Units Activity (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>78</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R79.htm</HtmlFileName>
+      <LongName>9954519 - Disclosure - Stock-based Compensation - Schedule of Performance Share Units (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/StockbasedCompensationScheduleofPerformanceShareUnitsDetails</Role>
+      <ShortName>Stock-based Compensation - Schedule of Performance Share Units (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>79</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R80.htm</HtmlFileName>
+      <LongName>9954520 - Disclosure - Other Benefit Plans - Narrative (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/OtherBenefitPlansNarrativeDetails</Role>
+      <ShortName>Other Benefit Plans - Narrative (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>80</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R81.htm</HtmlFileName>
+      <LongName>9954521 - Disclosure - Business Segments and Foreign Operations - Summary Information by Reportable Segments (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BusinessSegmentsandForeignOperationsSummaryInformationbyReportableSegmentsDetails</Role>
+      <ShortName>Business Segments and Foreign Operations - Summary Information by Reportable Segments (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>81</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R82.htm</HtmlFileName>
+      <LongName>9954522 - Disclosure - Business Segments and Foreign Operations - Schedule of Net Sales by Product Group (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BusinessSegmentsandForeignOperationsScheduleofNetSalesbyProductGroupDetails</Role>
+      <ShortName>Business Segments and Foreign Operations - Schedule of Net Sales by Product Group (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>82</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R83.htm</HtmlFileName>
+      <LongName>9954523 - Disclosure - Business Segments and Foreign Operations - Net Sales and Long-Lived Assets by Geographical Area (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/BusinessSegmentsandForeignOperationsNetSalesandLongLivedAssetsbyGeographicalAreaDetails</Role>
+      <ShortName>Business Segments and Foreign Operations - Net Sales and Long-Lived Assets by Geographical Area (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <Position>83</Position>
+    </Report>
+    <Report instance="wdfc-20240831.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R84.htm</HtmlFileName>
+      <LongName>9954524 - Disclosure - Subsequent Events (Details)</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://wd40.com/role/SubsequentEventsDetails</Role>
+      <ShortName>Subsequent Events (Details)</ShortName>
+      <MenuCategory>Details</MenuCategory>
+      <ParentRole>http://wd40.com/role/SubsequentEvents</ParentRole>
+      <Position>84</Position>
+    </Report>
+    <Report>
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <LongName>All Reports</LongName>
+      <ReportType>Book</ReportType>
+      <ShortName>All Reports</ShortName>
+    </Report>
+  </MyReports>
+  <InputFiles>
+    <File doctype="10-K" isDefinitelyFs="true" isUsgaap="true" original="wdfc-20240831.htm">wdfc-20240831.htm</File>
+    <File>wdfc-20240831.xsd</File>
+    <File>wdfc-20240831_cal.xml</File>
+    <File>wdfc-20240831_def.xml</File>
+    <File>wdfc-20240831_lab.xml</File>
+    <File>wdfc-20240831_pre.xml</File>
+  </InputFiles>
+  <SupplementalFiles/>
+  <BaseTaxonomies>
+    <BaseTaxonomy items="2">http://fasb.org/srt/2024</BaseTaxonomy>
+    <BaseTaxonomy items="1046">http://fasb.org/us-gaap/2024</BaseTaxonomy>
+    <BaseTaxonomy items="38">http://xbrl.sec.gov/dei/2024</BaseTaxonomy>
+    <BaseTaxonomy items="5">http://xbrl.sec.gov/ecd/2024</BaseTaxonomy>
+  </BaseTaxonomies>
+  <HasPresentationLinkbase>true</HasPresentationLinkbase>
+  <HasCalculationLinkbase>true</HasCalculationLinkbase>
+</FilingSummary>

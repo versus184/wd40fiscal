@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:dei="http://xbrl.sec.gov/dei/2019-01-31"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="wdfc-20191017.xsd" xlink:type="simple"/>
+    <context id="Duration_10_17_2019_To_10_17_2019">
+        <entity>
+            <identifier scheme="http://www.sec.gov/CIK">0000105132</identifier>
+        </entity>
+        <period>
+            <startDate>2019-10-17</startDate>
+            <endDate>2019-10-17</endDate>
+        </period>
+    </context>
+    <dei:AmendmentFlag
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-1">false</dei:AmendmentFlag>
+    <dei:EntityCentralIndexKey
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-9">0000105132</dei:EntityCentralIndexKey>
+    <dei:DocumentType
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-4">8-K</dei:DocumentType>
+    <dei:DocumentPeriodEndDate
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-3">2019-10-17</dei:DocumentPeriodEndDate>
+    <dei:EntityRegistrantName
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-13">WD-40 COMPANY</dei:EntityRegistrantName>
+    <dei:EntityIncorporationStateCountryCode
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-12">DE</dei:EntityIncorporationStateCountryCode>
+    <dei:EntityFileNumber
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-11">000-06936</dei:EntityFileNumber>
+    <dei:EntityTaxIdentificationNumber
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-14">95-1797918</dei:EntityTaxIdentificationNumber>
+    <dei:EntityAddressAddressLine1
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-5">9715 Businesspark Avenue</dei:EntityAddressAddressLine1>
+    <dei:EntityAddressCityOrTown
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-6">San Diego</dei:EntityAddressCityOrTown>
+    <dei:EntityAddressStateOrProvince
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-8">CA</dei:EntityAddressStateOrProvince>
+    <dei:EntityAddressPostalZipCode
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-7">92131</dei:EntityAddressPostalZipCode>
+    <dei:CityAreaCode
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-2">619</dei:CityAreaCode>
+    <dei:LocalPhoneNumber
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-15">275-1400</dei:LocalPhoneNumber>
+    <dei:WrittenCommunications
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-22">false</dei:WrittenCommunications>
+    <dei:SolicitingMaterial
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-20">false</dei:SolicitingMaterial>
+    <dei:PreCommencementTenderOffer
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-17">false</dei:PreCommencementTenderOffer>
+    <dei:PreCommencementIssuerTenderOffer
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-16">false</dei:PreCommencementIssuerTenderOffer>
+    <dei:Security12bTitle
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-18">Common stock, par value $0.001 per share</dei:Security12bTitle>
+    <dei:TradingSymbol
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-21">WDFC</dei:TradingSymbol>
+    <dei:SecurityExchangeName
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-19">NASDAQ</dei:SecurityExchangeName>
+    <dei:EntityEmergingGrowthCompany
+      contextRef="Duration_10_17_2019_To_10_17_2019"
+      id="ct-nonNumeric-10">false</dei:EntityEmergingGrowthCompany>
+</xbrl>

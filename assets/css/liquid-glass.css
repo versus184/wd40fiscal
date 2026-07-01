@@ -1,0 +1,10 @@
+.glass{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:20px;
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  transition:border-color .3s,transform .3s,background .3s;
+}
+.glass:hover{border-color:var(--border-hi);background:var(--card-hi)}
+.glass-card{padding:34px 30px}

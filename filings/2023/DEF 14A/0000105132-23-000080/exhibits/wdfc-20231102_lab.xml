@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2023 Workiva-->
+<!--r:93767aa9-b34a-4a29-b9b9-ffa5582f9b95,g:f8cbc459-064b-4c1f-8bd9-81d5fa4d7545-->
+<link:linkbase xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedPeriodStartLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedPeriodStartLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/netLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/net-2009-12-16.xsd#netLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedNetLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedNetLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedTerseLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedTerseLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedPeriodEndLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedPeriodEndLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedLabel"/>
+  <link:roleRef roleURI="http://www.xbrl.org/2009/role/negatedTotalLabel" xlink:type="simple" xlink:href="http://www.xbrl.org/lrr/role/negated-2009-12-16.xsd#negatedTotalLabel"/>
+  <link:labelLink xlink:role="http://www.xbrl.org/2003/role/link" xlink:type="extended">
+    <link:label id="lab_wdfc_EquityAwardAdjustmentsMember_label_en-US" xlink:label="lab_wdfc_EquityAwardAdjustmentsMember" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Equity Award Adjustments [Member]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardAdjustmentsMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardAdjustmentsMember"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_EquityAwardAdjustmentsMember" xlink:to="lab_wdfc_EquityAwardAdjustmentsMember" xlink:type="arc" order="1"/>
+    <link:label id="lab_wdfc_EquityAwardsGrantedInPriorYearsVestedMember_label_en-US" xlink:label="lab_wdfc_EquityAwardsGrantedInPriorYearsVestedMember" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Equity Awards Granted in Prior Years, Vested [Member]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedInPriorYearsVestedMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedInPriorYearsVestedMember"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_EquityAwardsGrantedInPriorYearsVestedMember" xlink:to="lab_wdfc_EquityAwardsGrantedInPriorYearsVestedMember" xlink:type="arc" order="1"/>
+    <link:label id="lab_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember_label_en-US" xlink:label="lab_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Equity Awards that Failed to Meet Vesting Conditions [Member]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember" xlink:to="lab_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember" xlink:type="arc" order="1"/>
+    <link:label id="lab_wdfc_EquityAwardsGrantedDuringTheYearMember_label_en-US" xlink:label="lab_wdfc_EquityAwardsGrantedDuringTheYearMember" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Equity Awards Granted During the Year [Member]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedDuringTheYearMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedDuringTheYearMember"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_EquityAwardsGrantedDuringTheYearMember" xlink:to="lab_wdfc_EquityAwardsGrantedDuringTheYearMember" xlink:type="arc" order="1"/>
+    <link:label id="lab_wdfc_EquityAwardsReportedValueMember_label_en-US" xlink:label="lab_wdfc_EquityAwardsReportedValueMember" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Equity Awards Reported Value [Member]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsReportedValueMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsReportedValueMember"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_EquityAwardsReportedValueMember" xlink:to="lab_wdfc_EquityAwardsReportedValueMember" xlink:type="arc" order="1"/>
+    <link:label id="lab_wdfc_AdjustmentToCompensationAmountEquityAwards_label_en-US" xlink:label="lab_wdfc_AdjustmentToCompensationAmountEquityAwards" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Adjustment to Compensation Amount, Equity Awards</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_AdjustmentToCompensationAmountEquityAwards" xlink:href="wdfc-20231102.xsd#wdfc_AdjustmentToCompensationAmountEquityAwards"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_AdjustmentToCompensationAmountEquityAwards" xlink:to="lab_wdfc_AdjustmentToCompensationAmountEquityAwards" xlink:type="arc" order="1"/>
+    <link:label id="lab_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember_label_en-US" xlink:label="lab_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember" xlink:role="http://www.xbrl.org/2003/role/label" xlink:type="resource" xmlns:xml="http://www.w3.org/XML/1998/namespace" xml:lang="en-US">Equity Awards Granted in Prior Years, Unvested [Member]</link:label>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember"/>
+    <link:labelArc xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="loc_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember" xlink:to="lab_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember" xlink:type="arc" order="1"/>
+  </link:labelLink>
+</link:linkbase>

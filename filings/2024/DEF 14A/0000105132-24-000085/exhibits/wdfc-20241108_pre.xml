@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2024 Workiva-->
+<!--r:e0862719-eeca-4e2b-92cc-f2b6e189b15d,g:de5cb168-a108-49b3-bb47-9bf508c8fa5e-->
+<link:linkbase xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:roleRef roleURI="http://xbrl.sec.gov/ecd/role/PvpDisclosure" xlink:type="simple" xlink:href="https://xbrl.sec.gov/ecd/2024/ecd-2024.xsd#PvpDisclosure"/>
+  <link:presentationLink xlink:role="http://xbrl.sec.gov/ecd/role/PvpDisclosure" xlink:type="extended">
+    <link:loc xlink:type="locator" xlink:label="loc_ecd_PayVsPerformanceDisclosureLineItems" xlink:href="https://xbrl.sec.gov/ecd/2024/ecd-2024.xsd#ecd_PayVsPerformanceDisclosureLineItems"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_AdjustmentToCompensationAmountRevisionOfPriorPeriodAdjustment" xlink:href="wdfc-20241108.xsd#wdfc_AdjustmentToCompensationAmountRevisionOfPriorPeriodAdjustment"/>
+    <link:presentationArc order="32" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_PayVsPerformanceDisclosureLineItems" xlink:to="loc_wdfc_AdjustmentToCompensationAmountRevisionOfPriorPeriodAdjustment" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_AdjustmentToCompensationAmountRevisionOfPriorPeriodPreviouslyReported" xlink:href="wdfc-20241108.xsd#wdfc_AdjustmentToCompensationAmountRevisionOfPriorPeriodPreviouslyReported"/>
+    <link:presentationArc order="33" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_PayVsPerformanceDisclosureLineItems" xlink:to="loc_wdfc_AdjustmentToCompensationAmountRevisionOfPriorPeriodPreviouslyReported" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+  </link:presentationLink>
+</link:linkbase>

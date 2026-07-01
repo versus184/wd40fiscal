@@ -1,0 +1,360 @@
+<SEC-DOCUMENT>0001323255-25-000018.txt : 20250514
+<SEC-HEADER>0001323255-25-000018.hdr.sgml : 20250514
+<ACCEPTANCE-DATETIME>20250514163513
+ACCESSION NUMBER:		0001323255-25-000018
+CONFORMED SUBMISSION TYPE:	SCHEDULE 13G/A
+PUBLIC DOCUMENT COUNT:		2
+FILED AS OF DATE:		20250514
+DATE AS OF CHANGE:		20250514
+
+SUBJECT COMPANY:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			WD 40 CO
+		CENTRAL INDEX KEY:			0000105132
+		STANDARD INDUSTRIAL CLASSIFICATION:	MISCELLANEOUS CHEMICAL PRODUCTS [2890]
+		ORGANIZATION NAME:           	08 Industrial Applications and Services
+		EIN:				951797918
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0831
+
+	FILING VALUES:
+		FORM TYPE:		SCHEDULE 13G/A
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	005-37365
+		FILM NUMBER:		25946417
+
+	BUSINESS ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+		BUSINESS PHONE:		6192751400
+
+	MAIL ADDRESS:	
+		STREET 1:		9715 BUSINESSPARK AVENUE
+		CITY:			SAN DIEGO
+		STATE:			CA
+		ZIP:			92131
+
+FILED BY:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			APG Asset Management US Inc.
+		CENTRAL INDEX KEY:			0001323255
+		ORGANIZATION NAME:           	
+		EIN:				061285941
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		SCHEDULE 13G/A
+
+	BUSINESS ADDRESS:	
+		STREET 1:		666 THIRD AVENUE
+		STREET 2:		2ND FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10017
+		BUSINESS PHONE:		(917) 368-3500
+
+	MAIL ADDRESS:	
+		STREET 1:		666 THIRD AVENUE
+		STREET 2:		2ND FLOOR
+		CITY:			NEW YORK
+		STATE:			NY
+		ZIP:			10017
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APG Investments US Inc.
+		DATE OF NAME CHANGE:	20080509
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	ABP Investments US, Inc.
+		DATE OF NAME CHANGE:	20050407
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>SCHEDULE 13G/A
+<SEQUENCE>1
+<FILENAME>primary_doc.xml
+<TEXT>
+<XML>
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/schedule13g" xmlns:com="http://www.sec.gov/edgar/common">
+  <headerData>
+    <submissionType>SCHEDULE 13G/A</submissionType>
+    <previousAccessionNumber>0001493152-25-006433</previousAccessionNumber>
+    <filerInfo>
+      <filer>
+        <filerCredentials>
+          <cik>0001323255</cik>
+          <ccc>XXXXXXXX</ccc>
+        </filerCredentials>
+      </filer>
+      <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPageHeader>
+      <amendmentNo>7</amendmentNo>
+      <securitiesClassTitle>Common Stock, par value $0.001</securitiesClassTitle>
+      <eventDateRequiresFilingThisStatement>03/31/2025</eventDateRequiresFilingThisStatement>
+      <issuerInfo>
+        <issuerCik>0000105132</issuerCik>
+        <issuerName>WD-40 Company</issuerName>
+        <issuerCusip>929236107</issuerCusip>
+        <issuerPrincipalExecutiveOfficeAddress>
+          <com:street1>9715 BUSINESSPARK AVENUE</com:street1>
+          <com:city>San Diego</com:city>
+          <com:stateOrCountry>CA</com:stateOrCountry>
+          <com:zipCode>92131</com:zipCode>
+        </issuerPrincipalExecutiveOfficeAddress>
+      </issuerInfo>
+      <designateRulesPursuantThisScheduleFiled>
+        <designateRulePursuantThisScheduleFiled>Rule 13d-1(b)</designateRulePursuantThisScheduleFiled>
+      </designateRulesPursuantThisScheduleFiled>
+    </coverPageHeader>
+    <coverPageHeaderReportingPersonDetails>
+
+      <reportingPersonName>APG Asset Management US Inc.</reportingPersonName>
+      <memberGroup>b</memberGroup>
+      <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+      <reportingPersonBeneficiallyOwnedNumberOfShares>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>324004</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>324004</sharedDispositivePower>
+      </reportingPersonBeneficiallyOwnedNumberOfShares>
+      <reportingPersonBeneficiallyOwnedAggregateNumberOfShares>324004</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+      <aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+      <classPercent>2.4</classPercent>
+      <typeOfReportingPerson>IA</typeOfReportingPerson>
+      <typeOfReportingPerson>CO</typeOfReportingPerson>
+      <comments>Please see note in Item 4(a).</comments>
+    </coverPageHeaderReportingPersonDetails>
+    <coverPageHeaderReportingPersonDetails>
+      <reportingPersonName>APG Asset Management, N.V.</reportingPersonName>
+      <memberGroup>b</memberGroup>
+      <citizenshipOrOrganization>P7</citizenshipOrOrganization>
+      <reportingPersonBeneficiallyOwnedNumberOfShares>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>324004</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>324004</sharedDispositivePower>
+      </reportingPersonBeneficiallyOwnedNumberOfShares>
+      <reportingPersonBeneficiallyOwnedAggregateNumberOfShares>324004</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+      <aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+      <classPercent>2.4</classPercent>
+      <typeOfReportingPerson>CO</typeOfReportingPerson>
+      <comments>Please see note in Item 4(a).</comments>
+    </coverPageHeaderReportingPersonDetails>
+    <coverPageHeaderReportingPersonDetails>
+      <reportingPersonName>APG Group</reportingPersonName>
+      <memberGroup>b</memberGroup>
+      <citizenshipOrOrganization>P7</citizenshipOrOrganization>
+      <reportingPersonBeneficiallyOwnedNumberOfShares>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>324004</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>324004</sharedDispositivePower>
+      </reportingPersonBeneficiallyOwnedNumberOfShares>
+      <reportingPersonBeneficiallyOwnedAggregateNumberOfShares>324004</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+      <aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+      <classPercent>2.4</classPercent>
+      <typeOfReportingPerson>CO</typeOfReportingPerson>
+      <comments>Please see note in Item 4(a).</comments>
+    </coverPageHeaderReportingPersonDetails>
+    <coverPageHeaderReportingPersonDetails>
+      <reportingPersonName>Stichting Pensioenfonds ABP</reportingPersonName>
+      <memberGroup>b</memberGroup>
+      <citizenshipOrOrganization>P7</citizenshipOrOrganization>
+      <reportingPersonBeneficiallyOwnedNumberOfShares>
+        <soleVotingPower>0</soleVotingPower>
+        <sharedVotingPower>324004</sharedVotingPower>
+        <soleDispositivePower>0</soleDispositivePower>
+        <sharedDispositivePower>324004</sharedDispositivePower>
+      </reportingPersonBeneficiallyOwnedNumberOfShares>
+      <reportingPersonBeneficiallyOwnedAggregateNumberOfShares>324004</reportingPersonBeneficiallyOwnedAggregateNumberOfShares>
+      <aggregateAmountExcludesCertainSharesFlag>N</aggregateAmountExcludesCertainSharesFlag>
+      <classPercent>2.4</classPercent>
+      <typeOfReportingPerson>EP</typeOfReportingPerson>
+      <comments>Please see note in Item 4(a).</comments>
+    </coverPageHeaderReportingPersonDetails>
+    <items>
+      <item1>
+        <issuerName>WD-40 Company</issuerName>
+        <issuerPrincipalExecutiveOfficeAddress>9715 BUSINESSPARK AVENUE
+SAN DIEGO, CA 92131</issuerPrincipalExecutiveOfficeAddress>
+      </item1>
+      <item2>
+        <filingPersonName>APG Asset Management US Inc.
+APG Asset Management, N.V.
+APG Group
+Stichting Pensioenfonds ABP</filingPersonName>
+        <principalBusinessOfficeOrResidenceAddress>APG Asset Management US Inc. - 666 Third Ave, 2nd Floor New York, NY 10017
+APG Asset Management, N.V. - Basisweg 10, 1043 MP Amsterdam
+APG Group - Oude Lindestraat 70, Postbus 6401 Heerlen, Netherlands
+Stichting Pensioenfonds ABP - PO Box 4806 6401 JL Heerlen, Netherlands</principalBusinessOfficeOrResidenceAddress>
+        <citizenship>APG Asset Management US Inc. - Delaware, United States
+APG Asset Management, N.V. - Kingdom of the Netherlands
+APG Group - Kingdom of the Netherlands
+Stichting Pensioenfonds ABP - Kingdom of the Netherlands</citizenship>
+      </item2>
+      <item3>
+        <notApplicableFlag>N</notApplicableFlag>
+        <typeOfPersonFiling>IA</typeOfPersonFiling>
+        <typeOfPersonFiling>EP</typeOfPersonFiling>
+      </item3>
+      <item4>
+        <amountBeneficiallyOwned>APG Asset Management US Inc. - 324,004
+APG Asset Management, N.V. - 324,004
+APG Group - 324,004
+Stichting Pensioenfonds ABP - 324,004
+
+The Common Stock of the issuer ("Shares") reported herein are held by APG Asset Management, N.V. ("APG NL") is wholly-owned by APG Group ("APG Group") and is the investment manager with respect to the securities to which this statement relates. Pursuant to an Investment Management Agreement, APG NL has delegated its investment and voting power with respect to such securities to APG Asset Management US, Inc. ("APG US"), which is its wholly-owned subsidiary. Stichting Pensioenfonds ABP is the majority owner of APG Group. By virtue of the relationships described above, each of the Reporting Persons may be deemed to share beneficial ownership of the securities to which this statement relates and may be deemed to be a member of a "group" (within the meaning of Section 13(d)(3) of the Securities Exchange Act of 1934, as amended). However, each Reporting Person disclaims membership in any such group, and further, each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein.
+
+The percentages herein are calculated based upon a statement in the Issuer's 10-Q, filed on January 10, 2025 indicating that there are 13,546,239 Shares outstanding.</amountBeneficiallyOwned>
+        <classPercent>APG Asset Management US Inc. - 2.4%
+APG Asset Management, N.V. - 2.4%
+APG Group - 2.4%
+Stichting Pensioenfonds ABP - 2.4%</classPercent>
+        <numberOfSharesPersonHas>
+          <solePowerOrDirectToVote>APG Asset Management US Inc. - 0
+APG Asset Management, N.V. - 0
+APG Group - 0
+Stichting Pensioenfonds ABP - 0</solePowerOrDirectToVote>
+          <sharedPowerOrDirectToVote>APG Asset Management US Inc. - 324,004
+APG Asset Management, N.V. - 324,004
+APG Group - 324,004
+Stichting Pensioenfonds ABP - 324,004</sharedPowerOrDirectToVote>
+          <solePowerOrDirectToDispose>APG Asset Management US Inc. - 0
+APG Asset Management, N.V. - 0
+APG Group - 0
+Stichting Pensioenfonds ABP - 0</solePowerOrDirectToDispose>
+          <sharedPowerOrDirectToDispose>APG Asset Management US Inc. - 324,004
+APG Asset Management, N.V. - 324,004
+APG Group - 324,004
+Stichting Pensioenfonds ABP - 324,004</sharedPowerOrDirectToDispose>
+        </numberOfSharesPersonHas>
+      </item4>
+      <item5>
+        <notApplicableFlag>N</notApplicableFlag>
+        <classOwnership5PercentOrLess>Y</classOwnership5PercentOrLess>
+      </item5>
+      <item6>
+        <notApplicableFlag>Y</notApplicableFlag>
+      </item6>
+      <item7>
+        <notApplicableFlag>Y</notApplicableFlag>
+      </item7>
+      <item8>
+        <notApplicableFlag>Y</notApplicableFlag>
+      </item8>
+      <item9>
+        <notApplicableFlag>Y</notApplicableFlag>
+      </item9>
+      <item10>
+        <notApplicableFlag>N</notApplicableFlag>
+        <certifications>By signing below I certify that, to the best of my knowledge and belief, the securities referred to above were acquired and are held in the ordinary course of business and were not acquired and are not held for the purpose of or with the effect of changing or influencing the control of the issuer of the securities and were not acquired and are not held in connection with or as a participant in any transaction having that purpose or effect, other than activities solely in connection with a nomination under ?? 240.14a-11.</certifications>
+      </item10>
+    </items>
+    <exhibitInfo>EXHIBIT I - JOINT FILING STATEMENT</exhibitInfo>
+    <signatureInformation>
+      <reportingPersonName>APG Asset Management US Inc.</reportingPersonName>
+      <signatureDetails>
+        <signature>/s/ Evan Gordon</signature>
+        <title>Evan Gordon, Chief Compliance Officer</title>
+        <date>05/14/2025</date>
+      </signatureDetails>
+    </signatureInformation>
+    <signatureInformation>
+      <reportingPersonName>APG Asset Management, N.V.</reportingPersonName>
+      <signatureDetails>
+        <signature>/s/ Evan Gordon</signature>
+        <title>Evan Gordon, Chief Compliance Officer</title>
+        <date>05/14/2025</date>
+      </signatureDetails>
+    </signatureInformation>
+    <signatureInformation>
+      <reportingPersonName>APG Group</reportingPersonName>
+      <signatureDetails>
+        <signature>/s/ Evan Gordon</signature>
+        <title>Evan Gordon, Chief Compliance Officer</title>
+        <date>05/14/2025</date>
+      </signatureDetails>
+    </signatureInformation>
+    <signatureInformation>
+      <reportingPersonName>Stichting Pensioenfonds ABP</reportingPersonName>
+      <signatureDetails>
+        <signature>/s/ Evan Gordon</signature>
+        <title>Evan Gordon, Chief Compliance Officer</title>
+        <date>05/14/2025</date>
+      </signatureDetails>
+    </signatureInformation>
+  </formData>
+
+</edgarSubmission>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-1
+<SEQUENCE>2
+<FILENAME>ex1.htm
+<TEXT>
+<!DOCTYPE html>
+<html ><head></head><body style='font: 10pt Times New Roman, Times, Serif'>
+<p style='text-align: center; font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: right'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>Exhibit I</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: center'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: center'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>JOINT FILING STATEMENT</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: center'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>PURSUANT TO RULE 13D-1(K)(1)</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: justify; text-indent: 67.5pt'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: justify'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>The undersigned hereby consent and agree to the joint
+filing of Schedule 13G under the Securities Exchange Act of 1934, as amended, with respect to the Shares of WD-40 Company
+together with any or all amendments thereto, when and if required. The parties hereto further consent and agree to file this Joint Filing
+Statement pursuant to Rule13d-1(k)(1)(iii) as an exhibit to Schedule 13G, thereby incorporating the same into such Schedule 13G.</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: justify'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: justify'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>This Joint Filing Statement may be terminated by any
+of the undersigned upon written notice or such lesser period of notice as the undersigned may mutually agree.</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: justify'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt; text-align: justify'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>Dated: May 14, 2025</font></p>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+<table cellspacing='0' cellpadding='0' style='font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse'>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></td>
+<td colspan='2'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>APG Asset Management US Inc.</font></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td style='width: 50%'>&nbsp;</td><td style='width: 3%'>&nbsp;</td><td style='width: 47%'>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>By:</td><td style='border-bottom: Black 1pt solid'><i>/s/
+Evan Gordon</i></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>Evan Gordon, Chief Compliance Officer</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></td>
+<td colspan='2'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>APG Asset Management, N.V.</font></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td style='width: 50%'>&nbsp;</td><td style='width: 3%'>&nbsp;</td><td style='width: 47%'>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>By:</td><td style='border-bottom: Black 1pt solid'><i>/s/
+Evan Gordon</i></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>Evan Gordon, Chief Compliance Officer</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></td>
+<td colspan='2'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>APG Group</font></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td style='width: 50%'>&nbsp;</td><td style='width: 3%'>&nbsp;</td><td style='width: 47%'>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>By:</td><td style='border-bottom: Black 1pt solid'><i>/s/
+Evan Gordon</i></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>Evan Gordon, Chief Compliance Officer</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></td>
+<td colspan='2'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>Stichting Pensioenfonds ABP</font></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td style='width: 50%'>&nbsp;</td><td style='width: 3%'>&nbsp;</td><td style='width: 47%'>&nbsp;</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>By:</td><td style='border-bottom: Black 1pt solid'><i>/s/
+Evan Gordon</i></td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>Evan Gordon, Chief Compliance Officer</td></tr>
+<tr style='font: 10pt Times New Roman, Times, Serif; vertical-align: top'><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+</table>
+<div style='margin-bottom: 6pt; border-bottom: Black 1pt solid'><table cellpadding='0' cellspacing='0' style='border-collapse: collapse; width: 100%; font-size: 10pt'><tr style='vertical-align: top; text-align: left'><td style='text-align: left; width: 100%'>&nbsp;</td></tr></table></div>
+<p style='font: 10pt Times New Roman, Times, Serif; margin: 0pt'><font style='font-family: Times New Roman, Times, Serif; font-size: 10pt'>&nbsp;</font></p>
+</body></html>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

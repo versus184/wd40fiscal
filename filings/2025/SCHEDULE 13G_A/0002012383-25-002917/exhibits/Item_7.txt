@@ -1,0 +1,27 @@
+<DOCUMENT>
+<TYPE>EX-99
+<SEQUENCE>3
+<FILENAME>Item_7.txt
+<DESCRIPTION>EXHIBIT 99: ITEM 7
+<TEXT>
+Item 7
+ BlackRock Advisors, LLC
+ BlackRock Investment Management (UK) Limited
+ BlackRock Asset Management Canada Limited
+ BlackRock Fund Advisors*
+ BlackRock (Netherlands) B.V.
+ BlackRock Investment Management (Australia) Limited
+ BlackRock Asset Management Ireland Limited
+ BlackRock Institutional Trust Company, National Association
+ BlackRock Financial Management, Inc.
+ BlackRock Fund Managers Ltd
+ BlackRock Asset Management Schweiz AG
+ BlackRock Investment Management, LLC
+
+
+
+*Entity beneficially owns 5% or greater of the outstanding
+shares of the security class being reported on this
+Schedule 13G.
+</TEXT>
+</DOCUMENT>

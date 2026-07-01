@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2023 Workiva-->
+<!--r:93767aa9-b34a-4a29-b9b9-ffa5582f9b95,g:f8cbc459-064b-4c1f-8bd9-81d5fa4d7545-->
+<link:linkbase xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:roleRef roleURI="http://xbrl.sec.gov/ecd/role/PvpDisclosure" xlink:type="simple" xlink:href="https://xbrl.sec.gov/ecd/2023/ecd-2023.xsd#PvpDisclosure"/>
+  <link:presentationLink xlink:role="http://xbrl.sec.gov/ecd/role/PvpDisclosure" xlink:type="extended">
+    <link:loc xlink:type="locator" xlink:label="loc_ecd_PayVsPerformanceDisclosureLineItems" xlink:href="https://xbrl.sec.gov/ecd/2023/ecd-2023.xsd#ecd_PayVsPerformanceDisclosureLineItems"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_AdjustmentToCompensationAmountEquityAwards" xlink:href="wdfc-20231102.xsd#wdfc_AdjustmentToCompensationAmountEquityAwards"/>
+    <link:presentationArc order="30" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_PayVsPerformanceDisclosureLineItems" xlink:to="loc_wdfc_AdjustmentToCompensationAmountEquityAwards" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_ecd_AllAdjToCompMember" xlink:href="https://xbrl.sec.gov/ecd/2023/ecd-2023.xsd#ecd_AllAdjToCompMember"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsReportedValueMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsReportedValueMember"/>
+    <link:presentationArc order="1" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsReportedValueMember" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedDuringTheYearMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedDuringTheYearMember"/>
+    <link:presentationArc order="2" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsGrantedDuringTheYearMember" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember"/>
+    <link:presentationArc order="3" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedInPriorYearsVestedMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedInPriorYearsVestedMember"/>
+    <link:presentationArc order="4" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsGrantedInPriorYearsVestedMember" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember"/>
+    <link:presentationArc order="5" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardAdjustmentsMember" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardAdjustmentsMember"/>
+    <link:presentationArc order="6" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardAdjustmentsMember" xlink:type="arc" preferredLabel="http://www.xbrl.org/2003/role/label"/>
+  </link:presentationLink>
+</link:linkbase>

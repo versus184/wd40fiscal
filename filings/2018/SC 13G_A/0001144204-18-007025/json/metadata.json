@@ -1,0 +1,41 @@
+{
+  "accession": "0001144204-18-007025",
+  "files": [
+    {
+      "filename": "tv485316_sc13ga.txt",
+      "size": 5660,
+      "sha256": "4cee9d183f803d18c9b1f5b5f9936cca93f8f853bb7e29f5b2fd1a3e0a0624af"
+    },
+    {
+      "filename": "index.json",
+      "size": 799,
+      "sha256": "6cc1be80d9f05e190cded0d201e617908e287c95509b939dd0ea84337cd7c602"
+    },
+    {
+      "filename": "0001144204-18-007025.txt",
+      "size": 6922,
+      "sha256": "c43c49ad132e0cb9c9dbd4f7a82db4f0922e9a88094bb666159ae0cced8ebc0a"
+    },
+    {
+      "filename": "0001144204-18-007025-index-headers.html",
+      "size": 1458,
+      "sha256": "9e5312dee609083c6477a92bc6c60c568a2a00ebca45ebf0cab5f9f4336fe81e"
+    },
+    {
+      "filename": "filing_index.json",
+      "size": 799,
+      "sha256": "6cc1be80d9f05e190cded0d201e617908e287c95509b939dd0ea84337cd7c602"
+    },
+    {
+      "filename": "0001144204-18-007025-index.html",
+      "size": 1269,
+      "sha256": "6ad306b097e6b6ac614c577c7830a17f06535d7f23212a6bdabcbd9733382263"
+    },
+    {
+      "filename": "tv485316_sc13ga.txt",
+      "size": 5660,
+      "sha256": "4cee9d183f803d18c9b1f5b5f9936cca93f8f853bb7e29f5b2fd1a3e0a0624af"
+    }
+  ],
+  "combined_size": 22801
+}

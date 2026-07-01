@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FilingSummary>
+  <Version>3.24.3</Version>
+  <ProcessingTime/>
+  <ReportFormat>html</ReportFormat>
+  <ContextCount>70</ContextCount>
+  <ElementCount>29</ElementCount>
+  <EntityCount>1</EntityCount>
+  <FootnotesReported>false</FootnotesReported>
+  <SegmentCount>10</SegmentCount>
+  <ScenarioCount>0</ScenarioCount>
+  <TuplesReported>false</TuplesReported>
+  <UnitCount>1</UnitCount>
+  <MyReports>
+    <Report instance="wdfc-20241108.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R1.htm</HtmlFileName>
+      <LongName>995100 - Document - Cover</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/dei/role/document/Cover</Role>
+      <ShortName>Cover</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>1</Position>
+    </Report>
+    <Report instance="wdfc-20241108.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R2.htm</HtmlFileName>
+      <LongName>995410 - Disclosure - Pay vs Performance Disclosure</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/PvpDisclosure</Role>
+      <ShortName>Pay vs Performance Disclosure</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>2</Position>
+    </Report>
+    <Report instance="wdfc-20241108.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R3.htm</HtmlFileName>
+      <LongName>995447 - Disclosure - Insider Trading Policies and Procedures</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://xbrl.sec.gov/ecd/role/InsiderTradingPoliciesProc</Role>
+      <ShortName>Insider Trading Policies and Procedures</ShortName>
+      <MenuCategory>Notes</MenuCategory>
+      <Position>3</Position>
+    </Report>
+    <Report>
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <LongName>All Reports</LongName>
+      <ReportType>Book</ReportType>
+      <ShortName>All Reports</ShortName>
+    </Report>
+  </MyReports>
+  <InputFiles>
+    <File doctype="DEF 14A" isProxy="true" isUsgaap="true" original="wdfc-20241108.htm">wdfc-20241108.htm</File>
+    <File>wdfc-20241108.xsd</File>
+    <File>wdfc-20241108_lab.xml</File>
+    <File>wdfc-20241108_pre.xml</File>
+  </InputFiles>
+  <SupplementalFiles>
+    <File>wdfc-20241108_g1.jpg</File>
+    <File>wdfc-20241108_g10.jpg</File>
+    <File>wdfc-20241108_g11.jpg</File>
+    <File>wdfc-20241108_g12.jpg</File>
+    <File>wdfc-20241108_g13.jpg</File>
+    <File>wdfc-20241108_g14.jpg</File>
+    <File>wdfc-20241108_g15.jpg</File>
+    <File>wdfc-20241108_g2.jpg</File>
+    <File>wdfc-20241108_g3.jpg</File>
+    <File>wdfc-20241108_g4.jpg</File>
+    <File>wdfc-20241108_g5.jpg</File>
+    <File>wdfc-20241108_g6.jpg</File>
+    <File>wdfc-20241108_g7.jpg</File>
+    <File>wdfc-20241108_g8.jpg</File>
+    <File>wdfc-20241108_g9.jpg</File>
+  </SupplementalFiles>
+  <BaseTaxonomies>
+    <BaseTaxonomy items="4">http://fasb.org/us-gaap/2024</BaseTaxonomy>
+    <BaseTaxonomy items="4">http://xbrl.sec.gov/dei/2024</BaseTaxonomy>
+    <BaseTaxonomy items="123">http://xbrl.sec.gov/ecd/2024</BaseTaxonomy>
+  </BaseTaxonomies>
+  <HasPresentationLinkbase>true</HasPresentationLinkbase>
+  <HasCalculationLinkbase>false</HasCalculationLinkbase>
+</FilingSummary>

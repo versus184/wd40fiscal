@@ -1,0 +1,36 @@
+# index.json
+
+```
+{
+  "directory": {
+    "item": [
+      {
+        "last-modified": "2016-07-15 12:39:25",
+        "name": "0001140361-16-072552-index-headers.html",
+        "type": "text.gif",
+        "size": ""
+      },
+      {
+        "last-modified": "2016-07-15 12:39:25",
+        "name": "0001140361-16-072552-index.html",
+        "type": "text.gif",
+        "size": ""
+      },
+      {
+        "last-modified": "2016-07-15 12:39:25",
+        "name": "0001140361-16-072552.txt",
+        "type": "text.gif",
+        "size": ""
+      },
+      {
+        "last-modified": "2016-07-15 12:39:25",
+        "name": "doc1.xml",
+        "type": "text.gif",
+        "size": "5341"
+      }
+    ],
+    "name": "/Archives/edgar/data/105132/000114036116072552",
+    "parent-dir": "/Archives/edgar/data/105132"
+  }
+}
+```

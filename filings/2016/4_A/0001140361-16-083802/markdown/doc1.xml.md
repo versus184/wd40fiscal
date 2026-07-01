@@ -1,0 +1,5 @@
+# doc1.xml
+
+```
+X0306 4/A 2015-10-12 2016-10-14 0 0000105132 WD 40 CO WDFC 0001619180 SEWITCH STANLEY JR WD-40 COMPANY 1061 CUDAHY PLACE SAN DIEGO CA 92110 0 1 0 0 VP, Global Org. Dev. Common Stock 2015-10-12 4 A 0 489 A 7698.073 D The number of Market Share Units (Common Stock equivalents) (MSUs) has been corrected to report the actual number of MSUs acquired upon certified vesting of MSUs awarded to the reporting person on October 25, 2012. The original report incorrectly reported the acquisition of 977 MSUs. The vested MSUs were subsequently settled by issuance of shares of Common Stock on October 23, 2015, subject to the mandatory withholding of shares for tax purposes as reported on Form 4 on October 27, 2015. The total reported as of transaction date included 975.073 shares held in WD-40 Company Profit Sharing Plan (Company Stock Fund) account. Total also included 1,605 Restricted Stock Units, all of which are subject to future vesting and 3,773 Market Share Units, of which 2,307 are subject to future vesting. Richard T. Clampitt, as attorney-in-fact for Stanley Sewitch, Jr. 2016-10-27
+```

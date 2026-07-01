@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2023 Workiva-->
+<!--r:93767aa9-b34a-4a29-b9b9-ffa5582f9b95,g:f8cbc459-064b-4c1f-8bd9-81d5fa4d7545-->
+<link:linkbase xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:arcroleRef arcroleURI="http://xbrl.org/int/dim/arcrole/all" xlink:type="simple" xlink:href="http://www.xbrl.org/2005/xbrldt-2005.xsd#all"/>
+  <link:arcroleRef arcroleURI="http://xbrl.org/int/dim/arcrole/hypercube-dimension" xlink:type="simple" xlink:href="http://www.xbrl.org/2005/xbrldt-2005.xsd#hypercube-dimension"/>
+  <link:arcroleRef arcroleURI="http://xbrl.org/int/dim/arcrole/dimension-default" xlink:type="simple" xlink:href="http://www.xbrl.org/2005/xbrldt-2005.xsd#dimension-default"/>
+  <link:arcroleRef arcroleURI="http://xbrl.org/int/dim/arcrole/dimension-domain" xlink:type="simple" xlink:href="http://www.xbrl.org/2005/xbrldt-2005.xsd#dimension-domain"/>
+  <link:arcroleRef arcroleURI="http://xbrl.org/int/dim/arcrole/domain-member" xlink:type="simple" xlink:href="http://www.xbrl.org/2005/xbrldt-2005.xsd#domain-member"/>
+  <link:roleRef roleURI="http://xbrl.sec.gov/ecd/role/PvpAdjustmentsOnly" xlink:type="simple" xlink:href="https://xbrl.sec.gov/ecd/2023/ecd-2023.xsd#PvpAdjustmentsOnly"/>
+  <link:definitionLink xlink:role="http://xbrl.sec.gov/ecd/role/PvpAdjustmentsOnly" xlink:type="extended">
+    <link:loc xlink:type="locator" xlink:label="loc_ecd_AllAdjToCompMember" xlink:href="https://xbrl.sec.gov/ecd/2023/ecd-2023.xsd#ecd_AllAdjToCompMember"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsReportedValueMember_0ef1d6ed-06cc-4c58-9442-b4408c47458b" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsReportedValueMember"/>
+    <link:definitionArc xlink:arcrole="http://xbrl.org/int/dim/arcrole/domain-member" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsReportedValueMember_0ef1d6ed-06cc-4c58-9442-b4408c47458b" xlink:type="arc" order="1"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedDuringTheYearMember_2d32362b-ad7c-4494-86df-fc3135a269ed" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedDuringTheYearMember"/>
+    <link:definitionArc xlink:arcrole="http://xbrl.org/int/dim/arcrole/domain-member" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsGrantedDuringTheYearMember_2d32362b-ad7c-4494-86df-fc3135a269ed" xlink:type="arc" order="2"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember_b221e86d-726f-4e2c-93d3-2e2dc4684454" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember"/>
+    <link:definitionArc xlink:arcrole="http://xbrl.org/int/dim/arcrole/domain-member" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsGrantedInPriorYearsUnvestedMember_b221e86d-726f-4e2c-93d3-2e2dc4684454" xlink:type="arc" order="3"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsGrantedInPriorYearsVestedMember_1e9076db-d15d-48af-8cfc-8d987584c6f1" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsGrantedInPriorYearsVestedMember"/>
+    <link:definitionArc xlink:arcrole="http://xbrl.org/int/dim/arcrole/domain-member" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsGrantedInPriorYearsVestedMember_1e9076db-d15d-48af-8cfc-8d987584c6f1" xlink:type="arc" order="4"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember_83ad007d-19e8-4988-8531-2e701b2c1423" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember"/>
+    <link:definitionArc xlink:arcrole="http://xbrl.org/int/dim/arcrole/domain-member" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardsThatFailedToMeetVestingConditionsMember_83ad007d-19e8-4988-8531-2e701b2c1423" xlink:type="arc" order="5"/>
+    <link:loc xlink:type="locator" xlink:label="loc_wdfc_EquityAwardAdjustmentsMember_e2a5c4b8-b49f-4f02-859d-caf61f9db237" xlink:href="wdfc-20231102.xsd#wdfc_EquityAwardAdjustmentsMember"/>
+    <link:definitionArc xlink:arcrole="http://xbrl.org/int/dim/arcrole/domain-member" xlink:from="loc_ecd_AllAdjToCompMember" xlink:to="loc_wdfc_EquityAwardAdjustmentsMember_e2a5c4b8-b49f-4f02-859d-caf61f9db237" xlink:type="arc" order="6"/>
+  </link:definitionLink>
+</link:linkbase>
